@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this software or its reproducibility artifacts, please cite this repository."
+title: "CE-RGCN: Reproducibility Package"
+type: software
+authors:
+  - family-names: "Cho"
+    given-names: "Jaekyu"
+    affiliation: "Changwon National University"
+version: "1.0.0"
+date-released: "2026-12-08"
+license: MIT
+repository-code: "https://github.com/jaguar4you/CE-RGCN"
+keywords:
+  - knowledge graph completion
+  - relational graph convolutional network
+  - CE-RGCN
+  - ComplEx
+  - knowledge graph reasoning
+  - reproducibility
