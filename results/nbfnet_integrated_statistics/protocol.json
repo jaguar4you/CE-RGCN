@@ -1,0 +1,92 @@
+{
+  "models": [
+    "TransE",
+    "DistMult",
+    "ComplEx",
+    "RotatE",
+    "R-GCN",
+    "CompGCN",
+    "ConvE",
+    "TuckER",
+    "NBFNet",
+    "CE-RGCN",
+    "CE-RGCN-B"
+  ],
+  "proposed_models": [
+    "CE-RGCN",
+    "CE-RGCN-B"
+  ],
+  "baselines": [
+    "TransE",
+    "DistMult",
+    "ComplEx",
+    "RotatE",
+    "R-GCN",
+    "CompGCN",
+    "ConvE",
+    "TuckER",
+    "NBFNet"
+  ],
+  "paired_runs": [
+    {
+      "benchmark_seed": 101,
+      "training_seed": 17
+    },
+    {
+      "benchmark_seed": 101,
+      "training_seed": 43
+    },
+    {
+      "benchmark_seed": 211,
+      "training_seed": 17
+    },
+    {
+      "benchmark_seed": 211,
+      "training_seed": 43
+    },
+    {
+      "benchmark_seed": 307,
+      "training_seed": 17
+    },
+    {
+      "benchmark_seed": 307,
+      "training_seed": 43
+    },
+    {
+      "benchmark_seed": 401,
+      "training_seed": 17
+    },
+    {
+      "benchmark_seed": 401,
+      "training_seed": 43
+    },
+    {
+      "benchmark_seed": 503,
+      "training_seed": 17
+    },
+    {
+      "benchmark_seed": 503,
+      "training_seed": 43
+    }
+  ],
+  "statistical_unit": "10 paired model runs (5 benchmark seeds x 2 training seeds)",
+  "main_test_family_size": 18,
+  "test": "two-sided exact paired Wilcoxon signed-rank",
+  "effect_size": "matched-pairs rank-biserial correlation",
+  "confidence_interval": "paired bootstrap percentile 95% CI, 100000 resamples",
+  "multiplicity": "Holm step-down across 18 predeclared CE-vs-baseline MRR comparisons",
+  "difference_direction": "proposed minus baseline",
+  "model_roots": {
+    "TransE": "results/final_main",
+    "DistMult": "results/final_main",
+    "ComplEx": "results/final_main",
+    "RotatE": "results/final_main",
+    "R-GCN": "results/final_main",
+    "CompGCN": "results/final_main",
+    "ConvE": "results/final_main",
+    "TuckER": "results/final_main",
+    "CE-RGCN": "results/final_main",
+    "CE-RGCN-B": "results/final_main",
+    "NBFNet": "results/nbfnet_main_paired"
+  }
+}

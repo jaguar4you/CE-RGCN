@@ -1,0 +1,14 @@
+{
+  "model": "TuckER",
+  "training_seed": 31027,
+  "original_hpo_val_mrr": 0.26713372941964086,
+  "original_max_epochs": 500,
+  "audit_max_epochs": 1000,
+  "audit_best_val_mrr": 0.27989354429141844,
+  "audit_best_epoch": 645,
+  "delta_val_mrr": 0.012759814871777575,
+  "best_epoch_after_500": true,
+  "training_seconds": 479.31092189997435,
+  "peak_gpu_gb": 0.12287521362304688,
+  "test_evaluated": false
+}

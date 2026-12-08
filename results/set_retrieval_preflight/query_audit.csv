@@ -1,0 +1,11 @@
+benchmark_seed,relation,relation_id,test_triples,set_queries,singleton_queries,multi_answer_queries,multi_answer_fraction,mean_test_gold_size,max_test_gold_size,mean_full_graph_answers_for_test_queries,max_full_graph_answers_for_test_queries,train_validation_gold_overlap,filter_set_mismatches,invalid_gold_type_count,invalid_candidate_pool_count,pass
+101,hasParticipant,8,29,26,23,3,0.11538461538461539,1.1153846153846154,2,2.0,2,0,0,0,0,True
+101,usesEquipment,9,284,241,199,42,0.17427385892116182,1.1784232365145229,3,2.128630705394191,3,0,0,0,0,True
+211,hasParticipant,8,37,33,29,4,0.12121212121212122,1.121212121212121,2,2.0,2,0,0,0,0,True
+211,usesEquipment,9,276,241,206,35,0.14522821576763487,1.1452282157676348,2,2.12448132780083,3,0,0,0,0,True
+307,hasParticipant,8,40,36,32,4,0.1111111111111111,1.1111111111111112,2,2.0,2,0,0,0,0,True
+307,usesEquipment,9,273,235,198,37,0.1574468085106383,1.1617021276595745,3,2.127659574468085,3,0,0,0,0,True
+401,hasParticipant,8,43,37,31,6,0.16216216216216217,1.162162162162162,2,2.0,2,0,0,0,0,True
+401,usesEquipment,9,270,240,210,30,0.125,1.125,2,2.158333333333333,3,0,0,0,0,True
+503,hasParticipant,8,33,29,25,4,0.13793103448275862,1.1379310344827587,2,2.0,2,0,0,0,0,True
+503,usesEquipment,9,280,244,209,35,0.14344262295081966,1.1475409836065573,3,2.151639344262295,3,0,0,0,0,True

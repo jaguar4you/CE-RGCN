@@ -1,0 +1,42 @@
+﻿{
+  "phase": "set_retrieval_preflight",
+  "benchmark_seeds": [
+    101,
+    211,
+    307,
+    401,
+    503
+  ],
+  "training_seeds": [
+    17,
+    43
+  ],
+  "models": [
+    "ComplEx",
+    "R-GCN",
+    "CE-RGCN",
+    "CE-RGCN-B"
+  ],
+  "target_relations": [
+    "hasParticipant",
+    "usesEquipment"
+  ],
+  "protocols": [
+    "unconstrained",
+    "type_constrained"
+  ],
+  "data_root": "data",
+  "model_roots": {
+    "R-GCN": "results\\main",
+    "ComplEx": "results\\main_converged",
+    "CE-RGCN": "results\\main_converged",
+    "CE-RGCN-B": "results\\main_converged"
+  },
+  "gold_definition": "All held-out test tails sharing the same (head, relation) query.",
+  "candidate_filter": "Known train/validation answers for the same (head, relation) are removed; every held-out test gold answer remains eligible.",
+  "type_constrained_rule": "Apply the ontology-derived relation-range type mask before ranking.",
+  "singleton_consistency_rule": "For singleton held-out test-gold queries, set-retrieval AP must equal reciprocal rank under the same score vector, filtering set, type mask, and strict-greater rank rule.",
+  "actual_set_retrieval_metrics_computed": false,
+  "training_performed": false,
+  "pass": true
+}

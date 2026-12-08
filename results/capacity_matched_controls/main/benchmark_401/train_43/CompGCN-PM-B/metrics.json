@@ -1,0 +1,146 @@
+{
+  "status": "PASS",
+  "control": "CompGCN-PM-B",
+  "base_model": "CompGCN",
+  "benchmark_seed": 401,
+  "training_seed": 43,
+  "parameters": 1680510,
+  "hpo_trial": 11,
+  "hpo_val_mrr": 0.21279145978061786,
+  "config": {
+    "dim": 390,
+    "lr": 0.001,
+    "weight_decay": 0.0,
+    "dropout": 0.3,
+    "objective": "onevsall",
+    "batch_size": 32,
+    "max_epochs": 1000,
+    "eval_every": 5,
+    "patience": 10,
+    "eval_batch_size": 32,
+    "label_smoothing": 0.1,
+    "layers": 2
+  },
+  "training": {
+    "best_val_mrr": 0.21305168231875818,
+    "best_epoch": 200,
+    "seconds": 736.6840569999767,
+    "peak_gpu_gb": 0.3590831756591797
+  },
+  "validation_guard": {
+    "queries": 2514,
+    "zero_spread_queries": 0,
+    "zero_spread_rate": 0.0,
+    "target_tied_queries": 0,
+    "target_tie_rate": 0.0,
+    "nonfinite_score_values": 0,
+    "nonfinite_target_queries": 0,
+    "max_target_tie_count": 1,
+    "degenerate": false
+  },
+  "unconstrained": {
+    "MRR": 0.1961345759177089,
+    "Hits@1": 0.12291169451073986,
+    "Hits@3": 0.21241050119331742,
+    "Hits@10": 0.34089101034208436,
+    "MeanRank": 227.49403341288783,
+    "per_family": {
+      "N-to-N": {
+        "MRR": 0.1951842599887603,
+        "Hits@1": 0.09744408945686901,
+        "Hits@3": 0.2268370607028754,
+        "Hits@10": 0.3961661341853035,
+        "MeanRank": 139.93130990415335
+      },
+      "antisymmetric": {
+        "MRR": 0.010108085471012282,
+        "Hits@1": 0.0,
+        "Hits@3": 0.0,
+        "Hits@10": 0.024752475247524754,
+        "MeanRank": 463.2029702970297
+      },
+      "composition": {
+        "MRR": 0.11937155655946244,
+        "Hits@1": 0.0594059405940594,
+        "Hits@3": 0.11138613861386139,
+        "Hits@10": 0.21782178217821782,
+        "MeanRank": 159.07178217821783
+      },
+      "general": {
+        "MRR": 0.37704774060270957,
+        "Hits@1": 0.2711864406779661,
+        "Hits@3": 0.4152542372881356,
+        "Hits@10": 0.5980629539951574,
+        "MeanRank": 78.5
+      },
+      "inverse": {
+        "MRR": 0.003944667392063754,
+        "Hits@1": 0.0,
+        "Hits@3": 0.0,
+        "Hits@10": 0.0,
+        "MeanRank": 709.6153846153846
+      },
+      "symmetric": {
+        "MRR": 0.02223385778901833,
+        "Hits@1": 0.0,
+        "Hits@3": 0.009900990099009901,
+        "Hits@10": 0.054455445544554455,
+        "MeanRank": 556.3118811881188
+      }
+    }
+  },
+  "type_constrained": {
+    "MRR": 0.23420104419909096,
+    "Hits@1": 0.1511535401750199,
+    "Hits@3": 0.2577565632458234,
+    "Hits@10": 0.39737470167064437,
+    "MeanRank": 80.9387430389817,
+    "per_family": {
+      "N-to-N": {
+        "MRR": 0.25553256562640664,
+        "Hits@1": 0.1645367412140575,
+        "Hits@3": 0.2779552715654952,
+        "Hits@10": 0.43769968051118213,
+        "MeanRank": 59.608626198083066
+      },
+      "antisymmetric": {
+        "MRR": 0.01289219746199012,
+        "Hits@1": 0.0,
+        "Hits@3": 0.0,
+        "Hits@10": 0.024752475247524754,
+        "MeanRank": 201.19306930693068
+      },
+      "composition": {
+        "MRR": 0.13387674597794164,
+        "Hits@1": 0.06435643564356436,
+        "Hits@3": 0.13366336633663367,
+        "Hits@10": 0.2722772277227723,
+        "MeanRank": 75.22524752475248
+      },
+      "general": {
+        "MRR": 0.4159454320904941,
+        "Hits@1": 0.2917675544794189,
+        "Hits@3": 0.4794188861985472,
+        "Hits@10": 0.6658595641646489,
+        "MeanRank": 29.553268765133172
+      },
+      "inverse": {
+        "MRR": 0.008276356869868738,
+        "Hits@1": 0.0,
+        "Hits@3": 0.0,
+        "Hits@10": 0.0,
+        "MeanRank": 229.8846153846154
+      },
+      "symmetric": {
+        "MRR": 0.06961958492077343,
+        "Hits@1": 0.024752475247524754,
+        "Hits@3": 0.0594059405940594,
+        "Hits@10": 0.1485148514851485,
+        "MeanRank": 145.46534653465346
+      }
+    }
+  },
+  "evaluation_seconds": 0.4354486999800429,
+  "test_scored": true,
+  "finished_at": "2026-12-02T06:07:05+09:00"
+}

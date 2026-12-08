@@ -1,0 +1,25 @@
+{
+  "status": "PASS",
+  "trial_id": 15,
+  "reference_config": false,
+  "config": {
+    "lr": 0.005,
+    "batch_size": 64,
+    "num_negative": 16,
+    "adversarial_temperature": 0.5,
+    "weight_decay": 1e-05
+  },
+  "training": {
+    "best_val_mrr": 0.5863580107688904,
+    "best_epoch": 18,
+    "last_epoch": 30,
+    "stopped_early": true,
+    "needs_convergence_extension": false,
+    "seconds": 437.44912859998294,
+    "peak_gpu_gb": 7.655752182006836,
+    "parameters": 377601,
+    "validation_queries": 2514,
+    "test_scored": false
+  },
+  "test_scored": false
+}

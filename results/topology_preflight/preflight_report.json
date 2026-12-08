@@ -1,0 +1,33 @@
+{
+  "version": 2,
+  "benchmark_seeds": [
+    101,
+    211,
+    307,
+    401,
+    503
+  ],
+  "perturbation_seeds": [
+    9101,
+    9203,
+    9307
+  ],
+  "drop_conditions": {
+    "drop_25": 0.75,
+    "drop_50": 0.5,
+    "drop_75": 0.25
+  },
+  "drop_design": "Relation-stratified nested edge retention. At least one edge per represented relation is retained.",
+  "rewire_design": "Relation-wise directed double-edge swaps preserving relation-specific in-degree and out-degree.",
+  "rewire_target_changed_fraction": 0.9,
+  "rewire_minimum_changed_fraction": 0.8,
+  "known_true_edges_forbidden_in_rewiring": true,
+  "validation_and_test_edges_forbidden_in_rewiring": true,
+  "new_self_loops_forbidden": true,
+  "forward_inverse_encoder_pairing": true,
+  "nested_dropout": true,
+  "all_pass": true,
+  "failures": [],
+  "summary_rows": 70,
+  "rewire_relation_rows": 345
+}

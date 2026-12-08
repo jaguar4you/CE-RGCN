@@ -1,0 +1,107 @@
+[
+  {
+    "epoch": 2,
+    "train_loss": 0.37832566546166035,
+    "val_mrr": 0.5208989977836609,
+    "improved": true,
+    "bad_checks": 0
+  },
+  {
+    "epoch": 4,
+    "train_loss": 0.3584711158212794,
+    "val_mrr": 0.5540770292282104,
+    "improved": true,
+    "bad_checks": 0
+  },
+  {
+    "epoch": 6,
+    "train_loss": 0.34046718622340705,
+    "val_mrr": 0.577669620513916,
+    "improved": true,
+    "bad_checks": 0
+  },
+  {
+    "epoch": 8,
+    "train_loss": 0.32849272853610695,
+    "val_mrr": 0.5847761034965515,
+    "improved": true,
+    "bad_checks": 0
+  },
+  {
+    "epoch": 10,
+    "train_loss": 0.3235227808745887,
+    "val_mrr": 0.5946943163871765,
+    "improved": true,
+    "bad_checks": 0
+  },
+  {
+    "epoch": 12,
+    "train_loss": 0.31071915083986734,
+    "val_mrr": 0.582385241985321,
+    "improved": false,
+    "bad_checks": 1
+  },
+  {
+    "epoch": 14,
+    "train_loss": 0.3063633491551145,
+    "val_mrr": 0.5961313843727112,
+    "improved": true,
+    "bad_checks": 0
+  },
+  {
+    "epoch": 16,
+    "train_loss": 0.30305285459840403,
+    "val_mrr": 0.597644031047821,
+    "improved": true,
+    "bad_checks": 0
+  },
+  {
+    "epoch": 18,
+    "train_loss": 0.29243348432957195,
+    "val_mrr": 0.6031580567359924,
+    "improved": true,
+    "bad_checks": 0
+  },
+  {
+    "epoch": 20,
+    "train_loss": 0.29234437480493336,
+    "val_mrr": 0.6004988551139832,
+    "improved": false,
+    "bad_checks": 1
+  },
+  {
+    "epoch": 22,
+    "train_loss": 0.2864616757531161,
+    "val_mrr": 0.6026068329811096,
+    "improved": false,
+    "bad_checks": 2
+  },
+  {
+    "epoch": 24,
+    "train_loss": 0.2860067862084424,
+    "val_mrr": 0.5952066779136658,
+    "improved": false,
+    "bad_checks": 3
+  },
+  {
+    "epoch": 26,
+    "train_loss": 0.2824878869532875,
+    "val_mrr": 0.5958535671234131,
+    "improved": false,
+    "bad_checks": 4
+  },
+  {
+    "epoch": 28,
+    "train_loss": 0.2804468453585219,
+    "val_mrr": 0.5966740250587463,
+    "improved": false,
+    "bad_checks": 5
+  },
+  {
+    "epoch": 30,
+    "train_loss": 0.27488532875857946,
+    "val_mrr": 0.5982858538627625,
+    "improved": false,
+    "bad_checks": 6
+  }
+]

@@ -1,0 +1,119 @@
+{
+  "purpose": "Reviewer 1 M3 capacity-matched controls",
+  "included_in_main_11_model_table": false,
+  "included_in_main_holm18_family": false,
+  "benchmark_seeds": [
+    101,
+    211,
+    307,
+    401,
+    503
+  ],
+  "training_seeds": [
+    17,
+    43
+  ],
+  "runs_per_control": 10,
+  "optimization_policy": "inherit the finalized baseline training configuration and modify only capacity-defining parameters",
+  "dataset": {
+    "entities": 1923,
+    "relations": 23,
+    "train": 10059
+  },
+  "corrected_parameter_formula": {
+    "CE-RGCN": "2d(n+m) + L(m_prime+1)(2d)^2",
+    "CE-RGCN-B": "2d(n+m) + L[(B+1)(2d)^2 + m_prime*B]"
+  },
+  "targets": {
+    "CE-RGCN": 6658560,
+    "CE-RGCN-B": 1678560
+  },
+  "controls": {
+    "R-GCN-PM-B": {
+      "base_model": "R-GCN",
+      "target": "CE-RGCN-B",
+      "config": {
+        "dim": 256,
+        "lr": 0.0003,
+        "weight_decay": 0.0,
+        "dropout": 0.2,
+        "objective": "onevsall",
+        "batch_size": 64,
+        "max_epochs": 500,
+        "eval_every": 5,
+        "patience": 10,
+        "eval_batch_size": 32,
+        "label_smoothing": 0.1,
+        "bases": 8,
+        "layers": 2
+      },
+      "parameter_count": 1678560,
+      "target_parameter_count": 1678560,
+      "parameter_gap_percent": 0.0
+    },
+    "CompGCN-PM-B": {
+      "base_model": "CompGCN",
+      "target": "CE-RGCN-B",
+      "config": {
+        "dim": 390,
+        "lr": 0.001,
+        "weight_decay": 0.0,
+        "dropout": 0.3,
+        "objective": "onevsall",
+        "batch_size": 128,
+        "max_epochs": 1000,
+        "eval_every": 5,
+        "patience": 10,
+        "eval_batch_size": 32,
+        "label_smoothing": 0.05,
+        "layers": 2
+      },
+      "parameter_count": 1680510,
+      "target_parameter_count": 1678560,
+      "parameter_gap_percent": 0.11617100371747212
+    },
+    "R-GCN-PM-F": {
+      "base_model": "R-GCN",
+      "target": "CE-RGCN",
+      "config": {
+        "dim": 256,
+        "lr": 0.0003,
+        "weight_decay": 0.0,
+        "dropout": 0.2,
+        "objective": "onevsall",
+        "batch_size": 64,
+        "max_epochs": 500,
+        "eval_every": 5,
+        "patience": 10,
+        "eval_batch_size": 32,
+        "label_smoothing": 0.1,
+        "bases": null,
+        "layers": 2
+      },
+      "parameter_count": 6658560,
+      "target_parameter_count": 6658560,
+      "parameter_gap_percent": 0.0
+    },
+    "CompGCN-PM-F": {
+      "base_model": "CompGCN",
+      "target": "CE-RGCN",
+      "config": {
+        "dim": 902,
+        "lr": 0.001,
+        "weight_decay": 0.0,
+        "dropout": 0.3,
+        "objective": "onevsall",
+        "batch_size": 128,
+        "max_epochs": 1000,
+        "eval_every": 5,
+        "patience": 10,
+        "eval_batch_size": 32,
+        "label_smoothing": 0.05,
+        "layers": 2
+      },
+      "parameter_count": 6657662,
+      "target_parameter_count": 6658560,
+      "parameter_gap_percent": -0.013486399461745482
+    }
+  }
+}

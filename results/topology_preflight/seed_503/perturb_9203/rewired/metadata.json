@@ -1,0 +1,20 @@
+{
+  "condition": "rewired",
+  "forward_edges": 10059,
+  "encoder_edges": 20118,
+  "retained_fraction": 1.0,
+  "changed_fraction": 0.9010836067203499,
+  "duplicate_forward_edges": 0,
+  "valid_test_overlap": 0,
+  "synthetic_edges": 9064,
+  "synthetic_true_overlap": 0,
+  "domain_range_violations": 0,
+  "relation_support_preserved": true,
+  "relation_counts_equal_original": true,
+  "relation_degree_preserved": true,
+  "inverse_encoder_pairing_ok": true,
+  "original_encoder_exact": false,
+  "pass": true,
+  "benchmark_seed": 503,
+  "perturbation_seed": 9203
+}

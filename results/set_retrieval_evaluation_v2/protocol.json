@@ -1,0 +1,67 @@
+{
+  "phase": "set_retrieval_evaluation",
+  "version": "tie-aware-v2",
+  "pass": true,
+  "training_performed": false,
+  "statistical_tests_performed": false,
+  "device": "cpu",
+  "torch_num_threads": 1,
+  "benchmark_seeds": [
+    101,
+    211,
+    307,
+    401,
+    503
+  ],
+  "training_seeds": [
+    17,
+    43
+  ],
+  "models": [
+    "ComplEx",
+    "R-GCN",
+    "CE-RGCN",
+    "CE-RGCN-B"
+  ],
+  "target_relations": [
+    "hasParticipant",
+    "usesEquipment"
+  ],
+  "protocols": [
+    "unconstrained",
+    "type_constrained"
+  ],
+  "primary_metric": "MAP",
+  "secondary_metrics": [
+    "Recall@5",
+    "Recall@10"
+  ],
+  "diagnostic_metrics": [
+    "Precision@5",
+    "Precision@10",
+    "F1@5",
+    "F1@10",
+    "Jaccard@5",
+    "Jaccard@10"
+  ],
+  "gold_definition": "For each tail query (h,r,?), the gold set contains all held-out test tails for that (head, relation) pair.",
+  "candidate_filter": "Known train/validation answers are filtered. Held-out test gold answers remain eligible.",
+  "tie_policy": "Candidates are ranked by descending score with ascending entity ID as a deterministic secondary key for exact ties. Gold-score ties and top-K boundary ties are explicitly reported. AP=RR equality is enforced exactly for singleton queries only when the gold score is unique, because the legacy link-prediction evaluator uses strict-greater optimistic rank for exact ties.",
+  "model_roots": {
+    "R-GCN": "results\\main",
+    "ComplEx": "results\\main_converged",
+    "CE-RGCN": "results\\main_converged",
+    "CE-RGCN-B": "results\\main_converged"
+  },
+  "preflight_root": "results\\set_retrieval_preflight",
+  "run_metric_rows": 160,
+  "query_metric_rows": 21792,
+  "expected_run_metric_rows": 160,
+  "expected_query_metric_rows": 21792,
+  "tie_summary": {
+    "gold_tie_queries": 1,
+    "tied_singleton_queries": 1,
+    "top5_boundary_tie_queries": 0,
+    "top10_boundary_tie_queries": 0
+  }
+}

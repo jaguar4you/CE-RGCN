@@ -1,0 +1,21 @@
+﻿# CE-RGCN reproducibility dependencies
+#
+# Python environment used for the reported experiments:
+# Python 3.13.18
+# PyTorch 2.12.0+cu130
+# CUDA 13.0
+#
+# IMPORTANT:
+# Install PyTorch separately before installing this file.
+# Windows/Linux CUDA 13.0:
+# pip install torch==2.12.0 --index-url https://download.pytorch.org/whl/cu130
+#
+# torch-scatter and torch-sparse are intentionally not required.
+# NBFNet compatibility is provided by src/nbfnet_native_scatter.py.
+
+numpy==2.5.5
+scipy==1.18.1
+matplotlib==3.11.2
+PyYAML==6.0.4
+easydict==1.15
+torch-geometric==2.8.1

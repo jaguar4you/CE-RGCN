@@ -1,0 +1,9 @@
+{
+  "model": "ComplEx",
+  "best_val_mrr": 0.357217364746761,
+  "best_epoch": 615,
+  "training_seconds": 2329.4918349000004,
+  "parameters": 498176,
+  "training_seed": 31027,
+  "max_epochs": 1000
+}

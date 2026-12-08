@@ -1,0 +1,53 @@
+{
+  "benchmark_seeds": [
+    101,
+    211,
+    307,
+    401,
+    503
+  ],
+  "training_seeds": [
+    17,
+    43
+  ],
+  "perturbation_seeds": [
+    9101,
+    9203,
+    9307
+  ],
+  "models": [
+    "CE-RGCN",
+    "CE-RGCN-B"
+  ],
+  "conditions": [
+    "original",
+    "drop_25",
+    "drop_50",
+    "drop_75",
+    "rewired",
+    "neighbor_off"
+  ],
+  "no_retraining": true,
+  "checkpoint_parameters_fixed": true,
+  "train_validation_test_fixed": true,
+  "filtered_truth_sets_fixed": true,
+  "type_masks_fixed": true,
+  "only_encoder_topology_changed": true,
+  "primary_metric": "unconstrained filtered MRR",
+  "hard_reproduction_metrics": [
+    "MRR",
+    "Hits@1",
+    "Hits@3",
+    "Hits@10"
+  ],
+  "hard_reproduction_protocols": [
+    "unconstrained",
+    "type_constrained"
+  ],
+  "hard_reproduction_tolerance": 1e-08,
+  "mean_rank_is_diagnostic_only": true,
+  "per_family_reproduction_is_diagnostic_only": true,
+  "per_family_metrics_saved_for_analysis": true,
+  "per_relation_metrics_saved_for_analysis": true,
+  "statistics_performed": false
+}

@@ -1,0 +1,11 @@
+model,completed_runs,expected_runs,complete
+TransE,10,10,True
+DistMult,10,10,True
+ComplEx,10,10,True
+RotatE,10,10,True
+R-GCN,10,10,True
+CompGCN,10,10,True
+ConvE,10,10,True
+TuckER,10,10,True
+CE-RGCN,10,10,True
+CE-RGCN-B,10,10,True

@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "started_at": "2026-12-02T09:44:48+09:00",
+  "finished_at": "2026-12-02T10:01:22+09:00",
+  "control": "CompGCN-PM-B",
+  "benchmark_seed": 503,
+  "training_seed": 43,
+  "MRR": 0.2185595649653474,
+  "best_epoch": 290,
+  "test_scored": true
+}

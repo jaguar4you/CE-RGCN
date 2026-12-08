@@ -1,0 +1,18 @@
+{
+  "benchmark_seed": 503,
+  "training_seed": 17,
+  "original_models": [
+    "TransE",
+    "DistMult",
+    "RotatE",
+    "R-GCN",
+    "ConvE"
+  ],
+  "convergence_corrected_models": [
+    "ComplEx",
+    "CompGCN",
+    "TuckER",
+    "CE-RGCN",
+    "CE-RGCN-B"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "ce_rgcn_parameters": 6658560,
+  "ce_rgcn_b_parameters": 1678560,
+  "parameter_reduction_fraction": 0.7479094579008074,
+  "parameter_reduction_percent": 74.79094579008074,
+  "ce_rgcn_test_mrr_mean": 0.30586202420166925,
+  "ce_rgcn_b_test_mrr_mean": 0.3302478978168337,
+  "ce_rgcn_b_minus_ce_rgcn_mrr": 0.024385873615164477,
+  "ce_rgcn_b_relative_mrr_change": 0.07972834705064831
+}

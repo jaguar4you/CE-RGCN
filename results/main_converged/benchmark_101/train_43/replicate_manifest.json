@@ -1,0 +1,13 @@
+{
+  "benchmark_seed": 101,
+  "training_seed": 43,
+  "models": [
+    "ComplEx",
+    "CompGCN",
+    "TuckER",
+    "CE-RGCN",
+    "CE-RGCN-B"
+  ],
+  "max_epochs": 1000,
+  "complEx_warm_start": true
+}

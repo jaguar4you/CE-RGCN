@@ -1,0 +1,621 @@
+{
+  "status": "PASS",
+  "model": "NBFNet",
+  "benchmark_seed": 307,
+  "training_seed": 43,
+  "training": {
+    "best_val_mrr": 0.5887690782546997,
+    "best_epoch": 32,
+    "last_epoch": 40,
+    "stopped_early": false,
+    "train_seconds": 569.4617235999904,
+    "parameters": 377601,
+    "history": [
+      {
+        "epoch": 2,
+        "train_loss": 0.38133200567994513,
+        "val_mrr": 0.5348164439201355,
+        "improved": true,
+        "bad_checks": 0
+      },
+      {
+        "epoch": 4,
+        "train_loss": 0.34633289198299944,
+        "val_mrr": 0.5608538389205933,
+        "improved": true,
+        "bad_checks": 0
+      },
+      {
+        "epoch": 6,
+        "train_loss": 0.32820612625900825,
+        "val_mrr": 0.563730776309967,
+        "improved": true,
+        "bad_checks": 0
+      },
+      {
+        "epoch": 8,
+        "train_loss": 0.3268738993505489,
+        "val_mrr": 0.56922447681427,
+        "improved": true,
+        "bad_checks": 0
+      },
+      {
+        "epoch": 10,
+        "train_loss": 0.3186398041344315,
+        "val_mrr": 0.580988347530365,
+        "improved": true,
+        "bad_checks": 0
+      },
+      {
+        "epoch": 12,
+        "train_loss": 0.3085938815950743,
+        "val_mrr": 0.5759892463684082,
+        "improved": false,
+        "bad_checks": 1
+      },
+      {
+        "epoch": 14,
+        "train_loss": 0.30279328150781915,
+        "val_mrr": 0.5775046348571777,
+        "improved": false,
+        "bad_checks": 2
+      },
+      {
+        "epoch": 16,
+        "train_loss": 0.3014900390807221,
+        "val_mrr": 0.5813583731651306,
+        "improved": true,
+        "bad_checks": 0
+      },
+      {
+        "epoch": 18,
+        "train_loss": 0.2966017603225364,
+        "val_mrr": 0.5712495446205139,
+        "improved": false,
+        "bad_checks": 1
+      },
+      {
+        "epoch": 20,
+        "train_loss": 0.2921509831382356,
+        "val_mrr": 0.5802612900733948,
+        "improved": false,
+        "bad_checks": 2
+      },
+      {
+        "epoch": 22,
+        "train_loss": 0.2920650778698843,
+        "val_mrr": 0.5862565636634827,
+        "improved": true,
+        "bad_checks": 0
+      },
+      {
+        "epoch": 24,
+        "train_loss": 0.2868325839235598,
+        "val_mrr": 0.5866467952728271,
+        "improved": true,
+        "bad_checks": 0
+      },
+      {
+        "epoch": 26,
+        "train_loss": 0.28452641452706257,
+        "val_mrr": 0.5775289535522461,
+        "improved": false,
+        "bad_checks": 1
+      },
+      {
+        "epoch": 28,
+        "train_loss": 0.28267015523424155,
+        "val_mrr": 0.5761643052101135,
+        "improved": false,
+        "bad_checks": 2
+      },
+      {
+        "epoch": 30,
+        "train_loss": 0.2713938686666722,
+        "val_mrr": 0.5816863775253296,
+        "improved": false,
+        "bad_checks": 3
+      },
+      {
+        "epoch": 32,
+        "train_loss": 0.2734197392883447,
+        "val_mrr": 0.5887690782546997,
+        "improved": true,
+        "bad_checks": 0
+      },
+      {
+        "epoch": 34,
+        "train_loss": 0.2676254331047877,
+        "val_mrr": 0.5779094696044922,
+        "improved": false,
+        "bad_checks": 1
+      },
+      {
+        "epoch": 36,
+        "train_loss": 0.26505373256861164,
+        "val_mrr": 0.5859164595603943,
+        "improved": false,
+        "bad_checks": 2
+      },
+      {
+        "epoch": 38,
+        "train_loss": 0.2589998710717225,
+        "val_mrr": 0.5794978737831116,
+        "improved": false,
+        "bad_checks": 3
+      },
+      {
+        "epoch": 40,
+        "train_loss": 0.25508198282189865,
+        "val_mrr": 0.5757976770401001,
+        "improved": false,
+        "bad_checks": 4
+      }
+    ]
+  },
+  "metrics": {
+    "unconstrained": {
+      "overall": {
+        "MRR": 0.5718842997036849,
+        "Hits@1": 0.49840891010342087,
+        "Hits@3": 0.6062052505966588,
+        "Hits@10": 0.7171837708830548,
+        "MeanRank": 37.233094669848846,
+        "RankQueries": 2514
+      },
+      "per_family": {
+        "N-to-N": {
+          "MRR": 0.6744684532476355,
+          "Hits@1": 0.5894568690095847,
+          "Hits@3": 0.7204472843450479,
+          "Hits@10": 0.8338658146964856,
+          "MeanRank": 10.405750798722044,
+          "RankQueries": 626
+        },
+        "antisymmetric": {
+          "MRR": 0.015963712167505528,
+          "Hits@1": 0.0,
+          "Hits@3": 0.0,
+          "Hits@10": 0.0297029702970297,
+          "MeanRank": 144.6980198019802,
+          "RankQueries": 202
+        },
+        "composition": {
+          "MRR": 0.40264033180477127,
+          "Hits@1": 0.21534653465346534,
+          "Hits@3": 0.4628712871287129,
+          "Hits@10": 0.8613861386138614,
+          "MeanRank": 7.992574257425742,
+          "RankQueries": 404
+        },
+        "general": {
+          "MRR": 0.8360402935235591,
+          "Hits@1": 0.7784503631961259,
+          "Hits@3": 0.8837772397094431,
+          "Hits@10": 0.9285714285714286,
+          "MeanRank": 7.364406779661017,
+          "RankQueries": 826
+        },
+        "inverse": {
+          "MRR": 0.018752083954714227,
+          "Hits@1": 0.0,
+          "Hits@3": 0.0,
+          "Hits@10": 0.019230769230769232,
+          "MeanRank": 170.73076923076923,
+          "RankQueries": 52
+        },
+        "symmetric": {
+          "MRR": 0.391247829205385,
+          "Hits@1": 0.3811881188118812,
+          "Hits@3": 0.38613861386138615,
+          "Hits@10": 0.3935643564356436,
+          "MeanRank": 98.19554455445545,
+          "RankQueries": 404
+        }
+      },
+      "per_relation": {
+        "adjacentTo": {
+          "MRR": 0.9815259971509971,
+          "Hits@1": 0.9743589743589743,
+          "Hits@3": 0.9871794871794872,
+          "Hits@10": 0.9871794871794872,
+          "MeanRank": 1.2179487179487178,
+          "RankQueries": 156
+        },
+        "affectedByWeather": {
+          "MRR": 0.9920634920634921,
+          "Hits@1": 0.9841269841269841,
+          "Hits@3": 1.0,
+          "Hits@10": 1.0,
+          "MeanRank": 1.0158730158730158,
+          "RankQueries": 126
+        },
+        "alliedWith": {
+          "MRR": 0.019943820336370828,
+          "Hits@1": 0.008064516129032258,
+          "Hits@3": 0.008064516129032258,
+          "Hits@10": 0.020161290322580645,
+          "MeanRank": 159.19758064516128,
+          "RankQueries": 248
+        },
+        "assignedMission": {
+          "MRR": 0.861150234741784,
+          "Hits@1": 0.7464788732394366,
+          "Hits@3": 0.971830985915493,
+          "Hits@10": 1.0,
+          "MeanRank": 1.3450704225352113,
+          "RankQueries": 142
+        },
+        "engages": {
+          "MRR": 0.015963712167505528,
+          "Hits@1": 0.0,
+          "Hits@3": 0.0,
+          "Hits@10": 0.0297029702970297,
+          "MeanRank": 144.6980198019802,
+          "RankQueries": 202
+        },
+        "hasObjective": {
+          "MRR": 0.9384057971014493,
+          "Hits@1": 0.8913043478260869,
+          "Hits@3": 1.0,
+          "Hits@10": 1.0,
+          "MeanRank": 1.1521739130434783,
+          "RankQueries": 46
+        },
+        "hasParticipant": {
+          "MRR": 0.07819622312614849,
+          "Hits@1": 0.025,
+          "Hits@3": 0.0375,
+          "Hits@10": 0.175,
+          "MeanRank": 36.9625,
+          "RankQueries": 80
+        },
+        "locatedAt": {
+          "MRR": 0.9656862745098039,
+          "Hits@1": 0.9411764705882353,
+          "Hits@3": 1.0,
+          "Hits@10": 1.0,
+          "MeanRank": 1.088235294117647,
+          "RankQueries": 102
+        },
+        "movesTo": {
+          "MRR": 0.2553088530757497,
+          "Hits@1": 0.15384615384615385,
+          "Hits@3": 0.25,
+          "Hits@10": 0.5192307692307693,
+          "MeanRank": 23.96153846153846,
+          "RankQueries": 52
+        },
+        "nearLocation": {
+          "MRR": 0.40264033180477127,
+          "Hits@1": 0.21534653465346534,
+          "Hits@3": 0.4628712871287129,
+          "Hits@10": 0.8613861386138614,
+          "MeanRank": 7.992574257425742,
+          "RankQueries": 404
+        },
+        "observes": {
+          "MRR": 0.4362696105798412,
+          "Hits@1": 0.3225806451612903,
+          "Hits@3": 0.46774193548387094,
+          "Hits@10": 0.6935483870967742,
+          "MeanRank": 36.37096774193548,
+          "RankQueries": 62
+        },
+        "occursAt": {
+          "MRR": 0.9550827423167849,
+          "Hits@1": 0.9375,
+          "Hits@3": 0.9791666666666666,
+          "Hits@10": 0.9791666666666666,
+          "MeanRank": 3.0,
+          "RankQueries": 48
+        },
+        "occursDuring": {
+          "MRR": 0.8538461538461538,
+          "Hits@1": 0.7692307692307693,
+          "Hits@3": 0.9615384615384616,
+          "Hits@10": 0.9615384615384616,
+          "MeanRank": 2.3846153846153846,
+          "RankQueries": 26
+        },
+        "operatesIn": {
+          "MRR": 0.9708994708994709,
+          "Hits@1": 0.9523809523809523,
+          "Hits@3": 1.0,
+          "Hits@10": 1.0,
+          "MeanRank": 1.0793650793650793,
+          "RankQueries": 126
+        },
+        "reportedBy": {
+          "MRR": 0.9257246376811593,
+          "Hits@1": 0.8695652173913043,
+          "Hits@3": 0.9782608695652174,
+          "Hits@10": 1.0,
+          "MeanRank": 1.1956521739130435,
+          "RankQueries": 46
+        },
+        "supplies": {
+          "MRR": 0.5666773587339656,
+          "Hits@1": 0.46,
+          "Hits@3": 0.66,
+          "Hits@10": 0.74,
+          "MeanRank": 34.04,
+          "RankQueries": 50
+        },
+        "supportedBy": {
+          "MRR": 0.03874822535297688,
+          "Hits@1": 0.0,
+          "Hits@3": 0.0,
+          "Hits@10": 0.07142857142857142,
+          "MeanRank": 112.0,
+          "RankQueries": 14
+        },
+        "supports": {
+          "MRR": 0.01029574236141154,
+          "Hits@1": 0.0,
+          "Hits@3": 0.0,
+          "Hits@10": 0.0,
+          "MeanRank": 155.14285714285714,
+          "RankQueries": 14
+        },
+        "threatenedBy": {
+          "MRR": 0.013134115423215173,
+          "Hits@1": 0.0,
+          "Hits@3": 0.0,
+          "Hits@10": 0.0,
+          "MeanRank": 209.75,
+          "RankQueries": 12
+        },
+        "threatens": {
+          "MRR": 0.010906952713759988,
+          "Hits@1": 0.0,
+          "Hits@3": 0.0,
+          "Hits@10": 0.0,
+          "MeanRank": 218.41666666666666,
+          "RankQueries": 12
+        },
+        "usesEquipment": {
+          "MRR": 0.7618343477709302,
+          "Hits@1": 0.6721611721611722,
+          "Hits@3": 0.8205128205128205,
+          "Hits@10": 0.9304029304029304,
+          "MeanRank": 6.514652014652015,
+          "RankQueries": 546
+        }
+      }
+    },
+    "type_constrained": {
+      "overall": {
+        "MRR": 0.5719915773757842,
+        "Hits@1": 0.49840891010342087,
+        "Hits@3": 0.6062052505966588,
+        "Hits@10": 0.7171837708830548,
+        "MeanRank": 36.97852028639618,
+        "RankQueries": 2514
+      },
+      "per_family": {
+        "N-to-N": {
+          "MRR": 0.6746278807523028,
+          "Hits@1": 0.5894568690095847,
+          "Hits@3": 0.7204472843450479,
+          "Hits@10": 0.8338658146964856,
+          "MeanRank": 10.180511182108626,
+          "RankQueries": 626
+        },
+        "antisymmetric": {
+          "MRR": 0.015963712167505528,
+          "Hits@1": 0.0,
+          "Hits@3": 0.0,
+          "Hits@10": 0.0297029702970297,
+          "MeanRank": 144.6980198019802,
+          "RankQueries": 202
+        },
+        "composition": {
+          "MRR": 0.40264111343439,
+          "Hits@1": 0.21534653465346534,
+          "Hits@3": 0.4628712871287129,
+          "Hits@10": 0.8613861386138614,
+          "MeanRank": 7.982673267326732,
+          "RankQueries": 404
+        },
+        "general": {
+          "MRR": 0.836243718063504,
+          "Hits@1": 0.7784503631961259,
+          "Hits@3": 0.8837772397094431,
+          "Hits@10": 0.9285714285714286,
+          "MeanRank": 7.186440677966102,
+          "RankQueries": 826
+        },
+        "inverse": {
+          "MRR": 0.01878189167347086,
+          "Hits@1": 0.0,
+          "Hits@3": 0.0,
+          "Hits@10": 0.019230769230769232,
+          "MeanRank": 164.03846153846155,
+          "RankQueries": 52
+        },
+        "symmetric": {
+          "MRR": 0.391247829205385,
+          "Hits@1": 0.3811881188118812,
+          "Hits@3": 0.38613861386138615,
+          "Hits@10": 0.3935643564356436,
+          "MeanRank": 98.19554455445545,
+          "RankQueries": 404
+        }
+      },
+      "per_relation": {
+        "adjacentTo": {
+          "MRR": 0.9815259971509971,
+          "Hits@1": 0.9743589743589743,
+          "Hits@3": 0.9871794871794872,
+          "Hits@10": 0.9871794871794872,
+          "MeanRank": 1.2179487179487178,
+          "RankQueries": 156
+        },
+        "affectedByWeather": {
+          "MRR": 0.9920634920634921,
+          "Hits@1": 0.9841269841269841,
+          "Hits@3": 1.0,
+          "Hits@10": 1.0,
+          "MeanRank": 1.0158730158730158,
+          "RankQueries": 126
+        },
+        "alliedWith": {
+          "MRR": 0.019943820336370828,
+          "Hits@1": 0.008064516129032258,
+          "Hits@3": 0.008064516129032258,
+          "Hits@10": 0.020161290322580645,
+          "MeanRank": 159.19758064516128,
+          "RankQueries": 248
+        },
+        "assignedMission": {
+          "MRR": 0.861150234741784,
+          "Hits@1": 0.7464788732394366,
+          "Hits@3": 0.971830985915493,
+          "Hits@10": 1.0,
+          "MeanRank": 1.3450704225352113,
+          "RankQueries": 142
+        },
+        "engages": {
+          "MRR": 0.015963712167505528,
+          "Hits@1": 0.0,
+          "Hits@3": 0.0,
+          "Hits@10": 0.0297029702970297,
+          "MeanRank": 144.6980198019802,
+          "RankQueries": 202
+        },
+        "hasObjective": {
+          "MRR": 0.9384057971014493,
+          "Hits@1": 0.8913043478260869,
+          "Hits@3": 1.0,
+          "Hits@10": 1.0,
+          "MeanRank": 1.1521739130434783,
+          "RankQueries": 46
+        },
+        "hasParticipant": {
+          "MRR": 0.07939909593467034,
+          "Hits@1": 0.025,
+          "Hits@3": 0.0375,
+          "Hits@10": 0.175,
+          "MeanRank": 35.325,
+          "RankQueries": 80
+        },
+        "locatedAt": {
+          "MRR": 0.9656862745098039,
+          "Hits@1": 0.9411764705882353,
+          "Hits@3": 1.0,
+          "Hits@10": 1.0,
+          "MeanRank": 1.088235294117647,
+          "RankQueries": 102
+        },
+        "movesTo": {
+          "MRR": 0.2553088530757497,
+          "Hits@1": 0.15384615384615385,
+          "Hits@3": 0.25,
+          "Hits@10": 0.5192307692307693,
+          "MeanRank": 23.96153846153846,
+          "RankQueries": 52
+        },
+        "nearLocation": {
+          "MRR": 0.40264111343439,
+          "Hits@1": 0.21534653465346534,
+          "Hits@3": 0.4628712871287129,
+          "Hits@10": 0.8613861386138614,
+          "MeanRank": 7.982673267326732,
+          "RankQueries": 404
+        },
+        "observes": {
+          "MRR": 0.4362696105798412,
+          "Hits@1": 0.3225806451612903,
+          "Hits@3": 0.46774193548387094,
+          "Hits@10": 0.6935483870967742,
+          "MeanRank": 36.37096774193548,
+          "RankQueries": 62
+        },
+        "occursAt": {
+          "MRR": 0.9550827423167849,
+          "Hits@1": 0.9375,
+          "Hits@3": 0.9791666666666666,
+          "Hits@10": 0.9791666666666666,
+          "MeanRank": 3.0,
+          "RankQueries": 48
+        },
+        "occursDuring": {
+          "MRR": 0.8538461538461538,
+          "Hits@1": 0.7692307692307693,
+          "Hits@3": 0.9615384615384616,
+          "Hits@10": 0.9615384615384616,
+          "MeanRank": 2.3846153846153846,
+          "RankQueries": 26
+        },
+        "operatesIn": {
+          "MRR": 0.9708994708994709,
+          "Hits@1": 0.9523809523809523,
+          "Hits@3": 1.0,
+          "Hits@10": 1.0,
+          "MeanRank": 1.0793650793650793,
+          "RankQueries": 126
+        },
+        "reportedBy": {
+          "MRR": 0.9293478260869565,
+          "Hits@1": 0.8695652173913043,
+          "Hits@3": 0.9782608695652174,
+          "Hits@10": 1.0,
+          "MeanRank": 1.173913043478261,
+          "RankQueries": 46
+        },
+        "supplies": {
+          "MRR": 0.5667045988005209,
+          "Hits@1": 0.46,
+          "Hits@3": 0.66,
+          "Hits@10": 0.74,
+          "MeanRank": 31.12,
+          "RankQueries": 50
+        },
+        "supportedBy": {
+          "MRR": 0.03874996964043546,
+          "Hits@1": 0.0,
+          "Hits@3": 0.0,
+          "Hits@10": 0.07142857142857142,
+          "MeanRank": 111.64285714285714,
+          "RankQueries": 14
+        },
+        "supports": {
+          "MRR": 0.010309059134830692,
+          "Hits@1": 0.0,
+          "Hits@3": 0.0,
+          "Hits@10": 0.0,
+          "MeanRank": 154.14285714285714,
+          "RankQueries": 14
+        },
+        "threatenedBy": {
+          "MRR": 0.013202433253866391,
+          "Hits@1": 0.0,
+          "Hits@3": 0.0,
+          "Hits@10": 0.0,
+          "MeanRank": 192.91666666666666,
+          "RankQueries": 12
+        },
+        "threatens": {
+          "MRR": 0.010950230426696827,
+          "Hits@1": 0.0,
+          "Hits@3": 0.0,
+          "Hits@10": 0.0,
+          "MeanRank": 207.83333333333334,
+          "RankQueries": 12
+        },
+        "usesEquipment": {
+          "MRR": 0.7618408895167911,
+          "Hits@1": 0.6721611721611722,
+          "Hits@3": 0.8205128205128205,
+          "Hits@10": 0.9304029304029304,
+          "MeanRank": 6.496336996336996,
+          "RankQueries": 546
+        }
+      }
+    }
+  },
+  "evaluation_seconds": 4.0686306999996305,
+  "peak_gpu_gb": 7.651453018188477,
+  "test_scored_after_validation_selection": true
+}

@@ -1,0 +1,45 @@
+{
+  "status": "PASS",
+  "control": "CompGCN-PM-B",
+  "base_model": "CompGCN",
+  "benchmark_seed": 101,
+  "training_seed": 17,
+  "smoke_epochs": 2,
+  "test_metrics_computed": false,
+  "parameters": 1680510,
+  "config": {
+    "dim": 390,
+    "lr": 0.001,
+    "weight_decay": 0.0,
+    "dropout": 0.3,
+    "objective": "onevsall",
+    "batch_size": 128,
+    "max_epochs": 1000,
+    "eval_every": 5,
+    "patience": 10,
+    "eval_batch_size": 32,
+    "label_smoothing": 0.05,
+    "layers": 2
+  },
+  "training": {
+    "best_val_mrr": 0.011757803692050933,
+    "best_epoch": 2,
+    "seconds": 2.725710800033994
+  },
+  "validation": {
+    "MRR": 0.011757803692050933,
+    "Hits@1": 0.0027844073190135244,
+    "Hits@3": 0.008750994431185362,
+    "Hits@10": 0.018297533810660304,
+    "MeanRank": 571.6507557677008
+  },
+  "type_constrained_validation": {
+    "MRR": 0.03808748097753869,
+    "Hits@1": 0.011137629276054098,
+    "Hits@3": 0.030230708035003977,
+    "Hits@10": 0.06841686555290374,
+    "MeanRank": 182.0389817024662
+  },
+  "validation_seconds": 0.44392609992064536,
+  "peak_gpu_gb": 0.35967159271240234
+}

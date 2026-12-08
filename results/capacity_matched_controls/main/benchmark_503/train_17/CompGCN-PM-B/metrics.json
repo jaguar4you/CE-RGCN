@@ -1,0 +1,146 @@
+{
+  "status": "PASS",
+  "control": "CompGCN-PM-B",
+  "base_model": "CompGCN",
+  "benchmark_seed": 503,
+  "training_seed": 17,
+  "parameters": 1680510,
+  "hpo_trial": 11,
+  "hpo_val_mrr": 0.21279145978061786,
+  "config": {
+    "dim": 390,
+    "lr": 0.001,
+    "weight_decay": 0.0,
+    "dropout": 0.3,
+    "objective": "onevsall",
+    "batch_size": 32,
+    "max_epochs": 1000,
+    "eval_every": 5,
+    "patience": 10,
+    "eval_batch_size": 32,
+    "label_smoothing": 0.1,
+    "layers": 2
+  },
+  "training": {
+    "best_val_mrr": 0.2181545496216964,
+    "best_epoch": 335,
+    "seconds": 1117.3929659000132,
+    "peak_gpu_gb": 0.3590688705444336
+  },
+  "validation_guard": {
+    "queries": 2514,
+    "zero_spread_queries": 0,
+    "zero_spread_rate": 0.0,
+    "target_tied_queries": 0,
+    "target_tie_rate": 0.0,
+    "nonfinite_score_values": 0,
+    "nonfinite_target_queries": 0,
+    "max_target_tie_count": 1,
+    "degenerate": false
+  },
+  "unconstrained": {
+    "MRR": 0.2161572166482328,
+    "Hits@1": 0.13882259347653142,
+    "Hits@3": 0.2394590294351631,
+    "Hits@10": 0.3631662688941925,
+    "MeanRank": 229.92680986475736,
+    "per_family": {
+      "N-to-N": {
+        "MRR": 0.2507127942997117,
+        "Hits@1": 0.13578274760383385,
+        "Hits@3": 0.2971246006389776,
+        "Hits@10": 0.46645367412140576,
+        "MeanRank": 117.3849840255591
+      },
+      "antisymmetric": {
+        "MRR": 0.01146497385499731,
+        "Hits@1": 0.0,
+        "Hits@3": 0.0,
+        "Hits@10": 0.01485148514851485,
+        "MeanRank": 446.7029702970297
+      },
+      "composition": {
+        "MRR": 0.13543950772294985,
+        "Hits@1": 0.06435643564356436,
+        "Hits@3": 0.14108910891089108,
+        "Hits@10": 0.27970297029702973,
+        "MeanRank": 160.4950495049505
+      },
+      "general": {
+        "MRR": 0.39153543191587326,
+        "Hits@1": 0.288135593220339,
+        "Hits@3": 0.4346246973365617,
+        "Hits@10": 0.5920096852300242,
+        "MeanRank": 89.82324455205811
+      },
+      "inverse": {
+        "MRR": 0.005039238208184815,
+        "Hits@1": 0.0,
+        "Hits@3": 0.0,
+        "Hits@10": 0.0,
+        "MeanRank": 477.1730769230769
+      },
+      "symmetric": {
+        "MRR": 0.01428029810376116,
+        "Hits@1": 0.0,
+        "Hits@3": 0.0,
+        "Hits@10": 0.039603960396039604,
+        "MeanRank": 619.980198019802
+      }
+    }
+  },
+  "type_constrained": {
+    "MRR": 0.25651285262721973,
+    "Hits@1": 0.1718377088305489,
+    "Hits@3": 0.28042959427207637,
+    "Hits@10": 0.42521877486077964,
+    "MeanRank": 77.85759745425617,
+    "per_family": {
+      "N-to-N": {
+        "MRR": 0.31294544897225124,
+        "Hits@1": 0.20287539936102236,
+        "Hits@3": 0.36421725239616615,
+        "Hits@10": 0.5111821086261981,
+        "MeanRank": 52.37859424920128
+      },
+      "antisymmetric": {
+        "MRR": 0.014169362533381817,
+        "Hits@1": 0.0,
+        "Hits@3": 0.0,
+        "Hits@10": 0.019801980198019802,
+        "MeanRank": 189.14851485148515
+      },
+      "composition": {
+        "MRR": 0.15367871590780524,
+        "Hits@1": 0.07178217821782178,
+        "Hits@3": 0.15841584158415842,
+        "Hits@10": 0.3217821782178218,
+        "MeanRank": 69.57920792079207
+      },
+      "general": {
+        "MRR": 0.4362841431373076,
+        "Hits@1": 0.324455205811138,
+        "Hits@3": 0.4830508474576271,
+        "Hits@10": 0.6719128329297821,
+        "MeanRank": 29.53995157384988
+      },
+      "inverse": {
+        "MRR": 0.008507969936458235,
+        "Hits@1": 0.0,
+        "Hits@3": 0.0,
+        "Hits@10": 0.0,
+        "MeanRank": 186.40384615384616
+      },
+      "symmetric": {
+        "MRR": 0.057445374558398064,
+        "Hits@1": 0.019801980198019802,
+        "Hits@3": 0.034653465346534656,
+        "Hits@10": 0.1485148514851485,
+        "MeanRank": 154.7871287128713
+      }
+    }
+  },
+  "evaluation_seconds": 0.5043289000168443,
+  "test_scored": true,
+  "finished_at": "2026-12-02T08:12:26+09:00"
+}

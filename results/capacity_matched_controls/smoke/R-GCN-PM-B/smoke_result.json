@@ -1,0 +1,46 @@
+{
+  "status": "PASS",
+  "control": "R-GCN-PM-B",
+  "base_model": "R-GCN",
+  "benchmark_seed": 101,
+  "training_seed": 17,
+  "smoke_epochs": 2,
+  "test_metrics_computed": false,
+  "parameters": 1678560,
+  "config": {
+    "dim": 256,
+    "lr": 0.0003,
+    "weight_decay": 0.0,
+    "dropout": 0.2,
+    "objective": "onevsall",
+    "batch_size": 64,
+    "max_epochs": 500,
+    "eval_every": 5,
+    "patience": 10,
+    "eval_batch_size": 32,
+    "label_smoothing": 0.1,
+    "bases": 8,
+    "layers": 2
+  },
+  "training": {
+    "best_val_mrr": 0.016097624923188312,
+    "best_epoch": 2,
+    "seconds": 15.479644699953496
+  },
+  "validation": {
+    "MRR": 0.016097624923188312,
+    "Hits@1": 0.0027844073190135244,
+    "Hits@3": 0.008353221957040573,
+    "Hits@10": 0.03381066030230708,
+    "MeanRank": 613.9291964996022
+  },
+  "type_constrained_validation": {
+    "MRR": 0.036024913659189965,
+    "Hits@1": 0.007557677008750994,
+    "Hits@3": 0.02545743834526651,
+    "Hits@10": 0.07836117740652347,
+    "MeanRank": 184.70644391408115
+  },
+  "validation_seconds": 0.5463938000611961,
+  "peak_gpu_gb": 14.923867225646973
+}

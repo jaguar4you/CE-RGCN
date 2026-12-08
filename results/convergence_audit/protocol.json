@@ -1,0 +1,14 @@
+{
+  "models": [
+    "ComplEx",
+    "RotatE",
+    "CompGCN",
+    "TuckER"
+  ],
+  "development_seed": 701,
+  "training_seed": 31027,
+  "audit_max_epochs": 1000,
+  "selection_metric": "validation_filtered_MRR",
+  "test_evaluated": false,
+  "purpose": "convergence audit only"
+}

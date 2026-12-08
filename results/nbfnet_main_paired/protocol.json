@@ -1,0 +1,52 @@
+{
+  "model": "NBFNet",
+  "benchmark_seeds": [
+    101,
+    211,
+    307,
+    401,
+    503
+  ],
+  "training_seeds": [
+    17,
+    43
+  ],
+  "num_runs": 10,
+  "selected_hpo_trial": 0,
+  "selected_hpo_val_mrr": 0.5977519154548645,
+  "selected_config": {
+    "lr": 0.005,
+    "batch_size": 64,
+    "num_negative": 32,
+    "adversarial_temperature": 0.5,
+    "weight_decay": 0.0
+  },
+  "architecture": {
+    "input_dim": 32,
+    "hidden_dims": [
+      32,
+      32,
+      32,
+      32,
+      32,
+      32
+    ],
+    "message_func": "distmult",
+    "aggregate_func": "pna",
+    "short_cut": true,
+    "layer_norm": true,
+    "dependent": true,
+    "remove_one_hop": true
+  },
+  "max_epochs": 40,
+  "eval_every": 2,
+  "patience": 6,
+  "ranking_rule": "1 + count(candidate_score > gold_score)",
+  "test_used_for_selection": false,
+  "filter_truth": "train + validation + test",
+  "scatter_backend": "native PyTorch",
+  "propagation_backend": "standard PyG",
+  "gpu": "NVIDIA GeForce RTX 5090",
+  "torch": "2.12.0+cu130",
+  "cuda": "13.0"
+}

@@ -1,0 +1,20 @@
+{
+  "condition": "drop_25",
+  "forward_edges": 7542,
+  "encoder_edges": 15084,
+  "retained_fraction": 0.7497763197136892,
+  "changed_fraction": 0.2502236802863108,
+  "duplicate_forward_edges": 0,
+  "valid_test_overlap": 0,
+  "synthetic_edges": 0,
+  "synthetic_true_overlap": 0,
+  "domain_range_violations": 0,
+  "relation_support_preserved": true,
+  "relation_counts_equal_original": false,
+  "relation_degree_preserved": false,
+  "inverse_encoder_pairing_ok": true,
+  "original_encoder_exact": false,
+  "pass": true,
+  "benchmark_seed": 503,
+  "perturbation_seed": 9203
+}

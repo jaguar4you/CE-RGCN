@@ -1,0 +1,9 @@
+{
+  "model": "CE-RGCN",
+  "trial": 16,
+  "val_mrr": 0.36778744650590983,
+  "best_epoch": 40,
+  "identity_error": 0.0,
+  "training_seed": 31027,
+  "max_epochs": 1000
+}

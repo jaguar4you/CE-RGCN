@@ -1,0 +1,163 @@
+[
+  {
+    "id": 1,
+    "relation": "adjacentTo",
+    "domain": "Location",
+    "range": "Location",
+    "family": "symmetric"
+  },
+  {
+    "id": 2,
+    "relation": "alliedWith",
+    "domain": "Unit",
+    "range": "Unit",
+    "family": "symmetric"
+  },
+  {
+    "id": 3,
+    "relation": "engages",
+    "domain": "Unit",
+    "range": "Unit",
+    "family": "antisymmetric"
+  },
+  {
+    "id": 4,
+    "relation": "threatens",
+    "domain": "Unit",
+    "range": "Unit",
+    "family": "inverse"
+  },
+  {
+    "id": 5,
+    "relation": "threatenedBy",
+    "domain": "Unit",
+    "range": "Unit",
+    "family": "inverse"
+  },
+  {
+    "id": 6,
+    "relation": "supports",
+    "domain": "Unit",
+    "range": "Unit",
+    "family": "inverse"
+  },
+  {
+    "id": 7,
+    "relation": "supportedBy",
+    "domain": "Unit",
+    "range": "Unit",
+    "family": "inverse"
+  },
+  {
+    "id": 8,
+    "relation": "nearLocation",
+    "domain": "Unit",
+    "range": "Location",
+    "family": "composition"
+  },
+  {
+    "id": 9,
+    "relation": "hasParticipant",
+    "domain": "Engagement",
+    "range": "Unit",
+    "family": "N-to-N"
+  },
+  {
+    "id": 10,
+    "relation": "usesEquipment",
+    "domain": "Unit",
+    "range": "Equipment",
+    "family": "N-to-N"
+  },
+  {
+    "id": 11,
+    "relation": "belongsTo",
+    "domain": "Unit",
+    "range": "Unit",
+    "family": "general"
+  },
+  {
+    "id": 12,
+    "relation": "commands",
+    "domain": "Commander",
+    "range": "Unit",
+    "family": "general"
+  },
+  {
+    "id": 13,
+    "relation": "locatedAt",
+    "domain": "Unit",
+    "range": "Location",
+    "family": "general"
+  },
+  {
+    "id": 14,
+    "relation": "assignedMission",
+    "domain": "Unit",
+    "range": "Mission",
+    "family": "general"
+  },
+  {
+    "id": 15,
+    "relation": "occursAt",
+    "domain": "Event",
+    "range": "Location",
+    "family": "general"
+  },
+  {
+    "id": 16,
+    "relation": "occursDuring",
+    "domain": "Event",
+    "range": "Time",
+    "family": "general"
+  },
+  {
+    "id": 17,
+    "relation": "operatesIn",
+    "domain": "Unit",
+    "range": "Terrain",
+    "family": "general"
+  },
+  {
+    "id": 18,
+    "relation": "affectedByWeather",
+    "domain": "Unit",
+    "range": "Weather",
+    "family": "general"
+  },
+  {
+    "id": 19,
+    "relation": "hasObjective",
+    "domain": "Mission",
+    "range": "Location",
+    "family": "general"
+  },
+  {
+    "id": 20,
+    "relation": "reportedBy",
+    "domain": "Event",
+    "range": "Unit",
+    "family": "general"
+  },
+  {
+    "id": 21,
+    "relation": "observes",
+    "domain": "Intelligence_Gathering",
+    "range": "Unit",
+    "family": "general"
+  },
+  {
+    "id": 22,
+    "relation": "movesTo",
+    "domain": "Movement",
+    "range": "Location",
+    "family": "general"
+  },
+  {
+    "id": 23,
+    "relation": "supplies",
+    "domain": "Supply_Operation",
+    "range": "Unit",
+    "family": "general"
+  }
+]

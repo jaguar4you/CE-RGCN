@@ -1,0 +1,4 @@
+model,best_val_mrr,best_epoch,trial,identity_error
+ComplEx,0.357217364746761,615,fixed,
+CE-RGCN,0.36778744650590983,40,16,0.0
+CE-RGCN-B,0.39408371342444887,5,13,0.0

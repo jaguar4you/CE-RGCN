@@ -1,0 +1,44 @@
+{
+  "benchmark_seeds": [
+    101,
+    211,
+    307,
+    401,
+    503
+  ],
+  "training_seeds": [
+    17,
+    43
+  ],
+  "paired_runs_per_model": 10,
+  "models": [
+    "CE-RGCN",
+    "CE-RGCN-B"
+  ],
+  "warm_start": "Converged pretrained ComplEx checkpoint from results/main_converged.",
+  "random_control": "Untrained random ComplEx initialization with the same CE architecture and zero-start relational residual encoder.",
+  "identity_start_verification": "Direct parameter verification: entity/rr/ri exact copy plus zero self-loop and zero effective relation operators.",
+  "ce_checkpoint_structure": {
+    "CE-RGCN": [
+      "entity",
+      "rr",
+      "ri",
+      "layers.0.self_w",
+      "layers.0.rel_w",
+      "layers.1.self_w",
+      "layers.1.rel_w"
+    ],
+    "CE-RGCN-B": [
+      "entity",
+      "rr",
+      "ri",
+      "layers.0.self_w",
+      "layers.0.base",
+      "layers.0.coeff",
+      "layers.1.self_w",
+      "layers.1.base",
+      "layers.1.coeff"
+    ]
+  },
+  "test_used_for_hyperparameter_selection": false
+}

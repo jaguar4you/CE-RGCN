@@ -1,0 +1,34 @@
+[
+  {
+    "control": "R-GCN-PM-B",
+    "parameters": 1678560,
+    "validation_mrr": 0.016097624923188312,
+    "type_validation_mrr": 0.036024913659189965,
+    "train_seconds": 15.479644699953496,
+    "peak_gpu_gb": 14.923867225646973
+  },
+  {
+    "control": "CompGCN-PM-B",
+    "parameters": 1680510,
+    "validation_mrr": 0.011757803692050933,
+    "type_validation_mrr": 0.03808748097753869,
+    "train_seconds": 2.725710800033994,
+    "peak_gpu_gb": 0.35967159271240234
+  },
+  {
+    "control": "R-GCN-PM-F",
+    "parameters": 6658560,
+    "validation_mrr": 0.03530374337628401,
+    "type_validation_mrr": 0.04104876838898223,
+    "train_seconds": 13.817443900043145,
+    "peak_gpu_gb": 14.979208946228027
+  },
+  {
+    "control": "CompGCN-PM-F",
+    "parameters": 6657662,
+    "validation_mrr": 0.010594799462592487,
+    "type_validation_mrr": 0.03801798677215759,
+    "train_seconds": 3.260651200078428,
+    "peak_gpu_gb": 0.7903285026550293
+  }
+]

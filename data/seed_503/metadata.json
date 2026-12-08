@@ -1,0 +1,37 @@
+{
+  "seed": 503,
+  "entities": 1923,
+  "relations": 23,
+  "triples": 12573,
+  "split_sizes": {
+    "train": 10059,
+    "validation": 1257,
+    "test": 1257
+  },
+  "family_counts": {
+    "train": {
+      "N-to-N": 854,
+      "antisymmetric": 1098,
+      "composition": 1396,
+      "general": 4767,
+      "inverse": 548,
+      "symmetric": 1396
+    },
+    "validation": {
+      "N-to-N": 313,
+      "antisymmetric": 101,
+      "composition": 202,
+      "general": 413,
+      "inverse": 26,
+      "symmetric": 202
+    },
+    "test": {
+      "N-to-N": 313,
+      "antisymmetric": 101,
+      "composition": 202,
+      "general": 413,
+      "inverse": 26,
+      "symmetric": 202
+    }
+  }
+}

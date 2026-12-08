@@ -1,0 +1,95 @@
+{
+  "model": "NBFNet",
+  "trial_id": 0,
+  "best_config": {
+    "lr": 0.005,
+    "batch_size": 64,
+    "num_negative": 32,
+    "adversarial_temperature": 0.5,
+    "weight_decay": 0.0
+  },
+  "best_val_mrr": 0.5977519154548645,
+  "best_epoch": 30,
+  "needs_convergence_extension": false,
+  "architecture": {
+    "input_dim": 32,
+    "hidden_dims": [
+      32,
+      32,
+      32,
+      32,
+      32,
+      32
+    ],
+    "message_func": "distmult",
+    "aggregate_func": "pna",
+    "short_cut": true,
+    "layer_norm": true,
+    "dependent": true,
+    "remove_one_hop": true
+  },
+  "protocol": {
+    "model": "NBFNet",
+    "purpose": "M6 path-based comparator HPO",
+    "development_benchmark_seed": 701,
+    "training_seed": 31027,
+    "hpo_seed": 20261118,
+    "num_trials": 20,
+    "selection_metric": "validation filtered MRR, head+tail",
+    "ranking_rule": "1 + count(candidate_score > gold_score)",
+    "test_metrics_computed": false,
+    "test_triples_used_only_for": "filtered-ranking known-true mask",
+    "architecture": {
+      "input_dim": 32,
+      "hidden_dims": [
+        32,
+        32,
+        32,
+        32,
+        32,
+        32
+      ],
+      "message_func": "distmult",
+      "aggregate_func": "pna",
+      "short_cut": true,
+      "layer_norm": true,
+      "dependent": true,
+      "remove_one_hop": true
+    },
+    "search_space": {
+      "lr": [
+        0.001,
+        0.003,
+        0.005
+      ],
+      "batch_size": [
+        32,
+        64
+      ],
+      "num_negative": [
+        16,
+        32,
+        64
+      ],
+      "adversarial_temperature": [
+        0.0,
+        0.5,
+        1.0
+      ],
+      "weight_decay": [
+        0.0,
+        1e-05,
+        0.0001
+      ]
+    },
+    "max_epochs": 40,
+    "eval_every": 2,
+    "patience": 6,
+    "eval_batch_size": 8,
+    "optimizer": "Adam",
+    "negative_sampling": "strict",
+    "scatter_backend": "native PyTorch",
+    "propagation_backend": "standard PyG"
+  },
+  "test_scored": false
+}

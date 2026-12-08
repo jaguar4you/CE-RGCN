@@ -1,0 +1,108 @@
+{
+  "benchmark_seed": 701,
+  "training_seed": 31027,
+  "test_scored": false,
+  "controls": {
+    "R-GCN-PM-B": {
+      "control": "R-GCN-PM-B",
+      "base_model": "R-GCN",
+      "parameters": 1678560,
+      "selected_trial": 7,
+      "reported_hpo_val_mrr": 1.0,
+      "retrained_best_val_mrr": 1.0,
+      "retrained_best_epoch": 70,
+      "parameter_nonfinite": 0,
+      "score_audit": {
+        "queries": 2514,
+        "rank1_queries": 2514,
+        "rank1_rate": 1.0,
+        "tied_target_queries": 2514,
+        "target_tie_rate": 1.0,
+        "zero_spread_queries": 2514,
+        "zero_spread_rate": 1.0,
+        "max_target_tie_count": 1923,
+        "nonfinite_score_values": 0,
+        "nonfinite_target_queries": 0,
+        "max_abs_finite_score": 0.0
+      },
+      "degenerate": true,
+      "test_scored": false
+    },
+    "CompGCN-PM-B": {
+      "control": "CompGCN-PM-B",
+      "base_model": "CompGCN",
+      "parameters": 1680510,
+      "selected_trial": 4,
+      "reported_hpo_val_mrr": 1.0,
+      "retrained_best_val_mrr": 1.0,
+      "retrained_best_epoch": 65,
+      "parameter_nonfinite": 0,
+      "score_audit": {
+        "queries": 2514,
+        "rank1_queries": 2514,
+        "rank1_rate": 1.0,
+        "tied_target_queries": 2514,
+        "target_tie_rate": 1.0,
+        "zero_spread_queries": 2514,
+        "zero_spread_rate": 1.0,
+        "max_target_tie_count": 1923,
+        "nonfinite_score_values": 0,
+        "nonfinite_target_queries": 0,
+        "max_abs_finite_score": 0.0
+      },
+      "degenerate": true,
+      "test_scored": false
+    },
+    "R-GCN-PM-F": {
+      "control": "R-GCN-PM-F",
+      "base_model": "R-GCN",
+      "parameters": 6658560,
+      "selected_trial": 7,
+      "reported_hpo_val_mrr": 1.0,
+      "retrained_best_val_mrr": 1.0,
+      "retrained_best_epoch": 55,
+      "parameter_nonfinite": 0,
+      "score_audit": {
+        "queries": 2514,
+        "rank1_queries": 2514,
+        "rank1_rate": 1.0,
+        "tied_target_queries": 2514,
+        "target_tie_rate": 1.0,
+        "zero_spread_queries": 2050,
+        "zero_spread_rate": 0.8154335719968179,
+        "max_target_tie_count": 1923,
+        "nonfinite_score_values": 0,
+        "nonfinite_target_queries": 0,
+        "max_abs_finite_score": 302084736.0
+      },
+      "degenerate": true,
+      "test_scored": false
+    },
+    "CompGCN-PM-F": {
+      "control": "CompGCN-PM-F",
+      "base_model": "CompGCN",
+      "parameters": 6657662,
+      "selected_trial": 4,
+      "reported_hpo_val_mrr": 1.0,
+      "retrained_best_val_mrr": 1.0,
+      "retrained_best_epoch": 55,
+      "parameter_nonfinite": 0,
+      "score_audit": {
+        "queries": 2514,
+        "rank1_queries": 2514,
+        "rank1_rate": 1.0,
+        "tied_target_queries": 2514,
+        "target_tie_rate": 1.0,
+        "zero_spread_queries": 2514,
+        "zero_spread_rate": 1.0,
+        "max_target_tie_count": 1923,
+        "nonfinite_score_values": 0,
+        "nonfinite_target_queries": 0,
+        "max_abs_finite_score": 0.0
+      },
+      "degenerate": true,
+      "test_scored": false
+    }
+  },
+  "all_selected_invalid": true
+}

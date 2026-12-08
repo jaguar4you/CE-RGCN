@@ -1,0 +1,14 @@
+{
+  "model": "RotatE",
+  "training_seed": 31027,
+  "original_hpo_val_mrr": 0.33246154621681206,
+  "original_max_epochs": 500,
+  "audit_max_epochs": 1000,
+  "audit_best_val_mrr": 0.3324615944056586,
+  "audit_best_epoch": 460,
+  "delta_val_mrr": 4.8188846524244155e-08,
+  "best_epoch_after_500": false,
+  "training_seconds": 318.4969734000042,
+  "peak_gpu_gb": 0.1427607536315918,
+  "test_evaluated": false
+}

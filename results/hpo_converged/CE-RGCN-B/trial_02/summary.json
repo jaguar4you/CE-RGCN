@@ -1,0 +1,10 @@
+{
+  "trial": 2,
+  "model": "CE-RGCN-B",
+  "val_mrr": 0.31429572559769575,
+  "best_epoch": 20,
+  "identity_error": 0.0,
+  "parameters": 2596708,
+  "training_seconds": 146.4752843000024,
+  "peak_gpu_gb": 14.939161777496338
+}

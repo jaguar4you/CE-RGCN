@@ -1,0 +1,45 @@
+{
+  "phase": "M7_capacity_overfitting_audit",
+  "training_performed": false,
+  "benchmark_seeds": [
+    101,
+    211,
+    307,
+    401,
+    503
+  ],
+  "training_seeds": [
+    17,
+    43
+  ],
+  "models": [
+    "ComplEx",
+    "R-GCN",
+    "CE-RGCN",
+    "CE-RGCN-B"
+  ],
+  "model_roots": {
+    "ComplEx": "results\\main_converged",
+    "R-GCN": "results\\main",
+    "CE-RGCN": "results\\main_converged",
+    "CE-RGCN-B": "results\\main_converged"
+  },
+  "history_schema": {
+    "every_epoch": [
+      "epoch",
+      "train_loss"
+    ],
+    "validation_epochs": [
+      "val_mrr"
+    ]
+  },
+  "hard_checks": [
+    "40 exact benchmark/training/model combinations",
+    "parameter counts match the final audited values",
+    "metrics best_val_mrr equals the maximum stored validation MRR",
+    "metrics best_epoch matches the epoch encoded by engine.py",
+    "epochs strictly increase and all stored values are finite"
+  ],
+  "interpretation_guardrail": "train_loss and val_mrr are different metrics and are not interpreted as a train-validation loss gap",
+  "pass": true
+}

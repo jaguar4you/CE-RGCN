@@ -1,0 +1,35 @@
+{
+  "status": "PASS",
+  "control": "CompGCN-PM-B",
+  "base_model": "CompGCN",
+  "trial_id": 6,
+  "parameters": 1680510,
+  "config": {
+    "dim": 390,
+    "lr": 0.0003,
+    "weight_decay": 1e-06,
+    "dropout": 0.2,
+    "objective": "onevsall",
+    "batch_size": 256,
+    "max_epochs": 1000,
+    "eval_every": 5,
+    "patience": 10,
+    "eval_batch_size": 32,
+    "label_smoothing": 0.05,
+    "layers": 2
+  },
+  "optimization_config": {
+    "lr": 0.0003,
+    "weight_decay": 1e-06,
+    "dropout": 0.2,
+    "batch_size": 256,
+    "label_smoothing": 0.05
+  },
+  "best_val_mrr": 0.15188542468165667,
+  "best_epoch": 295,
+  "max_epochs": 1000,
+  "at_epoch_boundary": false,
+  "seconds": 341.3334488000255,
+  "peak_gpu_gb": 0.36059045791625977,
+  "test_scored": false
+}

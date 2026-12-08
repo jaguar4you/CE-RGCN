@@ -1,0 +1,14 @@
+{
+  "dim": 390,
+  "lr": 0.001,
+  "weight_decay": 0.0,
+  "dropout": 0.3,
+  "objective": "onevsall",
+  "batch_size": 32,
+  "max_epochs": 1000,
+  "eval_every": 5,
+  "patience": 10,
+  "eval_batch_size": 32,
+  "label_smoothing": 0.1,
+  "layers": 2
+}

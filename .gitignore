@@ -1,0 +1,69 @@
+﻿# Python cache / compiled files
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+env/
+.env/
+.env.*
+
+# IDE / editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Python tooling
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+*.bak
+
+# Model checkpoints / large binary artifacts
+*.pt
+*.pth
+*.ckpt
+*.bin
+
+# Generated caches
+cache/
+tmp/
+temp/
+
+# Local development backups
+src_backup_before_pathfix/
+
+# Local experiment outputs that are not part of the archived release
+results/**/checkpoint.pt
+
+# Keep curated result summaries and reproducibility artifacts
+!results/**/*.json
+!results/**/*.csv
+!results/**/*.txt
+!results/**/*.md
+!results/**/*.png
+!results/**/*.pdf
+
+# Recomputed validation outputs
+results/recomputed_main_statistics/
+results/recomputed_integrated_statistics/
+.env
+!.env.example

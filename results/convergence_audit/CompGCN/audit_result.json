@@ -1,0 +1,14 @@
+{
+  "model": "CompGCN",
+  "training_seed": 31027,
+  "original_hpo_val_mrr": 0.15613983530873946,
+  "original_max_epochs": 500,
+  "audit_max_epochs": 1000,
+  "audit_best_val_mrr": 0.1674137023825895,
+  "audit_best_epoch": 585,
+  "delta_val_mrr": 0.011273867073850058,
+  "best_epoch_after_500": true,
+  "training_seconds": 1009.575233999989,
+  "peak_gpu_gb": 0.15984821319580078,
+  "test_evaluated": false
+}

@@ -1,0 +1,212 @@
+{
+  "protocol": {
+    "benchmark_seeds": [
+      101,
+      211,
+      307,
+      401,
+      503
+    ],
+    "training_seeds": [
+      17,
+      43
+    ],
+    "num_paired_runs_per_model": 10,
+    "selection_metric": "validation_filtered_MRR",
+    "main_test_metric": "filtered_MRR",
+    "test_used_for_selection": false
+  },
+  "models": {
+    "TransE": {
+      "best_config": {
+        "dim": 128,
+        "lr": 0.01,
+        "weight_decay": 1e-06,
+        "dropout": 0.2,
+        "objective": "negative",
+        "batch_size": 1024,
+        "max_epochs": 500,
+        "eval_every": 5,
+        "patience": 10,
+        "eval_batch_size": 32,
+        "num_negatives": 64,
+        "gamma": 6.0,
+        "p_norm": 2
+      },
+      "hpo_validation_mrr": 0.2078168904520639,
+      "hpo_trial": 11,
+      "hpo_parameters": 249088
+    },
+    "DistMult": {
+      "best_config": {
+        "dim": 128,
+        "lr": 0.003,
+        "weight_decay": 1e-06,
+        "dropout": 0.2,
+        "objective": "onevsall",
+        "batch_size": 64,
+        "max_epochs": 500,
+        "eval_every": 5,
+        "patience": 10,
+        "eval_batch_size": 32,
+        "label_smoothing": 0.0
+      },
+      "hpo_validation_mrr": 0.14354062436466108,
+      "hpo_trial": 11,
+      "hpo_parameters": 249088
+    },
+    "ComplEx": {
+      "best_config": {
+        "dim": 128,
+        "lr": 0.01,
+        "weight_decay": 0.0,
+        "dropout": 0.3,
+        "objective": "onevsall",
+        "batch_size": 128,
+        "max_epochs": 500,
+        "eval_every": 5,
+        "patience": 10,
+        "eval_batch_size": 32,
+        "label_smoothing": 0.1
+      },
+      "hpo_validation_mrr": 0.3338666413289481,
+      "hpo_trial": 10,
+      "hpo_parameters": 498176
+    },
+    "RotatE": {
+      "best_config": {
+        "dim": 64,
+        "lr": 0.003,
+        "weight_decay": 0.0,
+        "dropout": 0.1,
+        "objective": "negative",
+        "batch_size": 256,
+        "max_epochs": 500,
+        "eval_every": 5,
+        "patience": 10,
+        "eval_batch_size": 32,
+        "num_negatives": 32,
+        "gamma": 24.0
+      },
+      "hpo_validation_mrr": 0.33246154621681206,
+      "hpo_trial": 2,
+      "hpo_parameters": 247616
+    },
+    "R-GCN": {
+      "best_config": {
+        "dim": 128,
+        "lr": 0.0003,
+        "weight_decay": 0.0,
+        "dropout": 0.2,
+        "objective": "onevsall",
+        "batch_size": 64,
+        "max_epochs": 500,
+        "eval_every": 5,
+        "patience": 10,
+        "eval_batch_size": 32,
+        "label_smoothing": 0.1,
+        "bases": 15,
+        "layers": 2
+      },
+      "hpo_validation_mrr": 0.22842945915466462,
+      "hpo_trial": 3,
+      "hpo_parameters": 774756
+    },
+    "CompGCN": {
+      "best_config": {
+        "dim": 128,
+        "lr": 0.001,
+        "weight_decay": 0.0,
+        "dropout": 0.3,
+        "objective": "onevsall",
+        "batch_size": 128,
+        "max_epochs": 500,
+        "eval_every": 5,
+        "patience": 10,
+        "eval_batch_size": 32,
+        "label_smoothing": 0.05,
+        "layers": 2
+      },
+      "hpo_validation_mrr": 0.15613983530873946,
+      "hpo_trial": 15,
+      "hpo_parameters": 350336
+    },
+    "ConvE": {
+      "best_config": {
+        "dim": 128,
+        "lr": 0.01,
+        "weight_decay": 0.0001,
+        "dropout": 0.3,
+        "objective": "onevsall",
+        "batch_size": 128,
+        "max_epochs": 500,
+        "eval_every": 5,
+        "patience": 10,
+        "eval_batch_size": 32,
+        "label_smoothing": 0.05,
+        "channels": 32,
+        "kernel": 3
+      },
+      "hpo_validation_mrr": 0.19670108907919426,
+      "hpo_trial": 4,
+      "hpo_parameters": 1303301
+    },
+    "TuckER": {
+      "best_config": {
+        "dim": 128,
+        "lr": 0.001,
+        "weight_decay": 0.0,
+        "dropout": 0.3,
+        "objective": "onevsall",
+        "batch_size": 256,
+        "max_epochs": 500,
+        "eval_every": 5,
+        "patience": 10,
+        "eval_batch_size": 32,
+        "label_smoothing": 0.1
+      },
+      "hpo_validation_mrr": 0.26713372941964086,
+      "hpo_trial": 12,
+      "hpo_parameters": 2346240
+    },
+    "CE-RGCN": {
+      "best_config": {
+        "dim": 128,
+        "lr": 0.0001,
+        "weight_decay": 0.0001,
+        "dropout": 0.0,
+        "objective": "onevsall",
+        "batch_size": 128,
+        "label_smoothing": 0.0,
+        "layers": 2,
+        "max_epochs": 500,
+        "eval_every": 5,
+        "patience": 10,
+        "eval_batch_size": 32
+      },
+      "hpo_validation_mrr": 0.3725506845456967,
+      "hpo_trial": 20,
+      "hpo_parameters": 6658560
+    },
+    "CE-RGCN-B": {
+      "best_config": {
+        "dim": 128,
+        "lr": 0.003,
+        "weight_decay": 0.0001,
+        "dropout": 0.0,
+        "objective": "onevsall",
+        "batch_size": 64,
+        "label_smoothing": 0.1,
+        "layers": 2,
+        "max_epochs": 500,
+        "eval_every": 5,
+        "patience": 10,
+        "eval_batch_size": 32,
+        "bases": 8
+      },
+      "hpo_validation_mrr": 0.38191365028297486,
+      "hpo_trial": 17,
+      "hpo_parameters": 1678560
+    }
+  }
+}

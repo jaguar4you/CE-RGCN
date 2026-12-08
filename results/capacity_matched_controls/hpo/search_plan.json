@@ -1,0 +1,715 @@
+{
+  "purpose": "Reviewer capacity-control optimization audit",
+  "development_benchmark_seed": 701,
+  "training_seed": 31027,
+  "hpo_seed": 20261126,
+  "num_trials_per_control": 20,
+  "test_metrics_computed": false,
+  "selection_metric": "validation filtered MRR, head+tail",
+  "architecture_search": false,
+  "capacity_fields_frozen": [
+    "dim",
+    "layers",
+    "bases"
+  ],
+  "search_dimensions": {
+    "lr": [
+      0.0003,
+      0.001,
+      0.003,
+      0.01,
+      0.03
+    ],
+    "weight_decay": [
+      0.0,
+      1e-06,
+      1e-05,
+      0.0001
+    ],
+    "dropout": [
+      0.0,
+      0.1,
+      0.2,
+      0.3
+    ],
+    "batch_size": [
+      32,
+      64,
+      128,
+      256
+    ],
+    "label_smoothing": [
+      0.0,
+      0.05,
+      0.1
+    ]
+  },
+  "controls": {
+    "R-GCN-PM-B": {
+      "base_model": "R-GCN",
+      "target": "CE-RGCN-B",
+      "parameter_count": 1678560,
+      "frozen_architecture": {
+        "dim": 256,
+        "layers": 2,
+        "bases": 8
+      },
+      "base_config": {
+        "dim": 256,
+        "lr": 0.0003,
+        "weight_decay": 0.0,
+        "dropout": 0.2,
+        "objective": "onevsall",
+        "batch_size": 64,
+        "max_epochs": 500,
+        "eval_every": 5,
+        "patience": 10,
+        "eval_batch_size": 32,
+        "label_smoothing": 0.1,
+        "bases": 8,
+        "layers": 2
+      },
+      "trial_optimization_configs": [
+        {
+          "lr": 0.0003,
+          "weight_decay": 0.0,
+          "dropout": 0.2,
+          "batch_size": 64,
+          "label_smoothing": 0.1
+        },
+        {
+          "lr": 0.003,
+          "weight_decay": 1e-05,
+          "dropout": 0.0,
+          "batch_size": 128,
+          "label_smoothing": 0.0
+        },
+        {
+          "lr": 0.003,
+          "weight_decay": 1e-06,
+          "dropout": 0.1,
+          "batch_size": 256,
+          "label_smoothing": 0.1
+        },
+        {
+          "lr": 0.0003,
+          "weight_decay": 0.0,
+          "dropout": 0.2,
+          "batch_size": 128,
+          "label_smoothing": 0.1
+        },
+        {
+          "lr": 0.01,
+          "weight_decay": 1e-06,
+          "dropout": 0.1,
+          "batch_size": 32,
+          "label_smoothing": 0.1
+        },
+        {
+          "lr": 0.01,
+          "weight_decay": 1e-05,
+          "dropout": 0.1,
+          "batch_size": 64,
+          "label_smoothing": 0.0
+        },
+        {
+          "lr": 0.0003,
+          "weight_decay": 1e-06,
+          "dropout": 0.2,
+          "batch_size": 256,
+          "label_smoothing": 0.05
+        },
+        {
+          "lr": 0.03,
+          "weight_decay": 1e-05,
+          "dropout": 0.1,
+          "batch_size": 32,
+          "label_smoothing": 0.0
+        },
+        {
+          "lr": 0.001,
+          "weight_decay": 1e-05,
+          "dropout": 0.0,
+          "batch_size": 256,
+          "label_smoothing": 0.05
+        },
+        {
+          "lr": 0.001,
+          "weight_decay": 1e-05,
+          "dropout": 0.3,
+          "batch_size": 128,
+          "label_smoothing": 0.1
+        },
+        {
+          "lr": 0.01,
+          "weight_decay": 1e-06,
+          "dropout": 0.2,
+          "batch_size": 128,
+          "label_smoothing": 0.0
+        },
+        {
+          "lr": 0.001,
+          "weight_decay": 0.0,
+          "dropout": 0.3,
+          "batch_size": 32,
+          "label_smoothing": 0.1
+        },
+        {
+          "lr": 0.01,
+          "weight_decay": 1e-06,
+          "dropout": 0.1,
+          "batch_size": 256,
+          "label_smoothing": 0.1
+        },
+        {
+          "lr": 0.01,
+          "weight_decay": 1e-06,
+          "dropout": 0.1,
+          "batch_size": 64,
+          "label_smoothing": 0.1
+        },
+        {
+          "lr": 0.001,
+          "weight_decay": 1e-05,
+          "dropout": 0.1,
+          "batch_size": 32,
+          "label_smoothing": 0.05
+        },
+        {
+          "lr": 0.0003,
+          "weight_decay": 1e-05,
+          "dropout": 0.0,
+          "batch_size": 256,
+          "label_smoothing": 0.05
+        },
+        {
+          "lr": 0.003,
+          "weight_decay": 0.0,
+          "dropout": 0.2,
+          "batch_size": 256,
+          "label_smoothing": 0.0
+        },
+        {
+          "lr": 0.001,
+          "weight_decay": 0.0001,
+          "dropout": 0.1,
+          "batch_size": 64,
+          "label_smoothing": 0.1
+        },
+        {
+          "lr": 0.001,
+          "weight_decay": 1e-06,
+          "dropout": 0.1,
+          "batch_size": 32,
+          "label_smoothing": 0.0
+        },
+        {
+          "lr": 0.003,
+          "weight_decay": 0.0001,
+          "dropout": 0.2,
+          "batch_size": 64,
+          "label_smoothing": 0.05
+        }
+      ]
+    },
+    "CompGCN-PM-B": {
+      "base_model": "CompGCN",
+      "target": "CE-RGCN-B",
+      "parameter_count": 1680510,
+      "frozen_architecture": {
+        "dim": 390,
+        "layers": 2,
+        "bases": null
+      },
+      "base_config": {
+        "dim": 390,
+        "lr": 0.001,
+        "weight_decay": 0.0,
+        "dropout": 0.3,
+        "objective": "onevsall",
+        "batch_size": 128,
+        "max_epochs": 1000,
+        "eval_every": 5,
+        "patience": 10,
+        "eval_batch_size": 32,
+        "label_smoothing": 0.05,
+        "layers": 2
+      },
+      "trial_optimization_configs": [
+        {
+          "lr": 0.001,
+          "weight_decay": 0.0,
+          "dropout": 0.3,
+          "batch_size": 128,
+          "label_smoothing": 0.05
+        },
+        {
+          "lr": 0.003,
+          "weight_decay": 1e-05,
+          "dropout": 0.0,
+          "batch_size": 128,
+          "label_smoothing": 0.0
+        },
+        {
+          "lr": 0.003,
+          "weight_decay": 1e-06,
+          "dropout": 0.1,
+          "batch_size": 256,
+          "label_smoothing": 0.1
+        },
+        {
+          "lr": 0.0003,
+          "weight_decay": 0.0,
+          "dropout": 0.2,
+          "batch_size": 128,
+          "label_smoothing": 0.1
+        },
+        {
+          "lr": 0.01,
+          "weight_decay": 1e-06,
+          "dropout": 0.1,
+          "batch_size": 32,
+          "label_smoothing": 0.1
+        },
+        {
+          "lr": 0.01,
+          "weight_decay": 1e-05,
+          "dropout": 0.1,
+          "batch_size": 64,
+          "label_smoothing": 0.0
+        },
+        {
+          "lr": 0.0003,
+          "weight_decay": 1e-06,
+          "dropout": 0.2,
+          "batch_size": 256,
+          "label_smoothing": 0.05
+        },
+        {
+          "lr": 0.03,
+          "weight_decay": 1e-05,
+          "dropout": 0.1,
+          "batch_size": 32,
+          "label_smoothing": 0.0
+        },
+        {
+          "lr": 0.001,
+          "weight_decay": 1e-05,
+          "dropout": 0.0,
+          "batch_size": 256,
+          "label_smoothing": 0.05
+        },
+        {
+          "lr": 0.001,
+          "weight_decay": 1e-05,
+          "dropout": 0.3,
+          "batch_size": 128,
+          "label_smoothing": 0.1
+        },
+        {
+          "lr": 0.01,
+          "weight_decay": 1e-06,
+          "dropout": 0.2,
+          "batch_size": 128,
+          "label_smoothing": 0.0
+        },
+        {
+          "lr": 0.001,
+          "weight_decay": 0.0,
+          "dropout": 0.3,
+          "batch_size": 32,
+          "label_smoothing": 0.1
+        },
+        {
+          "lr": 0.01,
+          "weight_decay": 1e-06,
+          "dropout": 0.1,
+          "batch_size": 256,
+          "label_smoothing": 0.1
+        },
+        {
+          "lr": 0.01,
+          "weight_decay": 1e-06,
+          "dropout": 0.1,
+          "batch_size": 64,
+          "label_smoothing": 0.1
+        },
+        {
+          "lr": 0.001,
+          "weight_decay": 1e-05,
+          "dropout": 0.1,
+          "batch_size": 32,
+          "label_smoothing": 0.05
+        },
+        {
+          "lr": 0.0003,
+          "weight_decay": 1e-05,
+          "dropout": 0.0,
+          "batch_size": 256,
+          "label_smoothing": 0.05
+        },
+        {
+          "lr": 0.003,
+          "weight_decay": 0.0,
+          "dropout": 0.2,
+          "batch_size": 256,
+          "label_smoothing": 0.0
+        },
+        {
+          "lr": 0.001,
+          "weight_decay": 0.0001,
+          "dropout": 0.1,
+          "batch_size": 64,
+          "label_smoothing": 0.1
+        },
+        {
+          "lr": 0.001,
+          "weight_decay": 1e-06,
+          "dropout": 0.1,
+          "batch_size": 32,
+          "label_smoothing": 0.0
+        },
+        {
+          "lr": 0.003,
+          "weight_decay": 0.0001,
+          "dropout": 0.2,
+          "batch_size": 64,
+          "label_smoothing": 0.05
+        }
+      ]
+    },
+    "R-GCN-PM-F": {
+      "base_model": "R-GCN",
+      "target": "CE-RGCN",
+      "parameter_count": 6658560,
+      "frozen_architecture": {
+        "dim": 256,
+        "layers": 2,
+        "bases": null
+      },
+      "base_config": {
+        "dim": 256,
+        "lr": 0.0003,
+        "weight_decay": 0.0,
+        "dropout": 0.2,
+        "objective": "onevsall",
+        "batch_size": 64,
+        "max_epochs": 500,
+        "eval_every": 5,
+        "patience": 10,
+        "eval_batch_size": 32,
+        "label_smoothing": 0.1,
+        "bases": null,
+        "layers": 2
+      },
+      "trial_optimization_configs": [
+        {
+          "lr": 0.0003,
+          "weight_decay": 0.0,
+          "dropout": 0.2,
+          "batch_size": 64,
+          "label_smoothing": 0.1
+        },
+        {
+          "lr": 0.003,
+          "weight_decay": 1e-05,
+          "dropout": 0.0,
+          "batch_size": 128,
+          "label_smoothing": 0.0
+        },
+        {
+          "lr": 0.003,
+          "weight_decay": 1e-06,
+          "dropout": 0.1,
+          "batch_size": 256,
+          "label_smoothing": 0.1
+        },
+        {
+          "lr": 0.0003,
+          "weight_decay": 0.0,
+          "dropout": 0.2,
+          "batch_size": 128,
+          "label_smoothing": 0.1
+        },
+        {
+          "lr": 0.01,
+          "weight_decay": 1e-06,
+          "dropout": 0.1,
+          "batch_size": 32,
+          "label_smoothing": 0.1
+        },
+        {
+          "lr": 0.01,
+          "weight_decay": 1e-05,
+          "dropout": 0.1,
+          "batch_size": 64,
+          "label_smoothing": 0.0
+        },
+        {
+          "lr": 0.0003,
+          "weight_decay": 1e-06,
+          "dropout": 0.2,
+          "batch_size": 256,
+          "label_smoothing": 0.05
+        },
+        {
+          "lr": 0.03,
+          "weight_decay": 1e-05,
+          "dropout": 0.1,
+          "batch_size": 32,
+          "label_smoothing": 0.0
+        },
+        {
+          "lr": 0.001,
+          "weight_decay": 1e-05,
+          "dropout": 0.0,
+          "batch_size": 256,
+          "label_smoothing": 0.05
+        },
+        {
+          "lr": 0.001,
+          "weight_decay": 1e-05,
+          "dropout": 0.3,
+          "batch_size": 128,
+          "label_smoothing": 0.1
+        },
+        {
+          "lr": 0.01,
+          "weight_decay": 1e-06,
+          "dropout": 0.2,
+          "batch_size": 128,
+          "label_smoothing": 0.0
+        },
+        {
+          "lr": 0.001,
+          "weight_decay": 0.0,
+          "dropout": 0.3,
+          "batch_size": 32,
+          "label_smoothing": 0.1
+        },
+        {
+          "lr": 0.01,
+          "weight_decay": 1e-06,
+          "dropout": 0.1,
+          "batch_size": 256,
+          "label_smoothing": 0.1
+        },
+        {
+          "lr": 0.01,
+          "weight_decay": 1e-06,
+          "dropout": 0.1,
+          "batch_size": 64,
+          "label_smoothing": 0.1
+        },
+        {
+          "lr": 0.001,
+          "weight_decay": 1e-05,
+          "dropout": 0.1,
+          "batch_size": 32,
+          "label_smoothing": 0.05
+        },
+        {
+          "lr": 0.0003,
+          "weight_decay": 1e-05,
+          "dropout": 0.0,
+          "batch_size": 256,
+          "label_smoothing": 0.05
+        },
+        {
+          "lr": 0.003,
+          "weight_decay": 0.0,
+          "dropout": 0.2,
+          "batch_size": 256,
+          "label_smoothing": 0.0
+        },
+        {
+          "lr": 0.001,
+          "weight_decay": 0.0001,
+          "dropout": 0.1,
+          "batch_size": 64,
+          "label_smoothing": 0.1
+        },
+        {
+          "lr": 0.001,
+          "weight_decay": 1e-06,
+          "dropout": 0.1,
+          "batch_size": 32,
+          "label_smoothing": 0.0
+        },
+        {
+          "lr": 0.003,
+          "weight_decay": 0.0001,
+          "dropout": 0.2,
+          "batch_size": 64,
+          "label_smoothing": 0.05
+        }
+      ]
+    },
+    "CompGCN-PM-F": {
+      "base_model": "CompGCN",
+      "target": "CE-RGCN",
+      "parameter_count": 6657662,
+      "frozen_architecture": {
+        "dim": 902,
+        "layers": 2,
+        "bases": null
+      },
+      "base_config": {
+        "dim": 902,
+        "lr": 0.001,
+        "weight_decay": 0.0,
+        "dropout": 0.3,
+        "objective": "onevsall",
+        "batch_size": 128,
+        "max_epochs": 1000,
+        "eval_every": 5,
+        "patience": 10,
+        "eval_batch_size": 32,
+        "label_smoothing": 0.05,
+        "layers": 2
+      },
+      "trial_optimization_configs": [
+        {
+          "lr": 0.001,
+          "weight_decay": 0.0,
+          "dropout": 0.3,
+          "batch_size": 128,
+          "label_smoothing": 0.05
+        },
+        {
+          "lr": 0.003,
+          "weight_decay": 1e-05,
+          "dropout": 0.0,
+          "batch_size": 128,
+          "label_smoothing": 0.0
+        },
+        {
+          "lr": 0.003,
+          "weight_decay": 1e-06,
+          "dropout": 0.1,
+          "batch_size": 256,
+          "label_smoothing": 0.1
+        },
+        {
+          "lr": 0.0003,
+          "weight_decay": 0.0,
+          "dropout": 0.2,
+          "batch_size": 128,
+          "label_smoothing": 0.1
+        },
+        {
+          "lr": 0.01,
+          "weight_decay": 1e-06,
+          "dropout": 0.1,
+          "batch_size": 32,
+          "label_smoothing": 0.1
+        },
+        {
+          "lr": 0.01,
+          "weight_decay": 1e-05,
+          "dropout": 0.1,
+          "batch_size": 64,
+          "label_smoothing": 0.0
+        },
+        {
+          "lr": 0.0003,
+          "weight_decay": 1e-06,
+          "dropout": 0.2,
+          "batch_size": 256,
+          "label_smoothing": 0.05
+        },
+        {
+          "lr": 0.03,
+          "weight_decay": 1e-05,
+          "dropout": 0.1,
+          "batch_size": 32,
+          "label_smoothing": 0.0
+        },
+        {
+          "lr": 0.001,
+          "weight_decay": 1e-05,
+          "dropout": 0.0,
+          "batch_size": 256,
+          "label_smoothing": 0.05
+        },
+        {
+          "lr": 0.001,
+          "weight_decay": 1e-05,
+          "dropout": 0.3,
+          "batch_size": 128,
+          "label_smoothing": 0.1
+        },
+        {
+          "lr": 0.01,
+          "weight_decay": 1e-06,
+          "dropout": 0.2,
+          "batch_size": 128,
+          "label_smoothing": 0.0
+        },
+        {
+          "lr": 0.001,
+          "weight_decay": 0.0,
+          "dropout": 0.3,
+          "batch_size": 32,
+          "label_smoothing": 0.1
+        },
+        {
+          "lr": 0.01,
+          "weight_decay": 1e-06,
+          "dropout": 0.1,
+          "batch_size": 256,
+          "label_smoothing": 0.1
+        },
+        {
+          "lr": 0.01,
+          "weight_decay": 1e-06,
+          "dropout": 0.1,
+          "batch_size": 64,
+          "label_smoothing": 0.1
+        },
+        {
+          "lr": 0.001,
+          "weight_decay": 1e-05,
+          "dropout": 0.1,
+          "batch_size": 32,
+          "label_smoothing": 0.05
+        },
+        {
+          "lr": 0.0003,
+          "weight_decay": 1e-05,
+          "dropout": 0.0,
+          "batch_size": 256,
+          "label_smoothing": 0.05
+        },
+        {
+          "lr": 0.003,
+          "weight_decay": 0.0,
+          "dropout": 0.2,
+          "batch_size": 256,
+          "label_smoothing": 0.0
+        },
+        {
+          "lr": 0.001,
+          "weight_decay": 0.0001,
+          "dropout": 0.1,
+          "batch_size": 64,
+          "label_smoothing": 0.1
+        },
+        {
+          "lr": 0.001,
+          "weight_decay": 1e-06,
+          "dropout": 0.1,
+          "batch_size": 32,
+          "label_smoothing": 0.0
+        },
+        {
+          "lr": 0.003,
+          "weight_decay": 0.0001,
+          "dropout": 0.2,
+          "batch_size": 64,
+          "label_smoothing": 0.05
+        }
+      ]
+    }
+  }
+}

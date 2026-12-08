@@ -1,0 +1,1924 @@
+entity	type	subtype	affiliation
+UNIT_0000	Unit	Battalion	Friendly
+UNIT_0001	Unit	Battalion	Enemy
+UNIT_0002	Unit	Battalion	Friendly
+UNIT_0003	Unit	Battalion	Enemy
+UNIT_0004	Unit	Battalion	Friendly
+UNIT_0005	Unit	Battalion	Enemy
+UNIT_0006	Unit	Battalion	Friendly
+UNIT_0007	Unit	Battalion	Enemy
+UNIT_0008	Unit	Battalion	Friendly
+UNIT_0009	Unit	Battalion	Enemy
+UNIT_0010	Unit	Battalion	Friendly
+UNIT_0011	Unit	Battalion	Enemy
+UNIT_0012	Unit	Battalion	Friendly
+UNIT_0013	Unit	Battalion	Enemy
+UNIT_0014	Unit	Battalion	Friendly
+UNIT_0015	Unit	Battalion	Enemy
+UNIT_0016	Unit	Battalion	Friendly
+UNIT_0017	Unit	Battalion	Enemy
+UNIT_0018	Unit	Battalion	Friendly
+UNIT_0019	Unit	Battalion	Enemy
+UNIT_0020	Unit	Battalion	Friendly
+UNIT_0021	Unit	Battalion	Enemy
+UNIT_0022	Unit	Battalion	Friendly
+UNIT_0023	Unit	Battalion	Enemy
+UNIT_0024	Unit	Battalion	Friendly
+UNIT_0025	Unit	Battalion	Enemy
+UNIT_0026	Unit	Battalion	Friendly
+UNIT_0027	Unit	Battalion	Enemy
+UNIT_0028	Unit	Battalion	Friendly
+UNIT_0029	Unit	Battalion	Enemy
+UNIT_0030	Unit	Battalion	Friendly
+UNIT_0031	Unit	Battalion	Enemy
+UNIT_0032	Unit	Battalion	Friendly
+UNIT_0033	Unit	Battalion	Enemy
+UNIT_0034	Unit	Battalion	Friendly
+UNIT_0035	Unit	Company	Enemy
+UNIT_0036	Unit	Company	Friendly
+UNIT_0037	Unit	Company	Enemy
+UNIT_0038	Unit	Company	Friendly
+UNIT_0039	Unit	Company	Enemy
+UNIT_0040	Unit	Company	Friendly
+UNIT_0041	Unit	Company	Enemy
+UNIT_0042	Unit	Company	Friendly
+UNIT_0043	Unit	Company	Enemy
+UNIT_0044	Unit	Company	Friendly
+UNIT_0045	Unit	Company	Enemy
+UNIT_0046	Unit	Company	Friendly
+UNIT_0047	Unit	Company	Enemy
+UNIT_0048	Unit	Company	Friendly
+UNIT_0049	Unit	Company	Enemy
+UNIT_0050	Unit	Company	Friendly
+UNIT_0051	Unit	Company	Enemy
+UNIT_0052	Unit	Company	Friendly
+UNIT_0053	Unit	Company	Enemy
+UNIT_0054	Unit	Company	Friendly
+UNIT_0055	Unit	Company	Enemy
+UNIT_0056	Unit	Company	Friendly
+UNIT_0057	Unit	Company	Enemy
+UNIT_0058	Unit	Company	Friendly
+UNIT_0059	Unit	Company	Enemy
+UNIT_0060	Unit	Company	Friendly
+UNIT_0061	Unit	Company	Enemy
+UNIT_0062	Unit	Company	Friendly
+UNIT_0063	Unit	Company	Enemy
+UNIT_0064	Unit	Company	Friendly
+UNIT_0065	Unit	Company	Enemy
+UNIT_0066	Unit	Company	Friendly
+UNIT_0067	Unit	Company	Enemy
+UNIT_0068	Unit	Company	Friendly
+UNIT_0069	Unit	Company	Enemy
+UNIT_0070	Unit	Company	Friendly
+UNIT_0071	Unit	Company	Enemy
+UNIT_0072	Unit	Company	Friendly
+UNIT_0073	Unit	Company	Enemy
+UNIT_0074	Unit	Company	Friendly
+UNIT_0075	Unit	Company	Enemy
+UNIT_0076	Unit	Company	Friendly
+UNIT_0077	Unit	Company	Enemy
+UNIT_0078	Unit	Company	Friendly
+UNIT_0079	Unit	Company	Enemy
+UNIT_0080	Unit	Company	Friendly
+UNIT_0081	Unit	Company	Enemy
+UNIT_0082	Unit	Company	Friendly
+UNIT_0083	Unit	Company	Enemy
+UNIT_0084	Unit	Company	Friendly
+UNIT_0085	Unit	Company	Enemy
+UNIT_0086	Unit	Company	Friendly
+UNIT_0087	Unit	Company	Enemy
+UNIT_0088	Unit	Company	Friendly
+UNIT_0089	Unit	Company	Enemy
+UNIT_0090	Unit	Company	Friendly
+UNIT_0091	Unit	Company	Enemy
+UNIT_0092	Unit	Company	Friendly
+UNIT_0093	Unit	Company	Enemy
+UNIT_0094	Unit	Company	Friendly
+UNIT_0095	Unit	Company	Enemy
+UNIT_0096	Unit	Company	Friendly
+UNIT_0097	Unit	Company	Enemy
+UNIT_0098	Unit	Company	Friendly
+UNIT_0099	Unit	Company	Enemy
+UNIT_0100	Unit	Company	Friendly
+UNIT_0101	Unit	Company	Enemy
+UNIT_0102	Unit	Company	Friendly
+UNIT_0103	Unit	Company	Enemy
+UNIT_0104	Unit	Company	Friendly
+UNIT_0105	Unit	Company	Enemy
+UNIT_0106	Unit	Company	Friendly
+UNIT_0107	Unit	Company	Enemy
+UNIT_0108	Unit	Company	Friendly
+UNIT_0109	Unit	Company	Enemy
+UNIT_0110	Unit	Company	Friendly
+UNIT_0111	Unit	Company	Enemy
+UNIT_0112	Unit	Company	Friendly
+UNIT_0113	Unit	Company	Enemy
+UNIT_0114	Unit	Company	Friendly
+UNIT_0115	Unit	Company	Enemy
+UNIT_0116	Unit	Company	Friendly
+UNIT_0117	Unit	Company	Enemy
+UNIT_0118	Unit	Company	Friendly
+UNIT_0119	Unit	Company	Enemy
+UNIT_0120	Unit	Company	Friendly
+UNIT_0121	Unit	Company	Enemy
+UNIT_0122	Unit	Company	Friendly
+UNIT_0123	Unit	Company	Enemy
+UNIT_0124	Unit	Company	Friendly
+UNIT_0125	Unit	Company	Enemy
+UNIT_0126	Unit	Company	Friendly
+UNIT_0127	Unit	Company	Enemy
+UNIT_0128	Unit	Company	Friendly
+UNIT_0129	Unit	Company	Enemy
+UNIT_0130	Unit	Company	Friendly
+UNIT_0131	Unit	Company	Enemy
+UNIT_0132	Unit	Company	Friendly
+UNIT_0133	Unit	Company	Enemy
+UNIT_0134	Unit	Company	Friendly
+UNIT_0135	Unit	Company	Enemy
+UNIT_0136	Unit	Company	Friendly
+UNIT_0137	Unit	Company	Enemy
+UNIT_0138	Unit	Company	Friendly
+UNIT_0139	Unit	Company	Enemy
+UNIT_0140	Unit	Company	Friendly
+UNIT_0141	Unit	Company	Enemy
+UNIT_0142	Unit	Company	Friendly
+UNIT_0143	Unit	Company	Enemy
+UNIT_0144	Unit	Company	Friendly
+UNIT_0145	Unit	Company	Enemy
+UNIT_0146	Unit	Company	Friendly
+UNIT_0147	Unit	Company	Enemy
+UNIT_0148	Unit	Company	Friendly
+UNIT_0149	Unit	Company	Enemy
+UNIT_0150	Unit	Company	Friendly
+UNIT_0151	Unit	Company	Enemy
+UNIT_0152	Unit	Company	Friendly
+UNIT_0153	Unit	Company	Enemy
+UNIT_0154	Unit	Company	Friendly
+UNIT_0155	Unit	Company	Enemy
+UNIT_0156	Unit	Company	Friendly
+UNIT_0157	Unit	Company	Enemy
+UNIT_0158	Unit	Company	Friendly
+UNIT_0159	Unit	Company	Enemy
+UNIT_0160	Unit	Company	Friendly
+UNIT_0161	Unit	Company	Enemy
+UNIT_0162	Unit	Company	Friendly
+UNIT_0163	Unit	Company	Enemy
+UNIT_0164	Unit	Company	Friendly
+UNIT_0165	Unit	Company	Enemy
+UNIT_0166	Unit	Company	Friendly
+UNIT_0167	Unit	Company	Enemy
+UNIT_0168	Unit	Company	Friendly
+UNIT_0169	Unit	Company	Enemy
+UNIT_0170	Unit	Company	Friendly
+UNIT_0171	Unit	Company	Enemy
+UNIT_0172	Unit	Company	Friendly
+UNIT_0173	Unit	Company	Enemy
+UNIT_0174	Unit	Company	Friendly
+UNIT_0175	Unit	Platoon	Enemy
+UNIT_0176	Unit	Platoon	Friendly
+UNIT_0177	Unit	Platoon	Enemy
+UNIT_0178	Unit	Platoon	Friendly
+UNIT_0179	Unit	Platoon	Enemy
+UNIT_0180	Unit	Platoon	Friendly
+UNIT_0181	Unit	Platoon	Enemy
+UNIT_0182	Unit	Platoon	Friendly
+UNIT_0183	Unit	Platoon	Enemy
+UNIT_0184	Unit	Platoon	Friendly
+UNIT_0185	Unit	Platoon	Enemy
+UNIT_0186	Unit	Platoon	Friendly
+UNIT_0187	Unit	Platoon	Enemy
+UNIT_0188	Unit	Platoon	Friendly
+UNIT_0189	Unit	Platoon	Enemy
+UNIT_0190	Unit	Platoon	Friendly
+UNIT_0191	Unit	Platoon	Enemy
+UNIT_0192	Unit	Platoon	Friendly
+UNIT_0193	Unit	Platoon	Enemy
+UNIT_0194	Unit	Platoon	Friendly
+UNIT_0195	Unit	Platoon	Enemy
+UNIT_0196	Unit	Platoon	Friendly
+UNIT_0197	Unit	Platoon	Enemy
+UNIT_0198	Unit	Platoon	Friendly
+UNIT_0199	Unit	Platoon	Enemy
+UNIT_0200	Unit	Platoon	Friendly
+UNIT_0201	Unit	Platoon	Enemy
+UNIT_0202	Unit	Platoon	Friendly
+UNIT_0203	Unit	Platoon	Enemy
+UNIT_0204	Unit	Platoon	Friendly
+UNIT_0205	Unit	Platoon	Enemy
+UNIT_0206	Unit	Platoon	Friendly
+UNIT_0207	Unit	Platoon	Enemy
+UNIT_0208	Unit	Platoon	Friendly
+UNIT_0209	Unit	Platoon	Enemy
+UNIT_0210	Unit	Platoon	Friendly
+UNIT_0211	Unit	Platoon	Enemy
+UNIT_0212	Unit	Platoon	Friendly
+UNIT_0213	Unit	Platoon	Enemy
+UNIT_0214	Unit	Platoon	Friendly
+UNIT_0215	Unit	Platoon	Enemy
+UNIT_0216	Unit	Platoon	Friendly
+UNIT_0217	Unit	Platoon	Enemy
+UNIT_0218	Unit	Platoon	Friendly
+UNIT_0219	Unit	Platoon	Enemy
+UNIT_0220	Unit	Platoon	Friendly
+UNIT_0221	Unit	Platoon	Enemy
+UNIT_0222	Unit	Platoon	Friendly
+UNIT_0223	Unit	Platoon	Enemy
+UNIT_0224	Unit	Platoon	Friendly
+UNIT_0225	Unit	Platoon	Enemy
+UNIT_0226	Unit	Platoon	Friendly
+UNIT_0227	Unit	Platoon	Enemy
+UNIT_0228	Unit	Platoon	Friendly
+UNIT_0229	Unit	Platoon	Enemy
+UNIT_0230	Unit	Platoon	Friendly
+UNIT_0231	Unit	Platoon	Enemy
+UNIT_0232	Unit	Platoon	Friendly
+UNIT_0233	Unit	Platoon	Enemy
+UNIT_0234	Unit	Platoon	Friendly
+UNIT_0235	Unit	Platoon	Enemy
+UNIT_0236	Unit	Platoon	Friendly
+UNIT_0237	Unit	Platoon	Enemy
+UNIT_0238	Unit	Platoon	Friendly
+UNIT_0239	Unit	Platoon	Enemy
+UNIT_0240	Unit	Platoon	Friendly
+UNIT_0241	Unit	Platoon	Enemy
+UNIT_0242	Unit	Platoon	Friendly
+UNIT_0243	Unit	Platoon	Enemy
+UNIT_0244	Unit	Platoon	Friendly
+UNIT_0245	Unit	Platoon	Enemy
+UNIT_0246	Unit	Platoon	Friendly
+UNIT_0247	Unit	Platoon	Enemy
+UNIT_0248	Unit	Platoon	Friendly
+UNIT_0249	Unit	Platoon	Enemy
+UNIT_0250	Unit	Platoon	Friendly
+UNIT_0251	Unit	Platoon	Enemy
+UNIT_0252	Unit	Platoon	Friendly
+UNIT_0253	Unit	Platoon	Enemy
+UNIT_0254	Unit	Platoon	Friendly
+UNIT_0255	Unit	Platoon	Enemy
+UNIT_0256	Unit	Platoon	Friendly
+UNIT_0257	Unit	Platoon	Enemy
+UNIT_0258	Unit	Platoon	Friendly
+UNIT_0259	Unit	Platoon	Enemy
+UNIT_0260	Unit	Platoon	Friendly
+UNIT_0261	Unit	Platoon	Enemy
+UNIT_0262	Unit	Platoon	Friendly
+UNIT_0263	Unit	Platoon	Enemy
+UNIT_0264	Unit	Platoon	Friendly
+UNIT_0265	Unit	Platoon	Enemy
+UNIT_0266	Unit	Platoon	Friendly
+UNIT_0267	Unit	Platoon	Enemy
+UNIT_0268	Unit	Platoon	Friendly
+UNIT_0269	Unit	Platoon	Enemy
+UNIT_0270	Unit	Platoon	Friendly
+UNIT_0271	Unit	Platoon	Enemy
+UNIT_0272	Unit	Platoon	Friendly
+UNIT_0273	Unit	Platoon	Enemy
+UNIT_0274	Unit	Platoon	Friendly
+UNIT_0275	Unit	Platoon	Enemy
+UNIT_0276	Unit	Platoon	Friendly
+UNIT_0277	Unit	Platoon	Enemy
+UNIT_0278	Unit	Platoon	Friendly
+UNIT_0279	Unit	Platoon	Enemy
+UNIT_0280	Unit	Platoon	Friendly
+UNIT_0281	Unit	Platoon	Enemy
+UNIT_0282	Unit	Platoon	Friendly
+UNIT_0283	Unit	Platoon	Enemy
+UNIT_0284	Unit	Platoon	Friendly
+UNIT_0285	Unit	Platoon	Enemy
+UNIT_0286	Unit	Platoon	Friendly
+UNIT_0287	Unit	Platoon	Enemy
+UNIT_0288	Unit	Platoon	Friendly
+UNIT_0289	Unit	Platoon	Enemy
+UNIT_0290	Unit	Platoon	Friendly
+UNIT_0291	Unit	Platoon	Enemy
+UNIT_0292	Unit	Platoon	Friendly
+UNIT_0293	Unit	Platoon	Enemy
+UNIT_0294	Unit	Platoon	Friendly
+UNIT_0295	Unit	Platoon	Enemy
+UNIT_0296	Unit	Platoon	Friendly
+UNIT_0297	Unit	Platoon	Enemy
+UNIT_0298	Unit	Platoon	Friendly
+UNIT_0299	Unit	Platoon	Enemy
+UNIT_0300	Unit	Platoon	Friendly
+UNIT_0301	Unit	Platoon	Enemy
+UNIT_0302	Unit	Platoon	Friendly
+UNIT_0303	Unit	Platoon	Enemy
+UNIT_0304	Unit	Platoon	Friendly
+UNIT_0305	Unit	Platoon	Enemy
+UNIT_0306	Unit	Platoon	Friendly
+UNIT_0307	Unit	Platoon	Enemy
+UNIT_0308	Unit	Platoon	Friendly
+UNIT_0309	Unit	Platoon	Enemy
+UNIT_0310	Unit	Platoon	Friendly
+UNIT_0311	Unit	Platoon	Enemy
+UNIT_0312	Unit	Platoon	Friendly
+UNIT_0313	Unit	Platoon	Enemy
+UNIT_0314	Unit	Platoon	Friendly
+UNIT_0315	Unit	Platoon	Enemy
+UNIT_0316	Unit	Platoon	Friendly
+UNIT_0317	Unit	Platoon	Enemy
+UNIT_0318	Unit	Platoon	Friendly
+UNIT_0319	Unit	Platoon	Enemy
+UNIT_0320	Unit	Platoon	Friendly
+UNIT_0321	Unit	Platoon	Enemy
+UNIT_0322	Unit	Platoon	Friendly
+UNIT_0323	Unit	Platoon	Enemy
+UNIT_0324	Unit	Platoon	Friendly
+UNIT_0325	Unit	Platoon	Enemy
+UNIT_0326	Unit	Platoon	Friendly
+UNIT_0327	Unit	Platoon	Enemy
+UNIT_0328	Unit	Platoon	Friendly
+UNIT_0329	Unit	Platoon	Enemy
+UNIT_0330	Unit	Platoon	Friendly
+UNIT_0331	Unit	Platoon	Enemy
+UNIT_0332	Unit	Platoon	Friendly
+UNIT_0333	Unit	Platoon	Enemy
+UNIT_0334	Unit	Platoon	Friendly
+UNIT_0335	Unit	Platoon	Enemy
+UNIT_0336	Unit	Platoon	Friendly
+UNIT_0337	Unit	Platoon	Enemy
+UNIT_0338	Unit	Platoon	Friendly
+UNIT_0339	Unit	Platoon	Enemy
+UNIT_0340	Unit	Platoon	Friendly
+UNIT_0341	Unit	Platoon	Enemy
+UNIT_0342	Unit	Platoon	Friendly
+UNIT_0343	Unit	Platoon	Enemy
+UNIT_0344	Unit	Platoon	Friendly
+UNIT_0345	Unit	Platoon	Enemy
+UNIT_0346	Unit	Platoon	Friendly
+UNIT_0347	Unit	Platoon	Enemy
+UNIT_0348	Unit	Platoon	Friendly
+UNIT_0349	Unit	Platoon	Enemy
+UNIT_0350	Unit	Platoon	Friendly
+UNIT_0351	Unit	Platoon	Enemy
+UNIT_0352	Unit	Platoon	Friendly
+UNIT_0353	Unit	Platoon	Enemy
+UNIT_0354	Unit	Platoon	Friendly
+UNIT_0355	Unit	Platoon	Enemy
+UNIT_0356	Unit	Platoon	Friendly
+UNIT_0357	Unit	Platoon	Enemy
+UNIT_0358	Unit	Platoon	Friendly
+UNIT_0359	Unit	Platoon	Enemy
+UNIT_0360	Unit	Platoon	Friendly
+UNIT_0361	Unit	Platoon	Enemy
+UNIT_0362	Unit	Platoon	Friendly
+UNIT_0363	Unit	Platoon	Enemy
+UNIT_0364	Unit	Platoon	Friendly
+UNIT_0365	Unit	Platoon	Enemy
+UNIT_0366	Unit	Platoon	Friendly
+UNIT_0367	Unit	Platoon	Enemy
+UNIT_0368	Unit	Platoon	Friendly
+UNIT_0369	Unit	Platoon	Enemy
+UNIT_0370	Unit	Platoon	Friendly
+UNIT_0371	Unit	Platoon	Enemy
+UNIT_0372	Unit	Platoon	Friendly
+UNIT_0373	Unit	Platoon	Enemy
+UNIT_0374	Unit	Platoon	Friendly
+UNIT_0375	Unit	Platoon	Enemy
+UNIT_0376	Unit	Platoon	Friendly
+UNIT_0377	Unit	Platoon	Enemy
+UNIT_0378	Unit	Platoon	Friendly
+UNIT_0379	Unit	Platoon	Enemy
+UNIT_0380	Unit	Platoon	Friendly
+UNIT_0381	Unit	Platoon	Enemy
+UNIT_0382	Unit	Platoon	Friendly
+UNIT_0383	Unit	Platoon	Enemy
+UNIT_0384	Unit	Platoon	Friendly
+UNIT_0385	Unit	Platoon	Enemy
+UNIT_0386	Unit	Platoon	Friendly
+UNIT_0387	Unit	Platoon	Enemy
+UNIT_0388	Unit	Platoon	Friendly
+UNIT_0389	Unit	Platoon	Enemy
+UNIT_0390	Unit	Platoon	Friendly
+UNIT_0391	Unit	Platoon	Enemy
+UNIT_0392	Unit	Platoon	Friendly
+UNIT_0393	Unit	Platoon	Enemy
+UNIT_0394	Unit	Platoon	Friendly
+UNIT_0395	Unit	Platoon	Enemy
+UNIT_0396	Unit	Platoon	Friendly
+UNIT_0397	Unit	Platoon	Enemy
+UNIT_0398	Unit	Platoon	Friendly
+UNIT_0399	Unit	Platoon	Enemy
+UNIT_0400	Unit	Platoon	Friendly
+UNIT_0401	Unit	Platoon	Enemy
+UNIT_0402	Unit	Platoon	Friendly
+UNIT_0403	Unit	Platoon	Enemy
+UNIT_0404	Unit	Platoon	Friendly
+UNIT_0405	Unit	Platoon	Enemy
+UNIT_0406	Unit	Platoon	Friendly
+UNIT_0407	Unit	Platoon	Enemy
+UNIT_0408	Unit	Platoon	Friendly
+UNIT_0409	Unit	Platoon	Enemy
+UNIT_0410	Unit	Platoon	Friendly
+UNIT_0411	Unit	Platoon	Enemy
+UNIT_0412	Unit	Platoon	Friendly
+UNIT_0413	Unit	Platoon	Enemy
+UNIT_0414	Unit	Platoon	Friendly
+UNIT_0415	Unit	Platoon	Enemy
+UNIT_0416	Unit	Platoon	Friendly
+UNIT_0417	Unit	Platoon	Enemy
+UNIT_0418	Unit	Platoon	Friendly
+UNIT_0419	Unit	Platoon	Enemy
+UNIT_0420	Unit	Platoon	Friendly
+UNIT_0421	Unit	Platoon	Enemy
+UNIT_0422	Unit	Platoon	Friendly
+UNIT_0423	Unit	Platoon	Enemy
+UNIT_0424	Unit	Platoon	Friendly
+UNIT_0425	Unit	Platoon	Enemy
+UNIT_0426	Unit	Platoon	Friendly
+UNIT_0427	Unit	Platoon	Enemy
+UNIT_0428	Unit	Platoon	Friendly
+UNIT_0429	Unit	Platoon	Enemy
+UNIT_0430	Unit	Platoon	Friendly
+UNIT_0431	Unit	Platoon	Enemy
+UNIT_0432	Unit	Platoon	Friendly
+UNIT_0433	Unit	Platoon	Enemy
+UNIT_0434	Unit	Platoon	Friendly
+UNIT_0435	Unit	Platoon	Enemy
+UNIT_0436	Unit	Platoon	Friendly
+UNIT_0437	Unit	Platoon	Enemy
+UNIT_0438	Unit	Platoon	Friendly
+UNIT_0439	Unit	Platoon	Enemy
+UNIT_0440	Unit	Platoon	Friendly
+UNIT_0441	Unit	Platoon	Enemy
+UNIT_0442	Unit	Platoon	Friendly
+UNIT_0443	Unit	Platoon	Enemy
+UNIT_0444	Unit	Platoon	Friendly
+UNIT_0445	Unit	Platoon	Enemy
+UNIT_0446	Unit	Platoon	Friendly
+UNIT_0447	Unit	Platoon	Enemy
+UNIT_0448	Unit	Platoon	Friendly
+UNIT_0449	Unit	Platoon	Enemy
+UNIT_0450	Unit	Platoon	Friendly
+UNIT_0451	Unit	Platoon	Enemy
+UNIT_0452	Unit	Platoon	Friendly
+UNIT_0453	Unit	Platoon	Enemy
+UNIT_0454	Unit	Platoon	Friendly
+UNIT_0455	Unit	Platoon	Enemy
+UNIT_0456	Unit	Platoon	Friendly
+UNIT_0457	Unit	Platoon	Enemy
+UNIT_0458	Unit	Platoon	Friendly
+UNIT_0459	Unit	Platoon	Enemy
+UNIT_0460	Unit	Platoon	Friendly
+UNIT_0461	Unit	Platoon	Enemy
+UNIT_0462	Unit	Platoon	Friendly
+UNIT_0463	Unit	Platoon	Enemy
+UNIT_0464	Unit	Platoon	Friendly
+UNIT_0465	Unit	Platoon	Enemy
+UNIT_0466	Unit	Platoon	Friendly
+UNIT_0467	Unit	Platoon	Enemy
+UNIT_0468	Unit	Platoon	Friendly
+UNIT_0469	Unit	Platoon	Enemy
+UNIT_0470	Unit	Platoon	Friendly
+UNIT_0471	Unit	Platoon	Enemy
+UNIT_0472	Unit	Platoon	Friendly
+UNIT_0473	Unit	Platoon	Enemy
+UNIT_0474	Unit	Platoon	Friendly
+UNIT_0475	Unit	Platoon	Enemy
+UNIT_0476	Unit	Platoon	Friendly
+UNIT_0477	Unit	Platoon	Enemy
+UNIT_0478	Unit	Platoon	Friendly
+UNIT_0479	Unit	Platoon	Enemy
+UNIT_0480	Unit	Platoon	Friendly
+UNIT_0481	Unit	Platoon	Enemy
+UNIT_0482	Unit	Platoon	Friendly
+UNIT_0483	Unit	Platoon	Enemy
+UNIT_0484	Unit	Platoon	Friendly
+UNIT_0485	Unit	Platoon	Enemy
+UNIT_0486	Unit	Platoon	Friendly
+UNIT_0487	Unit	Platoon	Enemy
+UNIT_0488	Unit	Platoon	Friendly
+UNIT_0489	Unit	Platoon	Enemy
+UNIT_0490	Unit	Platoon	Friendly
+UNIT_0491	Unit	Platoon	Enemy
+UNIT_0492	Unit	Platoon	Friendly
+UNIT_0493	Unit	Platoon	Enemy
+UNIT_0494	Unit	Platoon	Friendly
+UNIT_0495	Unit	Platoon	Enemy
+UNIT_0496	Unit	Platoon	Friendly
+UNIT_0497	Unit	Platoon	Enemy
+UNIT_0498	Unit	Platoon	Friendly
+UNIT_0499	Unit	Platoon	Enemy
+UNIT_0500	Unit	Platoon	Friendly
+UNIT_0501	Unit	Platoon	Enemy
+UNIT_0502	Unit	Platoon	Friendly
+UNIT_0503	Unit	Platoon	Enemy
+UNIT_0504	Unit	Platoon	Friendly
+UNIT_0505	Unit	Platoon	Enemy
+UNIT_0506	Unit	Platoon	Friendly
+UNIT_0507	Unit	Platoon	Enemy
+UNIT_0508	Unit	Platoon	Friendly
+UNIT_0509	Unit	Platoon	Enemy
+UNIT_0510	Unit	Platoon	Friendly
+UNIT_0511	Unit	Platoon	Enemy
+UNIT_0512	Unit	Platoon	Friendly
+UNIT_0513	Unit	Platoon	Enemy
+UNIT_0514	Unit	Platoon	Friendly
+UNIT_0515	Unit	Platoon	Enemy
+UNIT_0516	Unit	Platoon	Friendly
+UNIT_0517	Unit	Platoon	Enemy
+UNIT_0518	Unit	Platoon	Friendly
+UNIT_0519	Unit	Platoon	Enemy
+UNIT_0520	Unit	Platoon	Friendly
+UNIT_0521	Unit	Platoon	Enemy
+UNIT_0522	Unit	Platoon	Friendly
+UNIT_0523	Unit	Platoon	Enemy
+UNIT_0524	Unit	Platoon	Friendly
+UNIT_0525	Unit	Platoon	Enemy
+UNIT_0526	Unit	Platoon	Friendly
+UNIT_0527	Unit	Platoon	Enemy
+UNIT_0528	Unit	Platoon	Friendly
+UNIT_0529	Unit	Platoon	Enemy
+UNIT_0530	Unit	Platoon	Friendly
+UNIT_0531	Unit	Platoon	Enemy
+UNIT_0532	Unit	Platoon	Friendly
+UNIT_0533	Unit	Platoon	Enemy
+UNIT_0534	Unit	Platoon	Friendly
+UNIT_0535	Unit	Platoon	Enemy
+UNIT_0536	Unit	Platoon	Friendly
+UNIT_0537	Unit	Platoon	Enemy
+UNIT_0538	Unit	Platoon	Friendly
+UNIT_0539	Unit	Platoon	Enemy
+UNIT_0540	Unit	Platoon	Friendly
+UNIT_0541	Unit	Platoon	Enemy
+UNIT_0542	Unit	Platoon	Friendly
+UNIT_0543	Unit	Platoon	Enemy
+UNIT_0544	Unit	Platoon	Friendly
+UNIT_0545	Unit	Platoon	Enemy
+UNIT_0546	Unit	Platoon	Friendly
+UNIT_0547	Unit	Platoon	Enemy
+UNIT_0548	Unit	Platoon	Friendly
+UNIT_0549	Unit	Platoon	Enemy
+UNIT_0550	Unit	Platoon	Friendly
+UNIT_0551	Unit	Platoon	Enemy
+UNIT_0552	Unit	Platoon	Friendly
+UNIT_0553	Unit	Platoon	Enemy
+UNIT_0554	Unit	Platoon	Friendly
+UNIT_0555	Unit	Platoon	Enemy
+UNIT_0556	Unit	Platoon	Friendly
+UNIT_0557	Unit	Platoon	Enemy
+UNIT_0558	Unit	Platoon	Friendly
+UNIT_0559	Unit	Platoon	Enemy
+UNIT_0560	Unit	Platoon	Friendly
+UNIT_0561	Unit	Platoon	Enemy
+UNIT_0562	Unit	Platoon	Friendly
+UNIT_0563	Unit	Platoon	Enemy
+UNIT_0564	Unit	Platoon	Friendly
+UNIT_0565	Unit	Platoon	Enemy
+UNIT_0566	Unit	Platoon	Friendly
+UNIT_0567	Unit	Platoon	Enemy
+UNIT_0568	Unit	Platoon	Friendly
+UNIT_0569	Unit	Platoon	Enemy
+UNIT_0570	Unit	Platoon	Friendly
+UNIT_0571	Unit	Platoon	Enemy
+UNIT_0572	Unit	Platoon	Friendly
+UNIT_0573	Unit	Platoon	Enemy
+UNIT_0574	Unit	Platoon	Friendly
+UNIT_0575	Unit	Platoon	Enemy
+UNIT_0576	Unit	Platoon	Friendly
+UNIT_0577	Unit	Platoon	Enemy
+UNIT_0578	Unit	Platoon	Friendly
+UNIT_0579	Unit	Platoon	Enemy
+UNIT_0580	Unit	Platoon	Friendly
+UNIT_0581	Unit	Platoon	Enemy
+UNIT_0582	Unit	Platoon	Friendly
+UNIT_0583	Unit	Platoon	Enemy
+UNIT_0584	Unit	Platoon	Friendly
+UNIT_0585	Unit	Platoon	Enemy
+UNIT_0586	Unit	Platoon	Friendly
+UNIT_0587	Unit	Platoon	Enemy
+UNIT_0588	Unit	Platoon	Friendly
+UNIT_0589	Unit	Platoon	Enemy
+UNIT_0590	Unit	Platoon	Friendly
+UNIT_0591	Unit	Platoon	Enemy
+UNIT_0592	Unit	Platoon	Friendly
+UNIT_0593	Unit	Platoon	Enemy
+UNIT_0594	Unit	Platoon	Friendly
+UNIT_0595	Unit	SupportUnit	Enemy
+UNIT_0596	Unit	SupportUnit	Friendly
+UNIT_0597	Unit	SupportUnit	Enemy
+UNIT_0598	Unit	SupportUnit	Friendly
+UNIT_0599	Unit	SupportUnit	Enemy
+CDR_0000	Commander	Commander	
+CDR_0001	Commander	Commander	
+CDR_0002	Commander	Commander	
+CDR_0003	Commander	Commander	
+CDR_0004	Commander	Commander	
+CDR_0005	Commander	Commander	
+CDR_0006	Commander	Commander	
+CDR_0007	Commander	Commander	
+CDR_0008	Commander	Commander	
+CDR_0009	Commander	Commander	
+CDR_0010	Commander	Commander	
+CDR_0011	Commander	Commander	
+CDR_0012	Commander	Commander	
+CDR_0013	Commander	Commander	
+CDR_0014	Commander	Commander	
+CDR_0015	Commander	Commander	
+CDR_0016	Commander	Commander	
+CDR_0017	Commander	Commander	
+CDR_0018	Commander	Commander	
+CDR_0019	Commander	Commander	
+CDR_0020	Commander	Commander	
+CDR_0021	Commander	Commander	
+CDR_0022	Commander	Commander	
+CDR_0023	Commander	Commander	
+CDR_0024	Commander	Commander	
+CDR_0025	Commander	Commander	
+CDR_0026	Commander	Commander	
+CDR_0027	Commander	Commander	
+CDR_0028	Commander	Commander	
+CDR_0029	Commander	Commander	
+CDR_0030	Commander	Commander	
+CDR_0031	Commander	Commander	
+CDR_0032	Commander	Commander	
+CDR_0033	Commander	Commander	
+CDR_0034	Commander	Commander	
+CDR_0035	Commander	Commander	
+CDR_0036	Commander	Commander	
+CDR_0037	Commander	Commander	
+CDR_0038	Commander	Commander	
+CDR_0039	Commander	Commander	
+CDR_0040	Commander	Commander	
+CDR_0041	Commander	Commander	
+CDR_0042	Commander	Commander	
+CDR_0043	Commander	Commander	
+CDR_0044	Commander	Commander	
+CDR_0045	Commander	Commander	
+CDR_0046	Commander	Commander	
+CDR_0047	Commander	Commander	
+CDR_0048	Commander	Commander	
+CDR_0049	Commander	Commander	
+CDR_0050	Commander	Commander	
+CDR_0051	Commander	Commander	
+CDR_0052	Commander	Commander	
+CDR_0053	Commander	Commander	
+CDR_0054	Commander	Commander	
+CDR_0055	Commander	Commander	
+CDR_0056	Commander	Commander	
+CDR_0057	Commander	Commander	
+CDR_0058	Commander	Commander	
+CDR_0059	Commander	Commander	
+CDR_0060	Commander	Commander	
+CDR_0061	Commander	Commander	
+CDR_0062	Commander	Commander	
+CDR_0063	Commander	Commander	
+CDR_0064	Commander	Commander	
+CDR_0065	Commander	Commander	
+CDR_0066	Commander	Commander	
+CDR_0067	Commander	Commander	
+CDR_0068	Commander	Commander	
+CDR_0069	Commander	Commander	
+CDR_0070	Commander	Commander	
+CDR_0071	Commander	Commander	
+CDR_0072	Commander	Commander	
+CDR_0073	Commander	Commander	
+CDR_0074	Commander	Commander	
+CDR_0075	Commander	Commander	
+CDR_0076	Commander	Commander	
+CDR_0077	Commander	Commander	
+CDR_0078	Commander	Commander	
+CDR_0079	Commander	Commander	
+CDR_0080	Commander	Commander	
+CDR_0081	Commander	Commander	
+CDR_0082	Commander	Commander	
+CDR_0083	Commander	Commander	
+CDR_0084	Commander	Commander	
+CDR_0085	Commander	Commander	
+CDR_0086	Commander	Commander	
+CDR_0087	Commander	Commander	
+CDR_0088	Commander	Commander	
+CDR_0089	Commander	Commander	
+CDR_0090	Commander	Commander	
+CDR_0091	Commander	Commander	
+CDR_0092	Commander	Commander	
+CDR_0093	Commander	Commander	
+CDR_0094	Commander	Commander	
+CDR_0095	Commander	Commander	
+CDR_0096	Commander	Commander	
+CDR_0097	Commander	Commander	
+CDR_0098	Commander	Commander	
+CDR_0099	Commander	Commander	
+CDR_0100	Commander	Commander	
+CDR_0101	Commander	Commander	
+CDR_0102	Commander	Commander	
+CDR_0103	Commander	Commander	
+CDR_0104	Commander	Commander	
+CDR_0105	Commander	Commander	
+CDR_0106	Commander	Commander	
+CDR_0107	Commander	Commander	
+CDR_0108	Commander	Commander	
+CDR_0109	Commander	Commander	
+CDR_0110	Commander	Commander	
+CDR_0111	Commander	Commander	
+CDR_0112	Commander	Commander	
+CDR_0113	Commander	Commander	
+CDR_0114	Commander	Commander	
+CDR_0115	Commander	Commander	
+CDR_0116	Commander	Commander	
+CDR_0117	Commander	Commander	
+CDR_0118	Commander	Commander	
+CDR_0119	Commander	Commander	
+CDR_0120	Commander	Commander	
+CDR_0121	Commander	Commander	
+CDR_0122	Commander	Commander	
+CDR_0123	Commander	Commander	
+CDR_0124	Commander	Commander	
+CDR_0125	Commander	Commander	
+CDR_0126	Commander	Commander	
+CDR_0127	Commander	Commander	
+CDR_0128	Commander	Commander	
+CDR_0129	Commander	Commander	
+CDR_0130	Commander	Commander	
+CDR_0131	Commander	Commander	
+CDR_0132	Commander	Commander	
+CDR_0133	Commander	Commander	
+CDR_0134	Commander	Commander	
+CDR_0135	Commander	Commander	
+CDR_0136	Commander	Commander	
+CDR_0137	Commander	Commander	
+CDR_0138	Commander	Commander	
+CDR_0139	Commander	Commander	
+CDR_0140	Commander	Commander	
+CDR_0141	Commander	Commander	
+CDR_0142	Commander	Commander	
+CDR_0143	Commander	Commander	
+CDR_0144	Commander	Commander	
+CDR_0145	Commander	Commander	
+CDR_0146	Commander	Commander	
+CDR_0147	Commander	Commander	
+CDR_0148	Commander	Commander	
+CDR_0149	Commander	Commander	
+CDR_0150	Commander	Commander	
+CDR_0151	Commander	Commander	
+CDR_0152	Commander	Commander	
+CDR_0153	Commander	Commander	
+CDR_0154	Commander	Commander	
+CDR_0155	Commander	Commander	
+CDR_0156	Commander	Commander	
+CDR_0157	Commander	Commander	
+CDR_0158	Commander	Commander	
+CDR_0159	Commander	Commander	
+CDR_0160	Commander	Commander	
+CDR_0161	Commander	Commander	
+CDR_0162	Commander	Commander	
+CDR_0163	Commander	Commander	
+CDR_0164	Commander	Commander	
+CDR_0165	Commander	Commander	
+CDR_0166	Commander	Commander	
+CDR_0167	Commander	Commander	
+CDR_0168	Commander	Commander	
+CDR_0169	Commander	Commander	
+CDR_0170	Commander	Commander	
+CDR_0171	Commander	Commander	
+CDR_0172	Commander	Commander	
+CDR_0173	Commander	Commander	
+CDR_0174	Commander	Commander	
+CDR_0175	Commander	Commander	
+CDR_0176	Commander	Commander	
+CDR_0177	Commander	Commander	
+CDR_0178	Commander	Commander	
+CDR_0179	Commander	Commander	
+CDR_0180	Commander	Commander	
+CDR_0181	Commander	Commander	
+CDR_0182	Commander	Commander	
+CDR_0183	Commander	Commander	
+CDR_0184	Commander	Commander	
+CDR_0185	Commander	Commander	
+CDR_0186	Commander	Commander	
+CDR_0187	Commander	Commander	
+CDR_0188	Commander	Commander	
+CDR_0189	Commander	Commander	
+CDR_0190	Commander	Commander	
+CDR_0191	Commander	Commander	
+CDR_0192	Commander	Commander	
+CDR_0193	Commander	Commander	
+CDR_0194	Commander	Commander	
+CDR_0195	Commander	Commander	
+CDR_0196	Commander	Commander	
+CDR_0197	Commander	Commander	
+CDR_0198	Commander	Commander	
+CDR_0199	Commander	Commander	
+CDR_0200	Commander	Commander	
+CDR_0201	Commander	Commander	
+CDR_0202	Commander	Commander	
+CDR_0203	Commander	Commander	
+CDR_0204	Commander	Commander	
+CDR_0205	Commander	Commander	
+CDR_0206	Commander	Commander	
+CDR_0207	Commander	Commander	
+CDR_0208	Commander	Commander	
+CDR_0209	Commander	Commander	
+CDR_0210	Commander	Commander	
+CDR_0211	Commander	Commander	
+CDR_0212	Commander	Commander	
+CDR_0213	Commander	Commander	
+CDR_0214	Commander	Commander	
+CDR_0215	Commander	Commander	
+CDR_0216	Commander	Commander	
+CDR_0217	Commander	Commander	
+CDR_0218	Commander	Commander	
+CDR_0219	Commander	Commander	
+CDR_0220	Commander	Commander	
+CDR_0221	Commander	Commander	
+CDR_0222	Commander	Commander	
+CDR_0223	Commander	Commander	
+CDR_0224	Commander	Commander	
+CDR_0225	Commander	Commander	
+CDR_0226	Commander	Commander	
+CDR_0227	Commander	Commander	
+CDR_0228	Commander	Commander	
+CDR_0229	Commander	Commander	
+CDR_0230	Commander	Commander	
+CDR_0231	Commander	Commander	
+CDR_0232	Commander	Commander	
+CDR_0233	Commander	Commander	
+CDR_0234	Commander	Commander	
+CDR_0235	Commander	Commander	
+CDR_0236	Commander	Commander	
+CDR_0237	Commander	Commander	
+CDR_0238	Commander	Commander	
+CDR_0239	Commander	Commander	
+CDR_0240	Commander	Commander	
+CDR_0241	Commander	Commander	
+CDR_0242	Commander	Commander	
+CDR_0243	Commander	Commander	
+CDR_0244	Commander	Commander	
+CDR_0245	Commander	Commander	
+CDR_0246	Commander	Commander	
+CDR_0247	Commander	Commander	
+CDR_0248	Commander	Commander	
+CDR_0249	Commander	Commander	
+CDR_0250	Commander	Commander	
+CDR_0251	Commander	Commander	
+CDR_0252	Commander	Commander	
+CDR_0253	Commander	Commander	
+CDR_0254	Commander	Commander	
+CDR_0255	Commander	Commander	
+CDR_0256	Commander	Commander	
+CDR_0257	Commander	Commander	
+CDR_0258	Commander	Commander	
+CDR_0259	Commander	Commander	
+CDR_0260	Commander	Commander	
+CDR_0261	Commander	Commander	
+CDR_0262	Commander	Commander	
+CDR_0263	Commander	Commander	
+CDR_0264	Commander	Commander	
+CDR_0265	Commander	Commander	
+CDR_0266	Commander	Commander	
+CDR_0267	Commander	Commander	
+CDR_0268	Commander	Commander	
+CDR_0269	Commander	Commander	
+CDR_0270	Commander	Commander	
+CDR_0271	Commander	Commander	
+CDR_0272	Commander	Commander	
+CDR_0273	Commander	Commander	
+CDR_0274	Commander	Commander	
+CDR_0275	Commander	Commander	
+CDR_0276	Commander	Commander	
+CDR_0277	Commander	Commander	
+CDR_0278	Commander	Commander	
+CDR_0279	Commander	Commander	
+CDR_0280	Commander	Commander	
+CDR_0281	Commander	Commander	
+CDR_0282	Commander	Commander	
+CDR_0283	Commander	Commander	
+CDR_0284	Commander	Commander	
+CDR_0285	Commander	Commander	
+CDR_0286	Commander	Commander	
+CDR_0287	Commander	Commander	
+CDR_0288	Commander	Commander	
+CDR_0289	Commander	Commander	
+CDR_0290	Commander	Commander	
+CDR_0291	Commander	Commander	
+CDR_0292	Commander	Commander	
+CDR_0293	Commander	Commander	
+CDR_0294	Commander	Commander	
+CDR_0295	Commander	Commander	
+CDR_0296	Commander	Commander	
+CDR_0297	Commander	Commander	
+CDR_0298	Commander	Commander	
+CDR_0299	Commander	Commander	
+CDR_0300	Commander	Commander	
+CDR_0301	Commander	Commander	
+CDR_0302	Commander	Commander	
+CDR_0303	Commander	Commander	
+CDR_0304	Commander	Commander	
+CDR_0305	Commander	Commander	
+CDR_0306	Commander	Commander	
+CDR_0307	Commander	Commander	
+CDR_0308	Commander	Commander	
+CDR_0309	Commander	Commander	
+CDR_0310	Commander	Commander	
+CDR_0311	Commander	Commander	
+CDR_0312	Commander	Commander	
+CDR_0313	Commander	Commander	
+CDR_0314	Commander	Commander	
+CDR_0315	Commander	Commander	
+CDR_0316	Commander	Commander	
+CDR_0317	Commander	Commander	
+CDR_0318	Commander	Commander	
+CDR_0319	Commander	Commander	
+CDR_0320	Commander	Commander	
+CDR_0321	Commander	Commander	
+CDR_0322	Commander	Commander	
+CDR_0323	Commander	Commander	
+CDR_0324	Commander	Commander	
+CDR_0325	Commander	Commander	
+CDR_0326	Commander	Commander	
+CDR_0327	Commander	Commander	
+CDR_0328	Commander	Commander	
+CDR_0329	Commander	Commander	
+CDR_0330	Commander	Commander	
+CDR_0331	Commander	Commander	
+CDR_0332	Commander	Commander	
+CDR_0333	Commander	Commander	
+CDR_0334	Commander	Commander	
+CDR_0335	Commander	Commander	
+CDR_0336	Commander	Commander	
+CDR_0337	Commander	Commander	
+CDR_0338	Commander	Commander	
+CDR_0339	Commander	Commander	
+CDR_0340	Commander	Commander	
+CDR_0341	Commander	Commander	
+CDR_0342	Commander	Commander	
+CDR_0343	Commander	Commander	
+CDR_0344	Commander	Commander	
+CDR_0345	Commander	Commander	
+CDR_0346	Commander	Commander	
+CDR_0347	Commander	Commander	
+CDR_0348	Commander	Commander	
+CDR_0349	Commander	Commander	
+CDR_0350	Commander	Commander	
+CDR_0351	Commander	Commander	
+CDR_0352	Commander	Commander	
+CDR_0353	Commander	Commander	
+CDR_0354	Commander	Commander	
+CDR_0355	Commander	Commander	
+CDR_0356	Commander	Commander	
+CDR_0357	Commander	Commander	
+CDR_0358	Commander	Commander	
+CDR_0359	Commander	Commander	
+CDR_0360	Commander	Commander	
+CDR_0361	Commander	Commander	
+CDR_0362	Commander	Commander	
+CDR_0363	Commander	Commander	
+CDR_0364	Commander	Commander	
+CDR_0365	Commander	Commander	
+CDR_0366	Commander	Commander	
+CDR_0367	Commander	Commander	
+CDR_0368	Commander	Commander	
+CDR_0369	Commander	Commander	
+CDR_0370	Commander	Commander	
+CDR_0371	Commander	Commander	
+CDR_0372	Commander	Commander	
+CDR_0373	Commander	Commander	
+CDR_0374	Commander	Commander	
+CDR_0375	Commander	Commander	
+CDR_0376	Commander	Commander	
+CDR_0377	Commander	Commander	
+CDR_0378	Commander	Commander	
+CDR_0379	Commander	Commander	
+CDR_0380	Commander	Commander	
+CDR_0381	Commander	Commander	
+CDR_0382	Commander	Commander	
+CDR_0383	Commander	Commander	
+CDR_0384	Commander	Commander	
+CDR_0385	Commander	Commander	
+CDR_0386	Commander	Commander	
+CDR_0387	Commander	Commander	
+CDR_0388	Commander	Commander	
+CDR_0389	Commander	Commander	
+CDR_0390	Commander	Commander	
+CDR_0391	Commander	Commander	
+CDR_0392	Commander	Commander	
+CDR_0393	Commander	Commander	
+CDR_0394	Commander	Commander	
+CDR_0395	Commander	Commander	
+CDR_0396	Commander	Commander	
+CDR_0397	Commander	Commander	
+CDR_0398	Commander	Commander	
+CDR_0399	Commander	Commander	
+CDR_0400	Commander	Commander	
+CDR_0401	Commander	Commander	
+CDR_0402	Commander	Commander	
+CDR_0403	Commander	Commander	
+CDR_0404	Commander	Commander	
+CDR_0405	Commander	Commander	
+CDR_0406	Commander	Commander	
+CDR_0407	Commander	Commander	
+CDR_0408	Commander	Commander	
+CDR_0409	Commander	Commander	
+CDR_0410	Commander	Commander	
+CDR_0411	Commander	Commander	
+CDR_0412	Commander	Commander	
+CDR_0413	Commander	Commander	
+CDR_0414	Commander	Commander	
+CDR_0415	Commander	Commander	
+CDR_0416	Commander	Commander	
+CDR_0417	Commander	Commander	
+CDR_0418	Commander	Commander	
+CDR_0419	Commander	Commander	
+CDR_0420	Commander	Commander	
+CDR_0421	Commander	Commander	
+CDR_0422	Commander	Commander	
+CDR_0423	Commander	Commander	
+CDR_0424	Commander	Commander	
+CDR_0425	Commander	Commander	
+CDR_0426	Commander	Commander	
+CDR_0427	Commander	Commander	
+CDR_0428	Commander	Commander	
+CDR_0429	Commander	Commander	
+CDR_0430	Commander	Commander	
+CDR_0431	Commander	Commander	
+CDR_0432	Commander	Commander	
+CDR_0433	Commander	Commander	
+CDR_0434	Commander	Commander	
+CDR_0435	Commander	Commander	
+CDR_0436	Commander	Commander	
+CDR_0437	Commander	Commander	
+CDR_0438	Commander	Commander	
+CDR_0439	Commander	Commander	
+CDR_0440	Commander	Commander	
+CDR_0441	Commander	Commander	
+CDR_0442	Commander	Commander	
+CDR_0443	Commander	Commander	
+CDR_0444	Commander	Commander	
+CDR_0445	Commander	Commander	
+CDR_0446	Commander	Commander	
+CDR_0447	Commander	Commander	
+CDR_0448	Commander	Commander	
+CDR_0449	Commander	Commander	
+CDR_0450	Commander	Commander	
+CDR_0451	Commander	Commander	
+CDR_0452	Commander	Commander	
+CDR_0453	Commander	Commander	
+CDR_0454	Commander	Commander	
+CDR_0455	Commander	Commander	
+CDR_0456	Commander	Commander	
+CDR_0457	Commander	Commander	
+CDR_0458	Commander	Commander	
+CDR_0459	Commander	Commander	
+CDR_0460	Commander	Commander	
+CDR_0461	Commander	Commander	
+CDR_0462	Commander	Commander	
+CDR_0463	Commander	Commander	
+CDR_0464	Commander	Commander	
+CDR_0465	Commander	Commander	
+CDR_0466	Commander	Commander	
+CDR_0467	Commander	Commander	
+CDR_0468	Commander	Commander	
+CDR_0469	Commander	Commander	
+CDR_0470	Commander	Commander	
+CDR_0471	Commander	Commander	
+CDR_0472	Commander	Commander	
+CDR_0473	Commander	Commander	
+CDR_0474	Commander	Commander	
+CDR_0475	Commander	Commander	
+CDR_0476	Commander	Commander	
+CDR_0477	Commander	Commander	
+CDR_0478	Commander	Commander	
+CDR_0479	Commander	Commander	
+CDR_0480	Commander	Commander	
+CDR_0481	Commander	Commander	
+CDR_0482	Commander	Commander	
+CDR_0483	Commander	Commander	
+CDR_0484	Commander	Commander	
+CDR_0485	Commander	Commander	
+CDR_0486	Commander	Commander	
+CDR_0487	Commander	Commander	
+CDR_0488	Commander	Commander	
+CDR_0489	Commander	Commander	
+CDR_0490	Commander	Commander	
+CDR_0491	Commander	Commander	
+CDR_0492	Commander	Commander	
+CDR_0493	Commander	Commander	
+CDR_0494	Commander	Commander	
+CDR_0495	Commander	Commander	
+CDR_0496	Commander	Commander	
+CDR_0497	Commander	Commander	
+CDR_0498	Commander	Commander	
+CDR_0499	Commander	Commander	
+CDR_0500	Commander	Commander	
+CDR_0501	Commander	Commander	
+CDR_0502	Commander	Commander	
+CDR_0503	Commander	Commander	
+CDR_0504	Commander	Commander	
+CDR_0505	Commander	Commander	
+CDR_0506	Commander	Commander	
+CDR_0507	Commander	Commander	
+CDR_0508	Commander	Commander	
+CDR_0509	Commander	Commander	
+CDR_0510	Commander	Commander	
+CDR_0511	Commander	Commander	
+CDR_0512	Commander	Commander	
+CDR_0513	Commander	Commander	
+CDR_0514	Commander	Commander	
+CDR_0515	Commander	Commander	
+CDR_0516	Commander	Commander	
+CDR_0517	Commander	Commander	
+CDR_0518	Commander	Commander	
+CDR_0519	Commander	Commander	
+CDR_0520	Commander	Commander	
+CDR_0521	Commander	Commander	
+CDR_0522	Commander	Commander	
+CDR_0523	Commander	Commander	
+CDR_0524	Commander	Commander	
+CDR_0525	Commander	Commander	
+CDR_0526	Commander	Commander	
+CDR_0527	Commander	Commander	
+CDR_0528	Commander	Commander	
+CDR_0529	Commander	Commander	
+CDR_0530	Commander	Commander	
+CDR_0531	Commander	Commander	
+CDR_0532	Commander	Commander	
+CDR_0533	Commander	Commander	
+CDR_0534	Commander	Commander	
+CDR_0535	Commander	Commander	
+CDR_0536	Commander	Commander	
+CDR_0537	Commander	Commander	
+CDR_0538	Commander	Commander	
+CDR_0539	Commander	Commander	
+CDR_0540	Commander	Commander	
+CDR_0541	Commander	Commander	
+CDR_0542	Commander	Commander	
+CDR_0543	Commander	Commander	
+CDR_0544	Commander	Commander	
+CDR_0545	Commander	Commander	
+CDR_0546	Commander	Commander	
+CDR_0547	Commander	Commander	
+CDR_0548	Commander	Commander	
+CDR_0549	Commander	Commander	
+CDR_0550	Commander	Commander	
+CDR_0551	Commander	Commander	
+CDR_0552	Commander	Commander	
+CDR_0553	Commander	Commander	
+CDR_0554	Commander	Commander	
+CDR_0555	Commander	Commander	
+CDR_0556	Commander	Commander	
+CDR_0557	Commander	Commander	
+CDR_0558	Commander	Commander	
+CDR_0559	Commander	Commander	
+CDR_0560	Commander	Commander	
+CDR_0561	Commander	Commander	
+CDR_0562	Commander	Commander	
+CDR_0563	Commander	Commander	
+CDR_0564	Commander	Commander	
+CDR_0565	Commander	Commander	
+CDR_0566	Commander	Commander	
+CDR_0567	Commander	Commander	
+CDR_0568	Commander	Commander	
+CDR_0569	Commander	Commander	
+CDR_0570	Commander	Commander	
+CDR_0571	Commander	Commander	
+CDR_0572	Commander	Commander	
+CDR_0573	Commander	Commander	
+CDR_0574	Commander	Commander	
+CDR_0575	Commander	Commander	
+CDR_0576	Commander	Commander	
+CDR_0577	Commander	Commander	
+CDR_0578	Commander	Commander	
+CDR_0579	Commander	Commander	
+CDR_0580	Commander	Commander	
+CDR_0581	Commander	Commander	
+CDR_0582	Commander	Commander	
+CDR_0583	Commander	Commander	
+CDR_0584	Commander	Commander	
+CDR_0585	Commander	Commander	
+CDR_0586	Commander	Commander	
+CDR_0587	Commander	Commander	
+CDR_0588	Commander	Commander	
+CDR_0589	Commander	Commander	
+CDR_0590	Commander	Commander	
+CDR_0591	Commander	Commander	
+CDR_0592	Commander	Commander	
+CDR_0593	Commander	Commander	
+CDR_0594	Commander	Commander	
+CDR_0595	Commander	Commander	
+CDR_0596	Commander	Commander	
+CDR_0597	Commander	Commander	
+CDR_0598	Commander	Commander	
+CDR_0599	Commander	Commander	
+LOC_0000	Location	Location	
+LOC_0001	Location	Location	
+LOC_0002	Location	Location	
+LOC_0003	Location	Location	
+LOC_0004	Location	Location	
+LOC_0005	Location	Location	
+LOC_0006	Location	Location	
+LOC_0007	Location	Location	
+LOC_0008	Location	Location	
+LOC_0009	Location	Location	
+LOC_0010	Location	Location	
+LOC_0011	Location	Location	
+LOC_0012	Location	Location	
+LOC_0013	Location	Location	
+LOC_0014	Location	Location	
+LOC_0015	Location	Location	
+LOC_0016	Location	Location	
+LOC_0017	Location	Location	
+LOC_0018	Location	Location	
+LOC_0019	Location	Location	
+LOC_0020	Location	Location	
+LOC_0021	Location	Location	
+LOC_0022	Location	Location	
+LOC_0023	Location	Location	
+LOC_0024	Location	Location	
+LOC_0025	Location	Location	
+LOC_0026	Location	Location	
+LOC_0027	Location	Location	
+LOC_0028	Location	Location	
+LOC_0029	Location	Location	
+LOC_0030	Location	Location	
+LOC_0031	Location	Location	
+LOC_0032	Location	Location	
+LOC_0033	Location	Location	
+LOC_0034	Location	Location	
+LOC_0035	Location	Location	
+LOC_0036	Location	Location	
+LOC_0037	Location	Location	
+LOC_0038	Location	Location	
+LOC_0039	Location	Location	
+LOC_0040	Location	Location	
+LOC_0041	Location	Location	
+LOC_0042	Location	Location	
+LOC_0043	Location	Location	
+LOC_0044	Location	Location	
+LOC_0045	Location	Location	
+LOC_0046	Location	Location	
+LOC_0047	Location	Location	
+LOC_0048	Location	Location	
+LOC_0049	Location	Location	
+LOC_0050	Location	Location	
+LOC_0051	Location	Location	
+LOC_0052	Location	Location	
+LOC_0053	Location	Location	
+LOC_0054	Location	Location	
+LOC_0055	Location	Location	
+LOC_0056	Location	Location	
+LOC_0057	Location	Location	
+LOC_0058	Location	Location	
+LOC_0059	Location	Location	
+LOC_0060	Location	Location	
+LOC_0061	Location	Location	
+LOC_0062	Location	Location	
+LOC_0063	Location	Location	
+LOC_0064	Location	Location	
+LOC_0065	Location	Location	
+LOC_0066	Location	Location	
+LOC_0067	Location	Location	
+LOC_0068	Location	Location	
+LOC_0069	Location	Location	
+LOC_0070	Location	Location	
+LOC_0071	Location	Location	
+LOC_0072	Location	Location	
+LOC_0073	Location	Location	
+LOC_0074	Location	Location	
+LOC_0075	Location	Location	
+LOC_0076	Location	Location	
+LOC_0077	Location	Location	
+LOC_0078	Location	Location	
+LOC_0079	Location	Location	
+LOC_0080	Location	Location	
+LOC_0081	Location	Location	
+LOC_0082	Location	Location	
+LOC_0083	Location	Location	
+LOC_0084	Location	Location	
+LOC_0085	Location	Location	
+LOC_0086	Location	Location	
+LOC_0087	Location	Location	
+LOC_0088	Location	Location	
+LOC_0089	Location	Location	
+LOC_0090	Location	Location	
+LOC_0091	Location	Location	
+LOC_0092	Location	Location	
+LOC_0093	Location	Location	
+LOC_0094	Location	Location	
+LOC_0095	Location	Location	
+LOC_0096	Location	Location	
+LOC_0097	Location	Location	
+LOC_0098	Location	Location	
+LOC_0099	Location	Location	
+LOC_0100	Location	Location	
+LOC_0101	Location	Location	
+LOC_0102	Location	Location	
+LOC_0103	Location	Location	
+LOC_0104	Location	Location	
+LOC_0105	Location	Location	
+LOC_0106	Location	Location	
+LOC_0107	Location	Location	
+LOC_0108	Location	Location	
+LOC_0109	Location	Location	
+LOC_0110	Location	Location	
+LOC_0111	Location	Location	
+LOC_0112	Location	Location	
+LOC_0113	Location	Location	
+LOC_0114	Location	Location	
+LOC_0115	Location	Location	
+LOC_0116	Location	Location	
+LOC_0117	Location	Location	
+LOC_0118	Location	Location	
+LOC_0119	Location	Location	
+LOC_0120	Location	Location	
+LOC_0121	Location	Location	
+LOC_0122	Location	Location	
+LOC_0123	Location	Location	
+LOC_0124	Location	Location	
+LOC_0125	Location	Location	
+LOC_0126	Location	Location	
+LOC_0127	Location	Location	
+LOC_0128	Location	Location	
+LOC_0129	Location	Location	
+LOC_0130	Location	Location	
+LOC_0131	Location	Location	
+LOC_0132	Location	Location	
+LOC_0133	Location	Location	
+LOC_0134	Location	Location	
+LOC_0135	Location	Location	
+LOC_0136	Location	Location	
+LOC_0137	Location	Location	
+LOC_0138	Location	Location	
+LOC_0139	Location	Location	
+LOC_0140	Location	Location	
+LOC_0141	Location	Location	
+LOC_0142	Location	Location	
+LOC_0143	Location	Location	
+LOC_0144	Location	Location	
+LOC_0145	Location	Location	
+LOC_0146	Location	Location	
+LOC_0147	Location	Location	
+LOC_0148	Location	Location	
+LOC_0149	Location	Location	
+LOC_0150	Location	Location	
+LOC_0151	Location	Location	
+LOC_0152	Location	Location	
+LOC_0153	Location	Location	
+LOC_0154	Location	Location	
+LOC_0155	Location	Location	
+LOC_0156	Location	Location	
+LOC_0157	Location	Location	
+LOC_0158	Location	Location	
+LOC_0159	Location	Location	
+LOC_0160	Location	Location	
+LOC_0161	Location	Location	
+LOC_0162	Location	Location	
+LOC_0163	Location	Location	
+LOC_0164	Location	Location	
+LOC_0165	Location	Location	
+LOC_0166	Location	Location	
+LOC_0167	Location	Location	
+LOC_0168	Location	Location	
+LOC_0169	Location	Location	
+LOC_0170	Location	Location	
+LOC_0171	Location	Location	
+LOC_0172	Location	Location	
+LOC_0173	Location	Location	
+LOC_0174	Location	Location	
+LOC_0175	Location	Location	
+LOC_0176	Location	Location	
+LOC_0177	Location	Location	
+LOC_0178	Location	Location	
+LOC_0179	Location	Location	
+EQ_0000	Equipment	Equipment	
+EQ_0001	Equipment	Equipment	
+EQ_0002	Equipment	Equipment	
+EQ_0003	Equipment	Equipment	
+EQ_0004	Equipment	Equipment	
+EQ_0005	Equipment	Equipment	
+EQ_0006	Equipment	Equipment	
+EQ_0007	Equipment	Equipment	
+EQ_0008	Equipment	Equipment	
+EQ_0009	Equipment	Equipment	
+EQ_0010	Equipment	Equipment	
+EQ_0011	Equipment	Equipment	
+EQ_0012	Equipment	Equipment	
+EQ_0013	Equipment	Equipment	
+EQ_0014	Equipment	Equipment	
+EQ_0015	Equipment	Equipment	
+EQ_0016	Equipment	Equipment	
+EQ_0017	Equipment	Equipment	
+EQ_0018	Equipment	Equipment	
+EQ_0019	Equipment	Equipment	
+EQ_0020	Equipment	Equipment	
+EQ_0021	Equipment	Equipment	
+EQ_0022	Equipment	Equipment	
+EQ_0023	Equipment	Equipment	
+EQ_0024	Equipment	Equipment	
+EQ_0025	Equipment	Equipment	
+EQ_0026	Equipment	Equipment	
+EQ_0027	Equipment	Equipment	
+EQ_0028	Equipment	Equipment	
+EQ_0029	Equipment	Equipment	
+EQ_0030	Equipment	Equipment	
+EQ_0031	Equipment	Equipment	
+EQ_0032	Equipment	Equipment	
+EQ_0033	Equipment	Equipment	
+EQ_0034	Equipment	Equipment	
+EQ_0035	Equipment	Equipment	
+EQ_0036	Equipment	Equipment	
+EQ_0037	Equipment	Equipment	
+EQ_0038	Equipment	Equipment	
+EQ_0039	Equipment	Equipment	
+EQ_0040	Equipment	Equipment	
+EQ_0041	Equipment	Equipment	
+EQ_0042	Equipment	Equipment	
+EQ_0043	Equipment	Equipment	
+EQ_0044	Equipment	Equipment	
+EQ_0045	Equipment	Equipment	
+EQ_0046	Equipment	Equipment	
+EQ_0047	Equipment	Equipment	
+EQ_0048	Equipment	Equipment	
+EQ_0049	Equipment	Equipment	
+EQ_0050	Equipment	Equipment	
+EQ_0051	Equipment	Equipment	
+EQ_0052	Equipment	Equipment	
+EQ_0053	Equipment	Equipment	
+EQ_0054	Equipment	Equipment	
+EQ_0055	Equipment	Equipment	
+EQ_0056	Equipment	Equipment	
+EQ_0057	Equipment	Equipment	
+EQ_0058	Equipment	Equipment	
+EQ_0059	Equipment	Equipment	
+EQ_0060	Equipment	Equipment	
+EQ_0061	Equipment	Equipment	
+EQ_0062	Equipment	Equipment	
+EQ_0063	Equipment	Equipment	
+EQ_0064	Equipment	Equipment	
+EQ_0065	Equipment	Equipment	
+EQ_0066	Equipment	Equipment	
+EQ_0067	Equipment	Equipment	
+EQ_0068	Equipment	Equipment	
+EQ_0069	Equipment	Equipment	
+EQ_0070	Equipment	Equipment	
+EQ_0071	Equipment	Equipment	
+EQ_0072	Equipment	Equipment	
+EQ_0073	Equipment	Equipment	
+EQ_0074	Equipment	Equipment	
+EQ_0075	Equipment	Equipment	
+EQ_0076	Equipment	Equipment	
+EQ_0077	Equipment	Equipment	
+EQ_0078	Equipment	Equipment	
+EQ_0079	Equipment	Equipment	
+EQ_0080	Equipment	Equipment	
+EQ_0081	Equipment	Equipment	
+EQ_0082	Equipment	Equipment	
+EQ_0083	Equipment	Equipment	
+EQ_0084	Equipment	Equipment	
+EQ_0085	Equipment	Equipment	
+EQ_0086	Equipment	Equipment	
+EQ_0087	Equipment	Equipment	
+EQ_0088	Equipment	Equipment	
+EQ_0089	Equipment	Equipment	
+EQ_0090	Equipment	Equipment	
+EQ_0091	Equipment	Equipment	
+EQ_0092	Equipment	Equipment	
+EQ_0093	Equipment	Equipment	
+EQ_0094	Equipment	Equipment	
+EQ_0095	Equipment	Equipment	
+EQ_0096	Equipment	Equipment	
+EQ_0097	Equipment	Equipment	
+EQ_0098	Equipment	Equipment	
+EQ_0099	Equipment	Equipment	
+EQ_0100	Equipment	Equipment	
+EQ_0101	Equipment	Equipment	
+EQ_0102	Equipment	Equipment	
+EQ_0103	Equipment	Equipment	
+EQ_0104	Equipment	Equipment	
+EQ_0105	Equipment	Equipment	
+EQ_0106	Equipment	Equipment	
+EQ_0107	Equipment	Equipment	
+EQ_0108	Equipment	Equipment	
+EQ_0109	Equipment	Equipment	
+EQ_0110	Equipment	Equipment	
+EQ_0111	Equipment	Equipment	
+EQ_0112	Equipment	Equipment	
+EQ_0113	Equipment	Equipment	
+EQ_0114	Equipment	Equipment	
+EQ_0115	Equipment	Equipment	
+EQ_0116	Equipment	Equipment	
+EQ_0117	Equipment	Equipment	
+EQ_0118	Equipment	Equipment	
+EQ_0119	Equipment	Equipment	
+EQ_0120	Equipment	Equipment	
+EQ_0121	Equipment	Equipment	
+EQ_0122	Equipment	Equipment	
+EQ_0123	Equipment	Equipment	
+EQ_0124	Equipment	Equipment	
+EQ_0125	Equipment	Equipment	
+EQ_0126	Equipment	Equipment	
+EQ_0127	Equipment	Equipment	
+EQ_0128	Equipment	Equipment	
+EQ_0129	Equipment	Equipment	
+EQ_0130	Equipment	Equipment	
+EQ_0131	Equipment	Equipment	
+EQ_0132	Equipment	Equipment	
+EQ_0133	Equipment	Equipment	
+EQ_0134	Equipment	Equipment	
+EQ_0135	Equipment	Equipment	
+EQ_0136	Equipment	Equipment	
+EQ_0137	Equipment	Equipment	
+EQ_0138	Equipment	Equipment	
+EQ_0139	Equipment	Equipment	
+EQ_0140	Equipment	Equipment	
+EQ_0141	Equipment	Equipment	
+EQ_0142	Equipment	Equipment	
+EQ_0143	Equipment	Equipment	
+EQ_0144	Equipment	Equipment	
+EQ_0145	Equipment	Equipment	
+EQ_0146	Equipment	Equipment	
+EQ_0147	Equipment	Equipment	
+EQ_0148	Equipment	Equipment	
+EQ_0149	Equipment	Equipment	
+EQ_0150	Equipment	Equipment	
+EQ_0151	Equipment	Equipment	
+EQ_0152	Equipment	Equipment	
+EQ_0153	Equipment	Equipment	
+EQ_0154	Equipment	Equipment	
+EQ_0155	Equipment	Equipment	
+EQ_0156	Equipment	Equipment	
+EQ_0157	Equipment	Equipment	
+EQ_0158	Equipment	Equipment	
+EQ_0159	Equipment	Equipment	
+EQ_0160	Equipment	Equipment	
+EQ_0161	Equipment	Equipment	
+EQ_0162	Equipment	Equipment	
+EQ_0163	Equipment	Equipment	
+EQ_0164	Equipment	Equipment	
+EQ_0165	Equipment	Equipment	
+EQ_0166	Equipment	Equipment	
+EQ_0167	Equipment	Equipment	
+EQ_0168	Equipment	Equipment	
+EQ_0169	Equipment	Equipment	
+EQ_0170	Equipment	Equipment	
+EQ_0171	Equipment	Equipment	
+EQ_0172	Equipment	Equipment	
+EQ_0173	Equipment	Equipment	
+EQ_0174	Equipment	Equipment	
+EQ_0175	Equipment	Equipment	
+EQ_0176	Equipment	Equipment	
+EQ_0177	Equipment	Equipment	
+EQ_0178	Equipment	Equipment	
+EQ_0179	Equipment	Equipment	
+MIS_0000	Mission	Mission	
+MIS_0001	Mission	Mission	
+MIS_0002	Mission	Mission	
+MIS_0003	Mission	Mission	
+MIS_0004	Mission	Mission	
+MIS_0005	Mission	Mission	
+MIS_0006	Mission	Mission	
+MIS_0007	Mission	Mission	
+MIS_0008	Mission	Mission	
+MIS_0009	Mission	Mission	
+MIS_0010	Mission	Mission	
+MIS_0011	Mission	Mission	
+MIS_0012	Mission	Mission	
+MIS_0013	Mission	Mission	
+MIS_0014	Mission	Mission	
+MIS_0015	Mission	Mission	
+MIS_0016	Mission	Mission	
+MIS_0017	Mission	Mission	
+MIS_0018	Mission	Mission	
+MIS_0019	Mission	Mission	
+MIS_0020	Mission	Mission	
+MIS_0021	Mission	Mission	
+MIS_0022	Mission	Mission	
+MIS_0023	Mission	Mission	
+MIS_0024	Mission	Mission	
+MIS_0025	Mission	Mission	
+MIS_0026	Mission	Mission	
+MIS_0027	Mission	Mission	
+MIS_0028	Mission	Mission	
+MIS_0029	Mission	Mission	
+MIS_0030	Mission	Mission	
+MIS_0031	Mission	Mission	
+MIS_0032	Mission	Mission	
+MIS_0033	Mission	Mission	
+MIS_0034	Mission	Mission	
+MIS_0035	Mission	Mission	
+MIS_0036	Mission	Mission	
+MIS_0037	Mission	Mission	
+MIS_0038	Mission	Mission	
+MIS_0039	Mission	Mission	
+MIS_0040	Mission	Mission	
+MIS_0041	Mission	Mission	
+MIS_0042	Mission	Mission	
+MIS_0043	Mission	Mission	
+MIS_0044	Mission	Mission	
+MIS_0045	Mission	Mission	
+MIS_0046	Mission	Mission	
+MIS_0047	Mission	Mission	
+MIS_0048	Mission	Mission	
+MIS_0049	Mission	Mission	
+MIS_0050	Mission	Mission	
+MIS_0051	Mission	Mission	
+MIS_0052	Mission	Mission	
+MIS_0053	Mission	Mission	
+MIS_0054	Mission	Mission	
+MIS_0055	Mission	Mission	
+MIS_0056	Mission	Mission	
+MIS_0057	Mission	Mission	
+MIS_0058	Mission	Mission	
+MIS_0059	Mission	Mission	
+MIS_0060	Mission	Mission	
+MIS_0061	Mission	Mission	
+MIS_0062	Mission	Mission	
+MIS_0063	Mission	Mission	
+MIS_0064	Mission	Mission	
+MIS_0065	Mission	Mission	
+MIS_0066	Mission	Mission	
+MIS_0067	Mission	Mission	
+MIS_0068	Mission	Mission	
+MIS_0069	Mission	Mission	
+MIS_0070	Mission	Mission	
+MIS_0071	Mission	Mission	
+MIS_0072	Mission	Mission	
+MIS_0073	Mission	Mission	
+MIS_0074	Mission	Mission	
+MIS_0075	Mission	Mission	
+MIS_0076	Mission	Mission	
+MIS_0077	Mission	Mission	
+MIS_0078	Mission	Mission	
+MIS_0079	Mission	Mission	
+TER_0000	Terrain	Terrain	
+TER_0001	Terrain	Terrain	
+TER_0002	Terrain	Terrain	
+TER_0003	Terrain	Terrain	
+TER_0004	Terrain	Terrain	
+TER_0005	Terrain	Terrain	
+TER_0006	Terrain	Terrain	
+TER_0007	Terrain	Terrain	
+TER_0008	Terrain	Terrain	
+TER_0009	Terrain	Terrain	
+TER_0010	Terrain	Terrain	
+TER_0011	Terrain	Terrain	
+TER_0012	Terrain	Terrain	
+TER_0013	Terrain	Terrain	
+TER_0014	Terrain	Terrain	
+TER_0015	Terrain	Terrain	
+TER_0016	Terrain	Terrain	
+TER_0017	Terrain	Terrain	
+TER_0018	Terrain	Terrain	
+TER_0019	Terrain	Terrain	
+TER_0020	Terrain	Terrain	
+TER_0021	Terrain	Terrain	
+TER_0022	Terrain	Terrain	
+TER_0023	Terrain	Terrain	
+TER_0024	Terrain	Terrain	
+TER_0025	Terrain	Terrain	
+TER_0026	Terrain	Terrain	
+TER_0027	Terrain	Terrain	
+TER_0028	Terrain	Terrain	
+TER_0029	Terrain	Terrain	
+TER_0030	Terrain	Terrain	
+TER_0031	Terrain	Terrain	
+TER_0032	Terrain	Terrain	
+TER_0033	Terrain	Terrain	
+TER_0034	Terrain	Terrain	
+TER_0035	Terrain	Terrain	
+TER_0036	Terrain	Terrain	
+TER_0037	Terrain	Terrain	
+TER_0038	Terrain	Terrain	
+TER_0039	Terrain	Terrain	
+TER_0040	Terrain	Terrain	
+TER_0041	Terrain	Terrain	
+TER_0042	Terrain	Terrain	
+TER_0043	Terrain	Terrain	
+TER_0044	Terrain	Terrain	
+TER_0045	Terrain	Terrain	
+TER_0046	Terrain	Terrain	
+TER_0047	Terrain	Terrain	
+TER_0048	Terrain	Terrain	
+TER_0049	Terrain	Terrain	
+TER_0050	Terrain	Terrain	
+TER_0051	Terrain	Terrain	
+TER_0052	Terrain	Terrain	
+TER_0053	Terrain	Terrain	
+TER_0054	Terrain	Terrain	
+TER_0055	Terrain	Terrain	
+TER_0056	Terrain	Terrain	
+TER_0057	Terrain	Terrain	
+TER_0058	Terrain	Terrain	
+TER_0059	Terrain	Terrain	
+WX_0000	Weather	Weather	
+WX_0001	Weather	Weather	
+WX_0002	Weather	Weather	
+WX_0003	Weather	Weather	
+WX_0004	Weather	Weather	
+WX_0005	Weather	Weather	
+WX_0006	Weather	Weather	
+WX_0007	Weather	Weather	
+WX_0008	Weather	Weather	
+WX_0009	Weather	Weather	
+WX_0010	Weather	Weather	
+WX_0011	Weather	Weather	
+WX_0012	Weather	Weather	
+WX_0013	Weather	Weather	
+WX_0014	Weather	Weather	
+WX_0015	Weather	Weather	
+WX_0016	Weather	Weather	
+WX_0017	Weather	Weather	
+WX_0018	Weather	Weather	
+WX_0019	Weather	Weather	
+TIME_0000	Time	Time	
+TIME_0001	Time	Time	
+TIME_0002	Time	Time	
+TIME_0003	Time	Time	
+TIME_0004	Time	Time	
+TIME_0005	Time	Time	
+TIME_0006	Time	Time	
+TIME_0007	Time	Time	
+TIME_0008	Time	Time	
+TIME_0009	Time	Time	
+TIME_0010	Time	Time	
+TIME_0011	Time	Time	
+TIME_0012	Time	Time	
+TIME_0013	Time	Time	
+TIME_0014	Time	Time	
+TIME_0015	Time	Time	
+TIME_0016	Time	Time	
+TIME_0017	Time	Time	
+TIME_0018	Time	Time	
+TIME_0019	Time	Time	
+TIME_0020	Time	Time	
+TIME_0021	Time	Time	
+TIME_0022	Time	Time	
+TIME_0023	Time	Time	
+TIME_0024	Time	Time	
+TIME_0025	Time	Time	
+TIME_0026	Time	Time	
+TIME_0027	Time	Time	
+TIME_0028	Time	Time	
+TIME_0029	Time	Time	
+TIME_0030	Time	Time	
+TIME_0031	Time	Time	
+TIME_0032	Time	Time	
+TIME_0033	Time	Time	
+TIME_0034	Time	Time	
+TIME_0035	Time	Time	
+TIME_0036	Time	Time	
+TIME_0037	Time	Time	
+TIME_0038	Time	Time	
+TIME_0039	Time	Time	
+TIME_0040	Time	Time	
+TIME_0041	Time	Time	
+TIME_0042	Time	Time	
+TIME_0043	Time	Time	
+TIME_0044	Time	Time	
+TIME_0045	Time	Time	
+TIME_0046	Time	Time	
+TIME_0047	Time	Time	
+TIME_0048	Time	Time	
+TIME_0049	Time	Time	
+TIME_0050	Time	Time	
+TIME_0051	Time	Time	
+TIME_0052	Time	Time	
+TIME_0053	Time	Time	
+TIME_0054	Time	Time	
+TIME_0055	Time	Time	
+TIME_0056	Time	Time	
+TIME_0057	Time	Time	
+TIME_0058	Time	Time	
+TIME_0059	Time	Time	
+TIME_0060	Time	Time	
+TIME_0061	Time	Time	
+TIME_0062	Time	Time	
+TIME_0063	Time	Time	
+TIME_0064	Time	Time	
+TIME_0065	Time	Time	
+TIME_0066	Time	Time	
+TIME_0067	Time	Time	
+TIME_0068	Time	Time	
+TIME_0069	Time	Time	
+TIME_0070	Time	Time	
+TIME_0071	Time	Time	
+TIME_0072	Time	Time	
+TIME_0073	Time	Time	
+TIME_0074	Time	Time	
+TIME_0075	Time	Time	
+TIME_0076	Time	Time	
+TIME_0077	Time	Time	
+TIME_0078	Time	Time	
+TIME_0079	Time	Time	
+EVT_0000	Event	Engagement	
+EVT_0001	Event	Engagement	
+EVT_0002	Event	Engagement	
+EVT_0003	Event	Engagement	
+EVT_0004	Event	Engagement	
+EVT_0005	Event	Engagement	
+EVT_0006	Event	Engagement	
+EVT_0007	Event	Engagement	
+EVT_0008	Event	Engagement	
+EVT_0009	Event	Engagement	
+EVT_0010	Event	Engagement	
+EVT_0011	Event	Engagement	
+EVT_0012	Event	Engagement	
+EVT_0013	Event	Engagement	
+EVT_0014	Event	Engagement	
+EVT_0015	Event	Engagement	
+EVT_0016	Event	Engagement	
+EVT_0017	Event	Engagement	
+EVT_0018	Event	Engagement	
+EVT_0019	Event	Engagement	
+EVT_0020	Event	Engagement	
+EVT_0021	Event	Engagement	
+EVT_0022	Event	Engagement	
+EVT_0023	Event	Engagement	
+EVT_0024	Event	Engagement	
+EVT_0025	Event	Engagement	
+EVT_0026	Event	Engagement	
+EVT_0027	Event	Engagement	
+EVT_0028	Event	Engagement	
+EVT_0029	Event	Engagement	
+EVT_0030	Event	Engagement	
+EVT_0031	Event	Engagement	
+EVT_0032	Event	Engagement	
+EVT_0033	Event	Engagement	
+EVT_0034	Event	Engagement	
+EVT_0035	Event	Engagement	
+EVT_0036	Event	Engagement	
+EVT_0037	Event	Engagement	
+EVT_0038	Event	Engagement	
+EVT_0039	Event	Engagement	
+EVT_0040	Event	Engagement	
+EVT_0041	Event	Engagement	
+EVT_0042	Event	Engagement	
+EVT_0043	Event	Engagement	
+EVT_0044	Event	Engagement	
+EVT_0045	Event	Engagement	
+EVT_0046	Event	Engagement	
+EVT_0047	Event	Engagement	
+EVT_0048	Event	Engagement	
+EVT_0049	Event	Engagement	
+EVT_0050	Event	Engagement	
+EVT_0051	Event	Engagement	
+EVT_0052	Event	Engagement	
+EVT_0053	Event	Engagement	
+EVT_0054	Event	Engagement	
+EVT_0055	Event	Engagement	
+EVT_0056	Event	Engagement	
+EVT_0057	Event	Engagement	
+EVT_0058	Event	Engagement	
+EVT_0059	Event	Engagement	
+EVT_0060	Event	Engagement	
+EVT_0061	Event	Engagement	
+EVT_0062	Event	Engagement	
+EVT_0063	Event	Engagement	
+EVT_0064	Event	Engagement	
+EVT_0065	Event	Engagement	
+EVT_0066	Event	Engagement	
+EVT_0067	Event	Engagement	
+EVT_0068	Event	Engagement	
+EVT_0069	Event	Engagement	
+EVT_0070	Event	Engagement	
+EVT_0071	Event	Engagement	
+EVT_0072	Event	Engagement	
+EVT_0073	Event	Engagement	
+EVT_0074	Event	Engagement	
+EVT_0075	Event	Engagement	
+EVT_0076	Event	Engagement	
+EVT_0077	Event	Engagement	
+EVT_0078	Event	Engagement	
+EVT_0079	Event	Engagement	
+EVT_0080	Event	Movement	
+EVT_0081	Event	Movement	
+EVT_0082	Event	Movement	
+EVT_0083	Event	Movement	
+EVT_0084	Event	Movement	
+EVT_0085	Event	Movement	
+EVT_0086	Event	Movement	
+EVT_0087	Event	Movement	
+EVT_0088	Event	Movement	
+EVT_0089	Event	Movement	
+EVT_0090	Event	Movement	
+EVT_0091	Event	Movement	
+EVT_0092	Event	Movement	
+EVT_0093	Event	Movement	
+EVT_0094	Event	Movement	
+EVT_0095	Event	Intelligence_Gathering	
+EVT_0096	Event	Intelligence_Gathering	
+EVT_0097	Event	Intelligence_Gathering	
+EVT_0098	Event	Intelligence_Gathering	
+EVT_0099	Event	Intelligence_Gathering	
+EVT_0100	Event	Intelligence_Gathering	
+EVT_0101	Event	Intelligence_Gathering	
+EVT_0102	Event	Intelligence_Gathering	
+EVT_0103	Event	Attack	
+EVT_0104	Event	Attack	
+EVT_0105	Event	Attack	
+EVT_0106	Event	Attack	
+EVT_0107	Event	Attack	
+EVT_0108	Event	Communication	
+EVT_0109	Event	Communication	
+EVT_0110	Event	Communication	
+EVT_0111	Event	Communication	
+EVT_0112	Event	Supply_Operation	
+EVT_0113	Event	Supply_Operation	
+EVT_0114	Event	Supply_Operation	
+EVT_0115	Event	Supply_Operation	
+EVT_0116	Event	Damage	
+EVT_0117	Event	Damage	
+EVT_0118	Event	Damage	
+EVT_0119	Event	Damage	
+EVT_0120	Event	Construction	
+EVT_0121	Event	Construction	
+EVT_0122	Event	Construction	

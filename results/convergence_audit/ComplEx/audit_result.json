@@ -1,0 +1,14 @@
+{
+  "model": "ComplEx",
+  "training_seed": 31027,
+  "original_hpo_val_mrr": 0.3338666413289481,
+  "original_max_epochs": 500,
+  "audit_max_epochs": 1000,
+  "audit_best_val_mrr": 0.357217364746761,
+  "audit_best_epoch": 615,
+  "delta_val_mrr": 0.023350723417812913,
+  "best_epoch_after_500": true,
+  "training_seconds": 1502.323029399966,
+  "peak_gpu_gb": 0.07388973236083984,
+  "test_evaluated": false
+}

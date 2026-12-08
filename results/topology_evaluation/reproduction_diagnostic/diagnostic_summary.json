@@ -1,0 +1,58 @@
+{
+  "benchmark_seed": 211,
+  "training_seed": 17,
+  "model": "CE-RGCN-B",
+  "config": {
+    "lr": 0.0001,
+    "label_smoothing": 0.0,
+    "objective": "onevsall",
+    "batch_size": 64,
+    "bases": 8,
+    "max_epochs": 1000,
+    "eval_batch_size": 32,
+    "patience": 10,
+    "weight_decay": 0.0,
+    "dim": 128,
+    "eval_every": 5,
+    "layers": 2,
+    "dropout": 0.2
+  },
+  "stored_metrics": {
+    "MRR": 0.3861004928826141,
+    "Hits@1": 0.29156722354813047,
+    "Hits@3": 0.4379474940334129,
+    "Hits@10": 0.5668257756563246,
+    "MeanRank": 264.6443914081146,
+    "type_MRR": 0.3969813766177686,
+    "type_Hits@1": 0.29912490055688146,
+    "type_Hits@3": 0.44709626093874305,
+    "type_Hits@10": 0.5867143993635641,
+    "type_MeanRank": 73.32537788385044
+  },
+  "checkpoint_extra_metrics_present": true,
+  "gpu_available": true,
+  "gpu_repeats": 10,
+  "cpu_repeats": 3,
+  "gpu_max_encode_diff": 4.76837158203125e-07,
+  "gpu_unique_MRR_values": [
+    0.3861004928826141,
+    0.3861004930058622
+  ],
+  "gpu_unique_type_MRR_values": [
+    0.3969813766177686
+  ],
+  "cpu_max_encode_diff": 0.0,
+  "cpu_unique_MRR_values": [
+    0.3861004928826141
+  ],
+  "cpu_unique_type_MRR_values": [
+    0.3969813766177686
+  ],
+  "deterministic_probe": {
+    "attempted": true,
+    "succeeded": true,
+    "error": null,
+    "MRR": 0.3861004928826141,
+    "type_MRR": 0.3969813766177686
+  }
+}
