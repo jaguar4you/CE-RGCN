@@ -254,3 +254,12 @@ The archived result directories contain the configurations and run-level outputs
 NBFNet-PyG is third-party software and remains subject to its original license and attribution requirements.
 
 Users redistributing or modifying third-party components should review the corresponding license files included with those components.
+## Archived Release and DOI
+
+The reproducibility package corresponding to release 1.0.1 is permanently archived on Zenodo.
+
+**DOI:** [10.5281/zenodo.24966426](https://doi.org/10.5281/zenodo.24966426)
+
+**Archived version:** 1.0.1
+
+For reproducibility-sensitive citations, use this version-specific DOI to refer to the exact archived experimental artifact.
