@@ -6,7 +6,7 @@ authors:
   - family-names: "Cho"
     given-names: "Jaekyu"
     affiliation: "Changwon National University"
-version: "1.0.0"
+version: "1.0.1"
 date-released: "2026-12-08"
 license: MIT
 repository-code: "https://github.com/jaguar4you/CE-RGCN"
