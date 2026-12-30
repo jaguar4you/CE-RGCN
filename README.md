@@ -171,7 +171,9 @@ results/convergence_audit/
 results/mechanism_v2/
 ```
 
-Individual runs contain configuration, metric, training-history, checkpoint, and provenance information as applicable.
+Run directories contain metrics and, where available, configurations, training
+histories, and provenance records. **The archive excludes trained model checkpoints.**
+Checkpoint paths in CSV and JSON files identify the inputs used for each run.
 
 Representative result artifacts include:
 
@@ -208,7 +210,8 @@ The repository also contains a deterministic inference-only set-retrieval evalua
 
 The release package preserves the validated set-retrieval evaluation artifacts. The training-workspace batch launcher is not required for inspecting the released results.
 
-The preflight stage validates the required artifacts and checkpoints before evaluation.
+To repeat the set-retrieval evaluation, supply the corresponding checkpoints
+separately. The preflight step checks these inputs before evaluation.
 
 Representative preflight outputs include:
 
@@ -247,6 +250,35 @@ For reproducibility, keep the benchmark seeds, training seeds, dataset split, se
 
 The archived result directories contain the configurations and run-level outputs required to audit the reported aggregate statistics.
 
+### Checking the cross-schedule comparison in Table 5
+
+The third row compares CE-RGCN-B with ComplEx continued under the full CE-RGCN
+schedule. Neither continuation schedule was independently tuned for ComplEx.
+You can verify this comparison from the [run-level results](results/continued_complex_equal_budget/run_level_results.csv)
+without loading a checkpoint.
+
+1. Pair rows by `benchmark_seed` and `training_seed`. Each pair has one row for each value of `target_model`.
+2. For each pair, compute `target_ce_mrr` (the `CE-RGCN-B` row) minus `continued_complEx_mrr` (the `CE-RGCN` row).
+3. Average the two differences within each benchmark graph. Use these five graph means to count graph wins and losses.
+
+CE-RGCN-B achieves higher MRR in 9 of the 10 paired runs and a higher mean MRR
+on each of the five graphs. The mean difference is **+0.0178**. The 95%
+percentile bootstrap interval is **[+0.0110, +0.0234]**. To compute the interval,
+resample the five graph means with replacement 100,000 times using the Python
+standard library (random seed 20261218). For each sample, take the mean of the
+five draws. Use the 2.5th and 97.5th percentiles of the resulting means.
+
+See the [additional experiments guide](docs/ADDITIONAL_EXPERIMENTS.md) for
+the continuation controls, random-initialization experiments, and tie audits.
+
+### How to cite this package
+
+If you used **version 1.1.0**, cite the software using the metadata in [CITATION.cff](CITATION.cff).
+The [changelog](CHANGELOG.md) lists the experiments included in this version.
+
+The Zenodo DOI listed for **version 1.0.1** applies only to that release,
+published on 8 December 2026. The additional analyses are part of version 1.1.0.
+
 ---
 
 ## 12. Third-Party Software
@@ -254,7 +286,100 @@ The archived result directories contain the configurations and run-level outputs
 NBFNet-PyG is third-party software and remains subject to its original license and attribution requirements.
 
 Users redistributing or modifying third-party components should review the corresponding license files included with those components.
-## Archived Release and DOI
+## Additional Experiments in v1.1.0
+
+Version 1.1.0 extends the experimental artifacts with
+additional controlled comparisons, initialization diagnostics,
+and ranking-protocol analyses.
+
+### Additional experimental artifacts
+
+| Analysis | Source | Archived results |
+|---|---|---|
+| Native ranking and graph-level reanalysis | `src/20_postreview_reanalysis_native.py` | `results/postreview_reanalysis_native/` |
+| Schedule-matched continued ComplEx | `src/21_continued_complex_equal_budget.py` | `results/continued_complex_equal_budget/` |
+| Validation-tuned random initialization | `src/22_random_init_cergcnb_tuning.py` | `results/random_init_cergcnb_tuned/` |
+| NBFNet realistic-tie evaluation | `src/24_nbfnet_realistic_tie_audit_v2.py` | `results/nbfnet_realistic_tie_audit/` |
+
+The additional result directories contain 128 CSV and JSON
+files, including experiment protocols, aggregate statistics,
+paired comparisons, and available training histories.
+
+The original benchmark data and shared model implementations
+are retained.
+
+### Statistical analysis
+
+The experimental design consists of five benchmark seeds
+(101, 211, 307, 401, and 503), with two training seeds
+(17 and 43) per benchmark.
+
+The two training runs associated with the same benchmark
+are treated as repeated measurements rather than independent
+benchmark instances.
+
+Graph-level paired differences are obtained by averaging
+the training-seed differences within each benchmark.
+Graph-cluster bootstrap intervals are reported as descriptive
+uncertainty estimates.
+
+Run-level paired statistics are retained as supplementary
+sensitivity analyses and should not be interpreted as
+independent graph-level evidence.
+
+### Public experiment launchers
+
+Run the following commands from the repository root:
+
+```powershell
+.\scripts\03_postreview_reanalysis.ps1
+.\scripts\04_continued_complex.ps1
+.\scripts\05_random_init_cergcnb.ps1
+.\scripts\06_nbfnet_tie_audit.ps1
+```
+
+These commands execute internal utility self-tests only.
+
+Full experiment execution requires the `-Run` option and
+the relevant trained checkpoints or comparison artifacts.
+For example:
+
+```powershell
+.\scripts\04_continued_complex.ps1 `
+    -Run `
+    -Device cuda `
+    -ResultsDir ".\recomputed_results\inputs\results"
+```
+
+An explicit Python executable can be selected using the
+`-Python` parameter.
+
+Recomputed outputs are written to `recomputed_results/`
+by default, separately from the archived result files.
+
+### Scope of reproducibility
+
+The repository provides benchmark data, model implementations,
+experiment utilities, archived numerical results, and
+available configuration and training-history files.
+
+Binary model checkpoints are not included in this release.
+Checkpoint-dependent analyses require compatible checkpoints
+generated by the corresponding training procedures or
+obtained separately.
+
+Passing the utility self-tests establishes basic software
+functionality but does not establish end-to-end experimental
+reproduction.
+
+The schedule-matched continuation experiments control selected
+training settings. They do not establish equal computational
+cost or an independently optimized continuation baseline.
+
+For detailed protocols and execution requirements, see
+[Additional Experiment Documentation](docs/ADDITIONAL_EXPERIMENTS.md).
+
+## Previous Archived Release (v1.0.1)
 
 The reproducibility package corresponding to release 1.0.1 is permanently archived on Zenodo.
 
@@ -263,3 +388,15 @@ The reproducibility package corresponding to release 1.0.1 is permanently archi
 **Archived version:** 1.0.1
 
 For reproducibility-sensitive citations, use this version-specific DOI to refer to the exact archived experimental artifact.
+
+## Reading the archived experiment paths
+
+Run the analysis scripts from the repository root. The default dataset directory is `data`.
+The prefix `results/` in the archived CSV and JSON files records where a run came from.
+For example, `results/main_converged/` refers to `main_converged/` under the training results directory.
+
+The archive excludes model checkpoints. To rerun an analysis, supply the corresponding
+training results and checkpoints through `-ResultsDir` in PowerShell or `--results-dir` in Python.
+The example directory `recomputed_results/inputs/results` represents a local copy of those inputs.
+When calling Python directly, use `--out` to write to a separate directory under
+`recomputed_results/` and preserve the archived summaries.

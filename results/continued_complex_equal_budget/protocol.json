@@ -1,0 +1,43 @@
+{
+  "training_performed": true,
+  "control": "continued ComplEx from the exact CE warm-start checkpoint",
+  "source_result_root": "results/main_converged",
+  "independent_unit": "benchmark graph",
+  "benchmark_seeds": [
+    101,
+    211,
+    307,
+    401,
+    503
+  ],
+  "training_seeds": [
+    17,
+    43
+  ],
+  "targets": [
+    "CE-RGCN",
+    "CE-RGCN-B"
+  ],
+  "training_fields_copied_from_target_config": [
+    "objective",
+    "lr",
+    "weight_decay",
+    "batch_size",
+    "label_smoothing",
+    "max_epochs",
+    "eval_every",
+    "patience",
+    "eval_batch_size"
+  ],
+  "ce_specific_architecture_fields_not_applied_to_complEx": [
+    "layers",
+    "bases",
+    "dropout"
+  ],
+  "selection": "best validation MRR under target stage-2 eval_every/patience/max_epochs",
+  "test_used_for_selection": false,
+  "ranking": "realistic average rank for exact score ties",
+  "bootstrap_unit": "benchmark graph",
+  "bootstrap_resamples": 100000,
+  "optimizer": "Whatever src/engine.py train_model uses; current audited source uses torch.optim.AdamW."
+}

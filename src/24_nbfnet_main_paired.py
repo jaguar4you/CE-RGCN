@@ -1738,7 +1738,7 @@ def aggregate_results(
     print(
         "MRR="
         f"{aggregate['unconstrained']['MRR']['mean']:.6f}"
-        " 짹 "
+        " ± "
         f"{aggregate['unconstrained']['MRR']['sd']:.6f}"
     )
 
@@ -1760,7 +1760,7 @@ def aggregate_results(
     print(
         "type-MRR="
         f"{aggregate['type_constrained']['MRR']['mean']:.6f}"
-        " 짹 "
+        " ± "
         f"{aggregate['type_constrained']['MRR']['sd']:.6f}"
     )
 
@@ -1787,7 +1787,7 @@ def aggregate_results(
         print(
             f"  {family_name}: "
             f"{s['mean']:.6f} "
-            f"짹 {s['sd']:.6f}"
+            f"± {s['sd']:.6f}"
         )
 
 

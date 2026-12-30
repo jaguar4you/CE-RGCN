@@ -1,0 +1,3 @@
+model,epoch0_mrr_mean,epoch0_mrr_sd,final_mrr_mean,final_mrr_sd,refinement_gain_mean,refinement_gain_sd,positive_gain_runs,negative_gain_runs,zero_gain_runs,max_identity_error,max_abs_epoch0_minus_warmstart_complEx,warmstart_equals_main_table_complEx_all_runs
+CE-RGCN,0.296202628007133,0.07373766055309922,0.3058620241711824,0.07341101129479059,0.009659396164049424,0.005538992635332246,9,1,0,0.0,0.0,True
+CE-RGCN-B,0.296202628007133,0.07373766055309922,0.330247897803425,0.08061766040762493,0.03404526979629201,0.013494509437214666,10,0,0,0.0,0.0,True

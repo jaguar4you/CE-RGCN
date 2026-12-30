@@ -1,4 +1,4 @@
-﻿# Python cache / compiled files
+# Python cache / compiled files
 __pycache__/
 *.py[cod]
 *.pyo
@@ -67,3 +67,6 @@ results/recomputed_main_statistics/
 results/recomputed_integrated_statistics/
 .env
 !.env.example
+
+# Recomputed additional experiments
+recomputed_results/

@@ -1,0 +1,49 @@
+{
+  "script": "20_postreview_reanalysis_native.py",
+  "training_performed": false,
+  "benchmark_seeds": [
+    101,
+    211,
+    307,
+    401,
+    503
+  ],
+  "training_seeds": [
+    17,
+    43
+  ],
+  "independent_unit": "benchmark graph",
+  "repeated_measurement_within_graph": "two training seeds",
+  "tie_policy_legacy": "optimistic: 1 + count(score > target)",
+  "tie_policy_reanalysis": "realistic/average: 1 + count(score > target) + 0.5*count(other eligible scores == target)",
+  "bootstrap_unit": "benchmark graph",
+  "bootstrap_resamples": 100000,
+  "bootstrap_seed": 20261218,
+  "native_models": [
+    "TransE",
+    "DistMult",
+    "ComplEx",
+    "RotatE",
+    "R-GCN",
+    "CompGCN",
+    "ConvE",
+    "TuckER",
+    "CE-RGCN",
+    "CE-RGCN-B"
+  ],
+  "selected_checkpoint_roots": {
+    "TransE": "results/main",
+    "DistMult": "results/main",
+    "ComplEx": "results/main_converged",
+    "RotatE": "results/main",
+    "R-GCN": "results/main",
+    "CompGCN": "results/main_converged",
+    "ConvE": "results/main",
+    "TuckER": "results/main_converged",
+    "CE-RGCN": "results/main_converged",
+    "CE-RGCN-B": "results/main_converged"
+  },
+  "nbfnet_run_records_imported": 0,
+  "nbfnet_tie_audited_here": false,
+  "optimizer_code_audit": "Existing src/engine.py imports torch.optim.AdamW and both train_negative/train_onevsall instantiate AdamW."
+}

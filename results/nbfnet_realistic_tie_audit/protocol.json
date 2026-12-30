@@ -1,0 +1,28 @@
+{
+  "training_performed": false,
+  "hpo_performed": false,
+  "checkpoint_selection_changed": false,
+  "checkpoints": 10,
+  "benchmark_seeds": [
+    101,
+    211,
+    307,
+    401,
+    503
+  ],
+  "training_seeds": [
+    17,
+    43
+  ],
+  "legacy_ranking_source": "def strict_ranking(\n    pred,\n    target,\n    mask,\n):\n    \"\"\"\n    Same rule as the CE-RGCN experiments:\n\n        rank =\n            1 + number of candidates\n                whose score is strictly\n                greater than the gold score.\n    \"\"\"\n\n    gold = pred.gather(\n        -1,\n        target.unsqueeze(-1),\n    )\n\n    return (\n        (\n            (gold < pred)\n            & mask\n        )\n        .sum(dim=-1)\n        + 1\n    )\n",
+  "realistic_ranking": "1 + count(eligible score > gold) + 0.5 * count(eligible non-gold score == gold)",
+  "changed_component": "strict_ranking only",
+  "evaluate_test_reused": true,
+  "filtering_reused": true,
+  "type_masks_reused": true,
+  "relation_family_aggregation_reused": true,
+  "original_eval_batch_size": 8,
+  "native_ce_results_path": "results/postreview_reanalysis_native/tie_run_metrics.csv",
+  "native_ce_results_found": true,
+  "optimizer_or_training_state_touched": false
+}

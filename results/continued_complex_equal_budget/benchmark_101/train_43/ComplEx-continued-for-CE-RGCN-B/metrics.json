@@ -1,0 +1,26 @@
+{
+  "realistic": {
+    "MRR": 0.31928346273048563,
+    "Hits@1": 0.2386634844868735,
+    "Hits@3": 0.34844868735083534,
+    "Hits@10": 0.47533810660302306,
+    "MeanRank": 233.44749403341288
+  },
+  "initial_realistic": {
+    "MRR": 0.30994161708974743,
+    "Hits@1": 0.22633253778838505,
+    "Hits@3": 0.3420843277645187,
+    "Hits@10": 0.47255369928400953,
+    "MeanRank": 246.42243436754177
+  },
+  "training": {
+    "best_epoch": 5,
+    "best_val_mrr": 0.32476956885988195,
+    "seconds": 71.54568739997922,
+    "epochs_completed": 55
+  },
+  "source": {
+    "complEx_checkpoint": "results/main_converged/benchmark_101/train_43/ComplEx/checkpoint.pt",
+    "target_config_checkpoint": "results/main_converged/benchmark_101/train_43/CE-RGCN-B/checkpoint.pt"
+  }
+}

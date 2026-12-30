@@ -1,0 +1,33 @@
+{
+  "experiment": "random-init CE-RGCN-B validation-only mini-HPO",
+  "development_benchmark_seed": 701,
+  "development_training_seed": 31027,
+  "learning_rate_grid": [
+    0.0001,
+    0.0003,
+    0.001,
+    0.003,
+    0.01
+  ],
+  "dropout_grid": [
+    0.0,
+    0.2
+  ],
+  "selection_metric": "validation MRR",
+  "test_used_for_hpo_selection": false,
+  "final_benchmark_seeds": [
+    101,
+    211,
+    307,
+    401,
+    503
+  ],
+  "final_training_seeds": [
+    17,
+    43
+  ],
+  "independent_unit": "benchmark graph",
+  "random_initialization_seeded_before_model_construction": true,
+  "ranking": "realistic average rank for exact score ties",
+  "warm_result_root": "results/main_converged"
+}

@@ -1,0 +1,23 @@
+{
+  "selected_random_init_lr": 0.0003,
+  "selected_random_init_dropout": 0.2,
+  "development_best_val_mrr": 0.20881361349381017,
+  "development_best_epoch": 120,
+  "random_tuned_mrr_mean": 0.19297202325928844,
+  "random_tuned_mrr_sd": 0.0060935180351604085,
+  "warm_start_mrr_mean": 0.33024789827634665,
+  "warm_start_mrr_sd": 0.08061766060080756,
+  "warm_minus_random_mean": 0.13727587501705818,
+  "warm_minus_random_sd": 0.07826201244600599,
+  "run_wins_warm": 9,
+  "run_losses_warm": 1,
+  "run_ties": 0,
+  "run_rank_biserial": 0.9636363636363636,
+  "graph_mean_warm_minus_random": 0.13727587501705818,
+  "graph_bootstrap_95ci_low": 0.09395091124799408,
+  "graph_bootstrap_95ci_high": 0.16525596416138594,
+  "graph_wins_warm": 5,
+  "graph_losses_warm": 0,
+  "graph_ties": 0,
+  "independent_graphs": 5
+}

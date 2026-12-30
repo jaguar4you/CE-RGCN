@@ -1,0 +1,29 @@
+{
+  "realistic": {
+    "MRR": 0.19983886233881565,
+    "Hits@1": 0.12092283214001591,
+    "Hits@3": 0.2247414478918059,
+    "Hits@10": 0.352824184566428,
+    "MeanRank": 229.27287191726333
+  },
+  "training": {
+    "best_val_mrr": 0.20914957950469526,
+    "best_epoch": 155,
+    "seconds": 1433.643272699992
+  },
+  "selected_random_init_config": {
+    "lr": 0.0003,
+    "label_smoothing": 0.0,
+    "objective": "onevsall",
+    "batch_size": 64,
+    "bases": 8,
+    "max_epochs": 1000,
+    "eval_batch_size": 32,
+    "patience": 10,
+    "weight_decay": 0.0,
+    "dim": 128,
+    "eval_every": 5,
+    "layers": 2,
+    "dropout": 0.2
+  }
+}

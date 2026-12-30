@@ -1,0 +1,7 @@
+comparison,run_level_mean_difference,run_level_wins,run_level_losses,run_level_ties,run_level_rank_biserial,note
+CE-RGCN vs. ComplEx,0.009659396164049424,9,1,0,0.9636363636363636,Both models use realistic-tie protocol.
+CE-RGCN vs. RotatE,-0.014522359351984546,5,5,0,0.05454545454545454,Both models use realistic-tie protocol.
+CE-RGCN vs. TuckER,0.027378213358565405,9,1,0,0.6363636363636364,Both models use realistic-tie protocol.
+CE-RGCN-B vs. ComplEx,0.03404526979629201,10,0,0,1.0,Both models use realistic-tie protocol.
+CE-RGCN-B vs. RotatE,0.00986351428025804,9,1,0,0.6363636363636364,Both models use realistic-tie protocol.
+CE-RGCN-B vs. TuckER,0.05176408699080799,9,1,0,0.6363636363636364,Both models use realistic-tie protocol.

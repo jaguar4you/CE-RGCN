@@ -1,14 +1,20 @@
 cff-version: 1.2.0
-message: "If you use this software or its reproducibility artifacts, please cite this repository."
+message: "Please cite the version of this package used in your analysis."
 title: "CE-RGCN: Reproducibility Package"
 type: software
+abstract: >-
+  CE-RGCN and CE-RGCN-B preserve the scores of a pretrained ComplEx model
+  at initialization and learn graph-dependent residuals during training.
+  This package provides benchmark data, source code, configurations, and
+  paired results for 11 models evaluated on five synthetic tactical knowledge
+  graphs. It includes experiments on continued training of ComplEx and
+  validation-tuned random initialization of CE-RGCN-B, along with audits of
+  how ranking metrics handle ties. The archive excludes model checkpoints.
 authors:
   - family-names: "Cho"
     given-names: "Jaekyu"
     affiliation: "Changwon National University"
-version: "1.0.1"
-doi: "10.5281/zenodo.24966426"
-date-released: "2026-12-08"
+version: "1.1.0"
 license: MIT
 repository-code: "https://github.com/jaguar4you/CE-RGCN"
 keywords:

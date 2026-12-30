@@ -1,0 +1,29 @@
+{
+  "selection_benchmark_seed": 701,
+  "selection_training_seed": 31027,
+  "selection_metric": "validation MRR",
+  "test_used_for_selection": false,
+  "selected_trial": {
+    "trial_id": 4,
+    "lr": 0.0003,
+    "dropout": 0.2,
+    "best_val_mrr": 0.20881361349381017,
+    "best_epoch": 120,
+    "seconds": 1181.2837024000182
+  },
+  "selected_config": {
+    "lr": 0.0003,
+    "label_smoothing": 0.0,
+    "objective": "onevsall",
+    "batch_size": 64,
+    "bases": 8,
+    "max_epochs": 1000,
+    "eval_batch_size": 32,
+    "patience": 10,
+    "weight_decay": 0.0,
+    "dim": 128,
+    "eval_every": 5,
+    "layers": 2,
+    "dropout": 0.2
+  }
+}

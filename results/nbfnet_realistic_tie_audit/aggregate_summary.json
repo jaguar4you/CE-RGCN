@@ -1,0 +1,19 @@
+{
+  "legacy_mrr_mean": 0.5906658199544566,
+  "legacy_mrr_sd": 0.011591041647121327,
+  "realistic_mrr_mean": 0.5906658199544566,
+  "realistic_mrr_sd": 0.011591041647121327,
+  "realistic_minus_legacy_mrr_mean": 0.0,
+  "legacy_type_mrr_mean": 0.5907808784314406,
+  "realistic_type_mrr_mean": 0.5907808784314406,
+  "realistic_minus_legacy_type_mrr_mean": 0.0,
+  "unconstrained_tie_queries_total": 0,
+  "unconstrained_queries_total": 25140,
+  "unconstrained_tie_fraction": 0.0,
+  "type_tie_queries_total": 0,
+  "type_queries_total": 25140,
+  "type_tie_fraction": 0.0,
+  "max_abs_legacy_reproduction_delta_unconstrained": 0.0,
+  "max_abs_legacy_reproduction_delta_type": 0.0,
+  "ce_pairwise_integrated": true
+}

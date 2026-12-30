@@ -1,0 +1,24 @@
+{
+  "trial_id": 9,
+  "lr": 0.01,
+  "dropout": 0.0,
+  "best_val_mrr": 0.13763696819600152,
+  "best_epoch": 50,
+  "seconds": 712.8516133000085,
+  "config": {
+    "lr": 0.01,
+    "label_smoothing": 0.0,
+    "objective": "onevsall",
+    "batch_size": 64,
+    "bases": 8,
+    "max_epochs": 1000,
+    "eval_batch_size": 32,
+    "patience": 10,
+    "weight_decay": 0.0,
+    "dim": 128,
+    "eval_every": 5,
+    "layers": 2,
+    "dropout": 0.0
+  },
+  "test_scored": false
+}

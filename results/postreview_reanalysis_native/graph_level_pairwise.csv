@@ -1,0 +1,7 @@
+comparison,graph_level_mean_difference,cluster_bootstrap_95ci_low,cluster_bootstrap_95ci_high,graph_wins,graph_losses,graph_ties,independent_graphs,note
+CE-RGCN vs. ComplEx,0.009659396164049445,0.0069093089544994424,0.012409483373599445,5,0,0,5,Both models use realistic-tie protocol.
+CE-RGCN vs. RotatE,-0.014522359351984548,-0.05522704633492108,0.015358629411300806,2,3,0,5,Both models use realistic-tie protocol.
+CE-RGCN vs. TuckER,0.027378213358565395,-0.013856399059354619,0.05876707353458051,4,1,0,5,Both models use realistic-tie protocol.
+CE-RGCN-B vs. ComplEx,0.03404526979629201,0.025803107446099417,0.0422874321464846,5,0,0,5,Both models use realistic-tie protocol.
+CE-RGCN-B vs. RotatE,0.009863514280258018,-0.032522467606692376,0.03704652182491772,4,1,0,5,Both models use realistic-tie protocol.
+CE-RGCN-B vs. TuckER,0.051764086990807964,0.007631980057917881,0.0821768135326402,4,1,0,5,Both models use realistic-tie protocol.
