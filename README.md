@@ -273,11 +273,14 @@ the continuation controls, random-initialization experiments, and tie audits.
 
 ### How to cite this package
 
-If you used **version 1.1.0**, cite the software using the metadata in [CITATION.cff](CITATION.cff).
-The [changelog](CHANGELOG.md) lists the experiments included in this version.
+For the continuation controls, validation-tuned random initialization, and tie
+audits, cite [v1.1.0](https://github.com/jaguar4you/CE-RGCN/releases/tag/v1.1.0),
+published on 31 December 2026.
 
-The Zenodo DOI listed for **version 1.0.1** applies only to that release,
-published on 8 December 2026. The additional analyses are part of version 1.1.0.
+> Cho, J. (2026). *CE-RGCN: Reproducibility Package* (Version 1.1.0) [Computer software]. Zenodo. <https://doi.org/10.5281/zenodo.25821768>
+
+[CITATION.cff](CITATION.cff) provides the machine-readable citation.
+The [changelog](CHANGELOG.md) lists the experiments included in this version.
 
 ---
 
@@ -381,13 +384,8 @@ For detailed protocols and execution requirements, see
 
 ## Previous Archived Release (v1.0.1)
 
-The reproducibility package corresponding to release 1.0.1 is permanently archived on Zenodo.
-
-**DOI:** [10.5281/zenodo.24966426](https://doi.org/10.5281/zenodo.24966426)
-
-**Archived version:** 1.0.1
-
-For reproducibility-sensitive citations, use this version-specific DOI to refer to the exact archived experimental artifact.
+Zenodo archived [v1.0.1](https://doi.org/10.5281/zenodo.24966426) on 8 December 2026.
+Use this earlier DOI only for work based on v1.0.1.
 
 ## Reading the archived experiment paths
 
